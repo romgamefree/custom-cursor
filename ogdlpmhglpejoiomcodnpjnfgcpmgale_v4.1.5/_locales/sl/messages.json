@@ -1,0 +1,125 @@
+{
+    "app_description": {
+        "message": "Kurzorji po meri za Chrome ™. Uporabite veliko zbirko brezplačnih, srčkanih in anime kazalcev ali naložite svoje."
+    },
+    "app_name": {
+        "message": "Custom Cursor for Chrome™ - Kurzor po meri"
+    },
+    "close": {
+        "message": "blizu"
+    },
+    "cursor_size_extra_large": {
+        "message": "Dodatno Velika"
+    },
+    "cursor_size_extra_small": {
+        "message": "Dodatno Majhna"
+    },
+    "cursor_size_large": {
+        "message": "Velika"
+    },
+    "cursor_size_medium": {
+        "message": "Srednje"
+    },
+    "cursor_size_small": {
+        "message": "Majhna"
+    },
+    "delete": {
+        "message": "Izbriši"
+    },
+    "delete_all": {
+        "message": "Izbriši vse"
+    },
+    "enter_your_search_text": {
+        "message": "Vnesite besedilo iskanja"
+    },
+    "favorite_by_time": {
+        "message": "po Času"
+    },
+    "favorite_by_visited_pages": {
+        "message": "obiskane strani"
+    },
+    "favorite_manage_button": {
+        "message": "Upravljanje priljubljenih"
+    },
+    "favorite_rotate_favorites": {
+        "message": "Zavrtite priljubljene"
+    },
+    "favorite_sec_page": {
+        "message": "sek/stran"
+    },
+    "favorite_title_manage_favorites": {
+        "message": "Upravljanje priljubljenih"
+    },
+    "hint_defaultTo": {
+        "message": "Privzeti kazalec"
+    },
+    "hint_remove_cursor": {
+        "message": "Kliknite, če želite odstraniti kurzorja"
+    },
+    "hint_remove_pointer": {
+        "message": "Kliknite za odstranitev kazalca"
+    },
+    "hint_settings": {
+        "message": "Nastavitve"
+    },
+    "hint_size": {
+        "message": "Velikost kazalca"
+    },
+    "hint_upload_cursor": {
+        "message": "Kliknite za prenos kurzorja"
+    },
+    "hint_upload_pointer": {
+        "message": "Kliknite za prenos kazalca"
+    },
+    "item_cursor": {
+        "message": "kazalec"
+    },
+    "item_pointer": {
+        "message": "kazalec"
+    },
+    "manage_cursor_size_settings": {
+        "message": "Nastavitve velikosti kazalca"
+    },
+    "manage_manage_collection": {
+        "message": "Upravljanje zbirke"
+    },
+    "nav_how_to_use": {
+        "message": "Kako uporabiti"
+    },
+    "nav_manage": {
+        "message": "Upravljanje"
+    },
+    "nav_more_cursors": {
+        "message": "Več kazalcev"
+    },
+    "nav_upload_cursor": {
+        "message": "Naloži kazalec"
+    },
+    "options_add_new": {
+        "message": "Dodaj novo"
+    },
+    "options_upload_recommendations": {
+        "message": "<h2>Priporočila:</h2><ul><li>Ne uporabljajte slik, večjih od 128 x 128 slikovnih pik;</li><li>Uporabljajte slike s prosojnim ozadjem, kot je png;</li><li>Pogosteje se smejite;)</li></ul>"
+    },
+    "options_upload_your_own_cursors": {
+        "message": "Prenesite svoje kazalce"
+    },
+    "popup_default_cursor": {
+        "message": "Privzeti kazalec"
+    },
+    "popup_manage": {
+        "message": "Upravljanje"
+    },
+    "popup_more_cursor": {
+        "message": "Več Kazalcev"
+    },
+    "popup_upload_cursor": {
+        "message": "Naloži Kazalec"
+    },
+    "hint_rate_us": {
+        "message": "Vam je všeč Custom Cursor? Ocenite nas!"
+    },
+    "short_name": {
+        "message": "Custom Cursor"
+    }
+}

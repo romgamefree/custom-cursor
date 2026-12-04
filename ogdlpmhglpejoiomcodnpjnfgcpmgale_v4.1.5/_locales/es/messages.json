@@ -1,0 +1,125 @@
+{
+    "app_description": {
+        "message": "Divertidos cursores personalizados para Chrome ™. Utiliza una gran colección de cursores gratuitos, lindos y anime, o sube el tuyo."
+    },
+    "app_name": {
+        "message": "Custom Cursor for Chrome™ - Cursor personalizado"
+    },
+    "close": {
+        "message": "Cierra"
+    },
+    "cursor_size_extra_large": {
+        "message": "Extra grande"
+    },
+    "cursor_size_extra_small": {
+        "message": "Extra Pequeño"
+    },
+    "cursor_size_large": {
+        "message": "Grande"
+    },
+    "cursor_size_medium": {
+        "message": "Medio"
+    },
+    "cursor_size_small": {
+        "message": "Pequeño"
+    },
+    "delete": {
+        "message": "Borrar"
+    },
+    "delete_all": {
+        "message": "Eliminar Todos"
+    },
+    "enter_your_search_text": {
+        "message": "Ingrese su texto de búsqueda"
+    },
+    "favorite_by_time": {
+        "message": "A tiempo"
+    },
+    "favorite_by_visited_pages": {
+        "message": "Por páginas"
+    },
+    "favorite_manage_button": {
+        "message": "Editar favoritos"
+    },
+    "favorite_rotate_favorites": {
+        "message": "Rotar favoritos"
+    },
+    "favorite_sec_page": {
+        "message": "segundo/pagina(s)"
+    },
+    "favorite_title_manage_favorites": {
+        "message": "Administrar <span>Favoritos</span>"
+    },
+    "hint_defaultTo": {
+        "message": "Cursor predeterminado"
+    },
+    "hint_remove_cursor": {
+        "message": "Haga clic para eliminar el cursor"
+    },
+    "hint_remove_pointer": {
+        "message": "Haga clic para eliminar el puntero"
+    },
+    "hint_settings": {
+        "message": "Configuraciones"
+    },
+    "hint_size": {
+        "message": "Tamaño del cursor"
+    },
+    "hint_upload_cursor": {
+        "message": "Haga clic para cargar el cursor"
+    },
+    "hint_upload_pointer": {
+        "message": "Haga clic para cargar el puntero"
+    },
+    "item_cursor": {
+        "message": "cursor"
+    },
+    "item_pointer": {
+        "message": "puntero"
+    },
+    "manage_cursor_size_settings": {
+        "message": "Ajustes de tamaño del cursor"
+    },
+    "manage_manage_collection": {
+        "message": "Administrar <span>Colección</span>"
+    },
+    "nav_how_to_use": {
+        "message": "Cómo utilizar"
+    },
+    "nav_manage": {
+        "message": "Gestionar"
+    },
+    "nav_more_cursors": {
+        "message": "Más cursores"
+    },
+    "nav_upload_cursor": {
+        "message": "Subir cursor"
+    },
+    "options_add_new": {
+        "message": "Añadir nuevo"
+    },
+    "options_upload_recommendations": {
+        "message": "<h2>Recomendaciones:</h2><ul><li>No use imágenes de más de 128x128 píxeles;</li><li>Use imágenes con un fondo transparente, como .png;</li><li>Sonríe más a menudo ;)</li></ul>"
+    },
+    "options_upload_your_own_cursors": {
+        "message": "<span>Sube</span> tus propios cursores"
+    },
+    "popup_default_cursor": {
+        "message": "Predeterminado"
+    },
+    "popup_manage": {
+        "message": "Gestionar"
+    },
+    "popup_more_cursor": {
+        "message": "Más Cursores"
+    },
+    "popup_upload_cursor": {
+        "message": "Subir Cursor"
+    },
+    "hint_rate_us": {
+        "message": "¿Te gusta Custom Cursor? ¡Califícanos!"
+    },
+    "short_name": {
+        "message": "Custom Cursor"
+    }
+}

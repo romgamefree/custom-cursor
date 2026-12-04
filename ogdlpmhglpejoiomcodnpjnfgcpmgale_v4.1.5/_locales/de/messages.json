@@ -1,0 +1,125 @@
+{
+    "app_description": {
+        "message": "Lustige benutzerdefinierte Cursor für Chrome ™. Nutzen Sie viele kostenlose, niedliche und Anime-Cursor oder laden Sie eigene hoch."
+    },
+    "app_name": {
+        "message": "Custom Cursor for Chrome™ - Cursorwechsler"
+    },
+    "close": {
+        "message": "Schließen"
+    },
+    "cursor_size_extra_large": {
+        "message": "Extra groß"
+    },
+    "cursor_size_extra_small": {
+        "message": "Extra klein"
+    },
+    "cursor_size_large": {
+        "message": "Groß"
+    },
+    "cursor_size_medium": {
+        "message": "Mittel"
+    },
+    "cursor_size_small": {
+        "message": "Klein"
+    },
+    "delete": {
+        "message": "Löschen"
+    },
+    "delete_all": {
+        "message": "Alles löschen"
+    },
+    "enter_your_search_text": {
+        "message": "Geben Sie Ihren Suchtext ein"
+    },
+    "favorite_by_time": {
+        "message": "zum Zeitpunkt"
+    },
+    "favorite_by_visited_pages": {
+        "message": "von Seiten"
+    },
+    "favorite_manage_button": {
+        "message": "Favoriten verwalten"
+    },
+    "favorite_rotate_favorites": {
+        "message": "Favoriten drehen"
+    },
+    "favorite_sec_page": {
+        "message": "sek/seite(n)"
+    },
+    "favorite_title_manage_favorites": {
+        "message": "Favoriten verwalten"
+    },
+    "hint_defaultTo": {
+        "message": "Standardcursor"
+    },
+    "hint_remove_cursor": {
+        "message": "Klicken Sie, um den Cursor zu entfernen"
+    },
+    "hint_remove_pointer": {
+        "message": "Klicken Sie, um den Handzeiger zu entfernen"
+    },
+    "hint_settings": {
+        "message": "Einstellungen"
+    },
+    "hint_size": {
+        "message": "Cursorgröße"
+    },
+    "hint_upload_cursor": {
+        "message": "Klicken Sie hier, um den Cursor hochzuladen"
+    },
+    "hint_upload_pointer": {
+        "message": "Klicken Sie hier, um den Handzeiger hochzuladen"
+    },
+    "item_cursor": {
+        "message": "cursor"
+    },
+    "item_pointer": {
+        "message": "zeiger"
+    },
+    "manage_cursor_size_settings": {
+        "message": "Cursorgröße-Einstellungen"
+    },
+    "manage_manage_collection": {
+        "message": "Sammlung verwalten"
+    },
+    "nav_how_to_use": {
+        "message": "Wie benutzt man"
+    },
+    "nav_manage": {
+        "message": "Managen"
+    },
+    "nav_more_cursors": {
+        "message": "Weitere Cursor"
+    },
+    "nav_upload_cursor": {
+        "message": "Cursor hochladen"
+    },
+    "options_add_new": {
+        "message": "Neue hinzufügen"
+    },
+    "options_upload_recommendations": {
+        "message": "<h2>Empfehlungen:</h2><ul><li>Verwenden Sie keine Bilder mit mehr als 128 x 128 Pixeln;</li><li>Verwenden Sie Bilder mit transparentem Hintergrund, z. B. .png;</li><li>Lächeln Sie häufiger;)</li></ul>"
+    },
+    "options_upload_your_own_cursors": {
+        "message": "Laden Sie Ihre eigenen Cursor hoch"
+    },
+    "popup_default_cursor": {
+        "message": "Standardcursor"
+    },
+    "popup_manage": {
+        "message": "Managen"
+    },
+    "popup_more_cursor": {
+        "message": "Weitere Cursor"
+    },
+    "popup_upload_cursor": {
+        "message": "Cursor Hochladen"
+    },
+    "hint_rate_us": {
+        "message": "Gefällt Ihnen Custom Cursor? Bewerten Sie uns!"
+    },
+    "short_name": {
+        "message": "Custom Cursor"
+    }
+}

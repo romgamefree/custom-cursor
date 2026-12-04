@@ -1,0 +1,845 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "14340",
+      "name": "San-X Yonayona Poropo the Flying Squirrel",
+      "slug": "san-x-yonayona-poropo-flying-squirrel",
+      "category": {
+        "id": "268",
+        "name": "San X",
+        "slug": "san-x"
+      },
+      "pack": {
+        "id": "14340",
+        "name": "San-X Yonayona Poropo the Flying Squirrel",
+        "image": "assets/san-x-yonayona-poropo/san-x-yonayona-poropo-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "San-X Yonayona Poropo the Flying Squirrel",
+        "path": "assets/san-x-yonayona-poropo/san-x-yonayona-poropo-cursor.png",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "San-X Yonayona Poropo the Flying Squirrel",
+        "path": "assets/san-x-yonayona-poropo/san-x-yonayona-poropo-pointer.png",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/san-x/san-x-yonayona-poropo-flying-squirrel"
+    },
+    {
+      "id": "14339",
+      "name": "Huh Cat Meme",
+      "slug": "huh-cat-meme",
+      "category": {
+        "id": "134",
+        "name": "Funny Cats",
+        "slug": "funny-cats"
+      },
+      "pack": {
+        "id": "14339",
+        "name": "Huh Cat Meme",
+        "image": "https://cdn.custom-cursor.com/packs/14339/medium/funny-cats-huh-cat-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Huh Cat Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Huh Cat Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/funny-cats/huh-cat-meme"
+    },
+    {
+      "id": "14338",
+      "name": "Roblox Blox Fruits Flame and Hell's Core Fireball",
+      "slug": "14338",
+      "category": {
+        "id": "308",
+        "name": "Uncategorized",
+        "slug": "uncategorized"
+      },
+      "pack": {
+        "id": "14338",
+        "name": "Roblox Blox Fruits Flame and Hell's Core Fireball",
+        "image": "https://cdn.custom-cursor.com/packs/14338/medium/blox-fruits-flame-hells-core-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Roblox Blox Fruits Flame and Hell's Core Fireball",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Roblox Blox Fruits Flame and Hell's Core Fireball",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": ""
+    },
+    {
+      "id": "14337",
+      "name": "Pusheen Building a Snowman",
+      "slug": "pusheen-building-snowman",
+      "category": {
+        "id": "128",
+        "name": "Pusheen",
+        "slug": "pusheen"
+      },
+      "pack": {
+        "id": "14337",
+        "name": "Pusheen Building a Snowman",
+        "image": "https://cdn.custom-cursor.com/packs/14337/medium/pusheen-building-snowman-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Pusheen Building a Snowman",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Pusheen Building a Snowman",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/pusheen/pusheen-building-snowman"
+    },
+    {
+      "id": "14336",
+      "name": "Boom Slingers Torto",
+      "slug": "boom-slingers-torto",
+      "category": {
+        "id": "296",
+        "name": "Boom Slingers",
+        "slug": "boom-slingers"
+      },
+      "pack": {
+        "id": "14336",
+        "name": "Boom Slingers Torto",
+        "image": "https://cdn.custom-cursor.com/packs/14336/medium/boom-slingers-torto-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "29362",
+        "name": "Boom Slingers Torto",
+        "path": "https://cdn.custom-cursor.com/db/29362/32/boom-slingers-torto-cursor.png",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "29361",
+        "name": "Boom Slingers Torto",
+        "path": "https://cdn.custom-cursor.com/db/29361/32/boom-slingers-torto-pointer.png",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/boom-slingers/boom-slingers-torto"
+    },
+    {
+      "id": "14335",
+      "name": "Fanta Orange Color",
+      "slug": "fanta-orange-color",
+      "category": {
+        "id": "238",
+        "name": "Detailed Colors",
+        "slug": "detailed-colors"
+      },
+      "pack": {
+        "id": "14335",
+        "name": "Fanta Orange Color",
+        "image": "https://cdn.custom-cursor.com/packs/14335/medium/detailed-color-fanta-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Fanta Orange Color",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Fanta Orange Color",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/detailed-colors/fanta-orange-color"
+    },
+    {
+      "id": "14334",
+      "name": "Molang with Purple Bow and Bunny Balloons",
+      "slug": "molang-purple-bow-bunny-balloons",
+      "category": {
+        "id": "258",
+        "name": "Molang",
+        "slug": "molang"
+      },
+      "pack": {
+        "id": "14334",
+        "name": "Molang with Purple Bow and Bunny Balloons",
+        "image": "https://cdn.custom-cursor.com/packs/14334/medium/molang-bow-balloons-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Molang with Purple Bow and Bunny Balloons",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Molang with Purple Bow and Bunny Balloons",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/molang/molang-purple-bow-bunny-balloons"
+    },
+    {
+      "id": "14333",
+      "name": "Hollow Knight Bardoon and his Limb",
+      "slug": "hollow-knight-bardoon-limb",
+      "category": {
+        "id": "175",
+        "name": "Hollow Knight",
+        "slug": "hollow-knight"
+      },
+      "pack": {
+        "id": "14333",
+        "name": "Hollow Knight Bardoon and his Limb",
+        "image": "https://cdn.custom-cursor.com/packs/14333/medium/hollow-knight-bardoon-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Hollow Knight Bardoon and his Limb",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Hollow Knight Bardoon and his Limb",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/hollow-knight/hollow-knight-bardoon-limb"
+    },
+    {
+      "id": "14266",
+      "name": "Grand Theft Auto VI aka GTA 6",
+      "slug": "grand-theft-auto-vi-gta6",
+      "category": {
+        "id": "105",
+        "name": "Games",
+        "slug": "games"
+      },
+      "pack": {
+        "id": "14266",
+        "name": "Grand Theft Auto VI aka GTA 6",
+        "image": "https://cdn.custom-cursor.com/packs/14266/medium/games-gta-6-logo-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Grand Theft Auto VI aka GTA 6",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Grand Theft Auto VI aka GTA 6",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/games/grand-theft-auto-vi-gta6"
+    },
+    {
+      "id": "14163",
+      "name": "Happy Hamster Drawing with Lollipop Meme",
+      "slug": "happy-hamster-drawing-lollipop-meme",
+      "category": {
+        "id": "109",
+        "name": "Memes",
+        "slug": "memes"
+      },
+      "pack": {
+        "id": "14163",
+        "name": "Happy Hamster Drawing with Lollipop Meme",
+        "image": "https://cdn.custom-cursor.com/packs/14163/medium/meme-happy-hamster-drawing-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Happy Hamster Drawing with Lollipop Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Happy Hamster Drawing with Lollipop Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/memes/happy-hamster-drawing-lollipop-meme"
+    },
+    {
+      "id": "14291",
+      "name": "BasiilLeaf Cat Laughing Meme",
+      "slug": "basiilleaf-cat-laughing-meme",
+      "category": {
+        "id": "109",
+        "name": "Memes",
+        "slug": "memes"
+      },
+      "pack": {
+        "id": "14291",
+        "name": "BasiilLeaf Cat Laughing Meme",
+        "image": "https://cdn.custom-cursor.com/packs/14291/medium/memes-basiilleaf-cat-laughing-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "BasiilLeaf Cat Laughing Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "BasiilLeaf Cat Laughing Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/memes/basiilleaf-cat-laughing-meme"
+    },
+    {
+      "id": "14306",
+      "name": "Mr. Fresh Side Eye Cat Meme",
+      "slug": "mr-fresh-side-eye-cat-meme",
+      "category": {
+        "id": "109",
+        "name": "Memes",
+        "slug": "memes"
+      },
+      "pack": {
+        "id": "14306",
+        "name": "Mr. Fresh Side Eye Cat Meme",
+        "image": "https://cdn.custom-cursor.com/packs/14306/medium/memes-mr-fresh-side-eye-cat-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Mr. Fresh Side Eye Cat Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Mr. Fresh Side Eye Cat Meme",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/memes/mr-fresh-side-eye-cat-meme"
+    },
+    {
+      "id": "14307",
+      "name": "Pusheen Making Bread",
+      "slug": "pusheen-making-bread",
+      "category": {
+        "id": "128",
+        "name": "Pusheen",
+        "slug": "pusheen"
+      },
+      "pack": {
+        "id": "14307",
+        "name": "Pusheen Making Bread",
+        "image": "https://cdn.custom-cursor.com/packs/14307/medium/pusheen-making-bread-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Pusheen Making Bread",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Pusheen Making Bread",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/pusheen/pusheen-making-bread"
+    },
+    {
+      "id": "14102",
+      "name": "Chibi Jujutsu Kaisen Satoru Gojo and his Domain Expansion Sign",
+      "slug": "14102",
+      "category": {
+        "id": "261",
+        "name": "Uncategorized",
+        "slug": "uncategorized"
+      },
+      "pack": {
+        "id": "14102",
+        "name": "Chibi Jujutsu Kaisen Satoru Gojo and his Domain Expansion Sign",
+        "image": "",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Chibi Jujutsu Kaisen Satoru Gojo and his Domain Expansion Sign",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Chibi Jujutsu Kaisen Satoru Gojo and his Domain Expansion Sign",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": ""
+    },
+    {
+      "id": "13203",
+      "name": "Minecraft Netherite Upgrade and Enchanted Netherite Sword",
+      "slug": "13203",
+      "category": {
+        "id": "99",
+        "name": "Uncategorized",
+        "slug": "uncategorized"
+      },
+      "pack": {
+        "id": "13203",
+        "name": "Minecraft Netherite Upgrade and Enchanted Netherite Sword",
+        "image": "https://cdn.custom-cursor.com/packs/13203/medium/mnc-enchanted-netherite-sword-netherite-upgrade-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Minecraft Netherite Upgrade and Enchanted Netherite Sword",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Minecraft Netherite Upgrade and Enchanted Netherite Sword",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": ""
+    },
+    {
+      "id": "13906",
+      "name": "Sanrio Sleepy Cinnamoroll",
+      "slug": "sanrio-sleepy-cinnamoroll",
+      "category": {
+        "id": "167",
+        "name": "Sanrio",
+        "slug": "sanrio"
+      },
+      "pack": {
+        "id": "13906",
+        "name": "Sanrio Sleepy Cinnamoroll",
+        "image": "https://cdn.custom-cursor.com/packs/13906/medium/sanrio-sleepy-cinnamoroll-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Sanrio Sleepy Cinnamoroll",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Sanrio Sleepy Cinnamoroll",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/sanrio/sanrio-sleepy-cinnamoroll"
+    },
+    {
+      "id": "3451",
+      "name": "Stain of Paint",
+      "slug": "stain-paint",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "3451",
+        "name": "Stain of Paint",
+        "image": "https://cdn.custom-cursor.com/packs/3451/thumbnails/stain-of-paint-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Stain of Paint",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Stain of Paint",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/stain-paint"
+    },
+    {
+      "id": "3686",
+      "name": "Purple Space",
+      "slug": "purple-space",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "3686",
+        "name": "Purple Space",
+        "image": "https://cdn.custom-cursor.com/packs/3686/thumbnails/starter-space-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Purple Space",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Purple Space",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/purple-space"
+    },
+    {
+      "id": "2122",
+      "name": "3D Pixel",
+      "slug": "3d-pixel",
+      "category": {
+        "id": "275",
+        "name": "3D Pixel",
+        "slug": "3d-pixel"
+      },
+      "pack": {
+        "id": "2122",
+        "name": "3D Pixel",
+        "image": "",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "3D Pixel",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "3D Pixel",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/3d-pixel/3d-pixel"
+    },
+    {
+      "id": "388",
+      "name": "Cold Gradient",
+      "slug": "cold-gradient",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "388",
+        "name": "Cold Gradient",
+        "image": "https://cdn.custom-cursor.com/packs/388/thumbnails/pack349.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Cold Gradient",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Cold Gradient",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/cold-gradient"
+    },
+    {
+      "id": "524",
+      "name": "Night Party Stroke",
+      "slug": "night-party-stroke",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "524",
+        "name": "Night Party Stroke",
+        "image": "https://cdn.custom-cursor.com/packs/524/thumbnails/pack484.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Night Party Stroke",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Night Party Stroke",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/night-party-stroke"
+    },
+    {
+      "id": "2273",
+      "name": "Purple and Blue Abstract 3D",
+      "slug": "purple-blue-abstract-3d",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "2273",
+        "name": "Purple and Blue Abstract 3D",
+        "image": "https://cdn.custom-cursor.com/packs/2273/thumbnails/pack2898.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Purple and Blue Abstract 3D",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Purple and Blue Abstract 3D",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/purple-blue-abstract-3d"
+    },
+    {
+      "id": "3883",
+      "name": "3D Dark Blue Abstract",
+      "slug": "3d-dark-blue-abstract",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "3883",
+        "name": "3D Dark Blue Abstract",
+        "image": "https://cdn.custom-cursor.com/packs/3883/thumbnails/starter-3d-perspective-octopus-color-cursor-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "3D Dark Blue Abstract",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "3D Dark Blue Abstract",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/3d-dark-blue-abstract"
+    },
+    {
+      "id": "4090",
+      "name": "Stain of Paint Custom Cursor Logo",
+      "slug": "stain-paint-custom-cursor",
+      "category": {
+        "id": "1",
+        "name": "Cursors",
+        "slug": "cursors"
+      },
+      "pack": {
+        "id": "4090",
+        "name": "Stain of Paint Custom Cursor Logo",
+        "image": "https://cdn.custom-cursor.com/packs/4090/thumbnails/starter-stain-of-paint-logo-pack.png",
+        "count_download": 0
+      },
+      "cursor": {
+        "id": "",
+        "name": "Stain of Paint Custom Cursor Logo",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "pointer": {
+        "id": "",
+        "name": "Stain of Paint Custom Cursor Logo",
+        "path": "",
+        "width": 32,
+        "height": 32,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "detailUrl": "/en/collection/cursors/stain-paint-custom-cursor"
+    }
+  ]
+}

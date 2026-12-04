@@ -1,0 +1,16 @@
+{
+  "name": "cursor-data-scraper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "scrape": "npm run build && node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "playwright-core": "latest"
+  }
+}

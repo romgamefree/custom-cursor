@@ -1,0 +1,125 @@
+{
+    "app_description": {
+        "message": "Kursor kustom untuk Chrome ™. Gunakan koleksi besar kursor gratis, lucu dan anime atau unggah milik Anda."
+    },
+    "app_name": {
+        "message": "Custom Cursor for Chrome™ - Pengubah Kursor"
+    },
+    "close": {
+        "message": "tutup"
+    },
+    "cursor_size_extra_large": {
+        "message": "Ekstra besar"
+    },
+    "cursor_size_extra_small": {
+        "message": "Ekstra kecil"
+    },
+    "cursor_size_large": {
+        "message": "Besar"
+    },
+    "cursor_size_medium": {
+        "message": "Perantara"
+    },
+    "cursor_size_small": {
+        "message": "Kecil"
+    },
+    "delete": {
+        "message": "Menghapus"
+    },
+    "delete_all": {
+        "message": "Hapus semua"
+    },
+    "enter_your_search_text": {
+        "message": "Masukkan teks pencarian Anda"
+    },
+    "favorite_by_time": {
+        "message": "Oleh waktu"
+    },
+    "favorite_by_visited_pages": {
+        "message": "oleh Halaman"
+    },
+    "favorite_manage_button": {
+        "message": "Kelola Favorit"
+    },
+    "favorite_rotate_favorites": {
+        "message": "Putar favorit"
+    },
+    "favorite_sec_page": {
+        "message": "detik/halaman"
+    },
+    "favorite_title_manage_favorites": {
+        "message": "Kelola Favorit"
+    },
+    "hint_defaultTo": {
+        "message": "Kursor default"
+    },
+    "hint_remove_cursor": {
+        "message": "Klik untuk menghapus kursor"
+    },
+    "hint_remove_pointer": {
+        "message": "Klik untuk menghapus pointer"
+    },
+    "hint_settings": {
+        "message": "Pengaturan"
+    },
+    "hint_size": {
+        "message": "Ukuran kursor"
+    },
+    "hint_upload_cursor": {
+        "message": "Klik untuk mengunggah kursor"
+    },
+    "hint_upload_pointer": {
+        "message": "Klik untuk mengunggah pointer"
+    },
+    "item_cursor": {
+        "message": "kursor"
+    },
+    "item_pointer": {
+        "message": "penunjuk"
+    },
+    "manage_cursor_size_settings": {
+        "message": "Pengaturan Ukuran Kursor"
+    },
+    "manage_manage_collection": {
+        "message": "Kelola Koleksi"
+    },
+    "nav_how_to_use": {
+        "message": "Cara Penggunaan"
+    },
+    "nav_manage": {
+        "message": "Mengelola"
+    },
+    "nav_more_cursors": {
+        "message": "Lebih banyak kursor"
+    },
+    "nav_upload_cursor": {
+        "message": "Unggah kursor"
+    },
+    "options_add_new": {
+        "message": "Tambah baru"
+    },
+    "options_upload_recommendations": {
+        "message": "<h2>Rekomendasi:</h2><ul><li>Jangan gunakan gambar lebih dari 128x128 piksel;</li><li>Gunakan gambar dengan latar transparan, seperti .png;</li><li>Senyum lebih sering;)</li></ul>"
+    },
+    "options_upload_your_own_cursors": {
+        "message": "Unggah kursor Anda sendiri"
+    },
+    "popup_default_cursor": {
+        "message": "Kursor Default"
+    },
+    "popup_manage": {
+        "message": "Mengelola"
+    },
+    "popup_more_cursor": {
+        "message": "Kursor Lainnya"
+    },
+    "popup_upload_cursor": {
+        "message": "Unggah Kursor"
+    },
+    "hint_rate_us": {
+        "message": "Menyukai Custom Cursor? Beri kami nilai!"
+    },
+    "short_name": {
+        "message": "Custom Cursor"
+    }
+}

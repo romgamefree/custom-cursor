@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A compact custom cursor collection browser.">
+  <title>Cursor Library</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CUSTOM CURSOR LIBRARY</p>
+        <h1>Cursor library</h1>
+        <p class="intro">Browse packs and add them directly to the Custom Cursor extension.</p>
+      </div>
+      <div class="extension-state" id="extensionState" data-state="checking">Checking extension…</div>
+    </header>
+
+    <section class="toolbar" aria-label="Cursor filters">
+      <label class="search-field"><span>Search</span><input id="searchInput" type="search" placeholder="Search cursor name…"></label>
+      <label class="filter-field"><span>Category</span><select id="categorySelect"><option value="all">All categories</option></select></label>
+      <label class="ready-filter"><input id="readyOnly" type="checkbox"> Ready to add only</label>
+      <div class="result-count" id="resultCount"></div>
+    </section>
+
+    <section class="table-wrap" aria-label="Cursor packs">
+      <table>
+        <thead><tr><th>Pack</th><th>Category</th><th>Cursor</th><th>Pointer</th><th>Status</th><th></th></tr></thead>
+        <tbody id="cursorRows"><tr><td colspan="6" class="loading">Loading cursor data…</td></tr></tbody>
+      </table>
+    </section>
+
+    <p class="page-note" id="pageNote">Data is loaded from <code>data/cursors.json</code>.</p>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

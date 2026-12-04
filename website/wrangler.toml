@@ -1,0 +1,16 @@
+name = "custom-cursor-website"
+main = ".output/server/index.mjs"
+compatibility_date = "2026-06-30"
+
+[vars]
+NUXT_ADMIN_TOKEN = "change-me-in-production"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "custom-cursor-db"
+database_id = "414ea085-a115-425e-8336-e7f6e532f61e"
+migrations_dir = "server/db/migrations"
+
+[[r2_buckets]]
+binding = "CURSOR_ASSETS"
+bucket_name = "custom-cursor-assets"
