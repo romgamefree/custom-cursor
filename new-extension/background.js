@@ -1,15 +1,6 @@
-const ROTATION_ALARM = 'cursor-rotation';
+importScripts('libs/library.js');
 
-function scalePack(pack, size) {
-  const ratio = 128 / size;
-  const selected = structuredClone(pack);
-  for (const part of ['cursor', 'pointer']) {
-    if (!selected[part]) continue;
-    selected[part].offsetSizeX = Math.floor((selected[part].offsetX || 0) / ratio);
-    selected[part].offsetSizeY = Math.floor((selected[part].offsetY || 0) / ratio);
-  }
-  return selected;
-}
+const ROTATION_ALARM = 'cursor-rotation';
 
 async function configureRotation() {
   const { rotator } = await chrome.storage.local.get('rotator');
@@ -27,7 +18,7 @@ async function rotateCursor() {
   const nextId = favorites[(currentIndex + 1) % favorites.length];
   const nextPack = packs.find(pack => pack.id === nextId);
   if (!nextPack) return;
-  await chrome.storage.local.set({ selected: scalePack(nextPack, size) });
+  await chrome.storage.local.set({ selected: await scalePack(nextPack, size) });
   const tabs = await chrome.tabs.query({});
   await Promise.all(tabs.filter(tab => /^https?:/.test(tab.url || '')).map(tab =>
     chrome.tabs.sendMessage(tab.id, { action: 'changeCursorPack' }).catch(() => undefined)
@@ -41,6 +32,7 @@ chrome.runtime.onInstalled.addListener(async () => {
     favorites: saved.favorites || [],
     rotator: saved.rotator || { status: false, type: 'time', value: 30 }
   });
+  await syncBundledCollections();
   await configureRotation();
 });
 

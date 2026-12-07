@@ -24,11 +24,16 @@
     <section class="size-panel" aria-labelledby="size-label">
       <div class="size-row"><span id="size-label">Cursor size</span><output id="size-output">32px</output></div>
       <input id="size-input" type="range" min="16" max="128" value="32">
+      <label class="toggle-row" for="effects-input">
+        <span>Effects &amp; animation</span>
+        <input id="effects-input" type="checkbox" checked>
+      </label>
     </section>
 
     <p id="status" class="status" role="status"></p>
     <section id="collections" class="collections" aria-live="polite"></section>
   </main>
+  <script src="libs/library.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

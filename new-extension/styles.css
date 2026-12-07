@@ -23,6 +23,8 @@ h1 { margin: 0; font-size: 18px; letter-spacing: -.03em; }
 .size-row { display: flex; justify-content: space-between; margin-bottom: 4px; color: #4b6380; font-size: 11px; font-weight: 600; }
 output { color: var(--blue); }
 input[type="range"] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+.toggle-row { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; color: #4b6380; font-size: 11px; font-weight: 600; cursor: pointer; }
+.toggle-row input { width: 15px; height: 15px; margin: 0; accent-color: var(--blue); cursor: pointer; }
 .status { min-height: 0; margin: 0 0 4px; color: var(--muted); font-size: 11px; }
 .collections { display: grid; gap: 8px; padding-right: 1px; }
 .collection-title { margin: 0 0 5px; }

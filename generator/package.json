@@ -1,0 +1,15 @@
+{
+  "name": "cursor-pack-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node src/index.js",
+    "test:extension": "node test/extension.e2e.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

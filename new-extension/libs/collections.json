@@ -1,2121 +1,1666 @@
 {
-    "cursors": {
-        "id": 1,
-        "name": "Starter",
-        "slug": "cursors",
-        "image": "https://cdn.custom-cursor.com/collections/cursors.png",
-        "items": [{
-            "id": 2,
-            "name": "Modern Shine",
-            "image": "https://cdn.custom-cursor.com/packs/2/ext/Modern Shine.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 6,
-                "name": "Modern Shine",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_6.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 5,
-                "name": "Modern Shine",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_5.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 39,
-                "offsetY": 0
-            }
-        }, {
-            "id": 6,
-            "name": "Paper Airplane",
-            "image": "https://cdn.custom-cursor.com/packs/6/ext/Paper Airplane.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 22,
-                "name": "Paper Airplane",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_22.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 17,
-                "name": "Bow Arrow",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_17.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 25,
-                "offsetY": 0
-            }
-        }, {
-            "id": 10,
-            "name": "Stone",
-            "image": "https://cdn.custom-cursor.com/packs/10/ext/Stone.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 38,
-                "name": "Stone Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_38.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 37,
-                "name": "Stone Cursor",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_37.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 59,
-                "offsetY": 0
-            }
-        }, {
-            "id": 12,
-            "name": "Gun Sight",
-            "image": "https://cdn.custom-cursor.com/packs/12/ext/Gun Sight.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 46,
-                "name": "Gun Sight",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_46.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 64,
-                "offsetY": 64
-            },
-            "pointer": {
-                "id": 45,
-                "name": "Gun Sight",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_45.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 64,
-                "offsetY": 64
-            }
-        }, {
-            "id": 13,
-            "name": "Modern Black Outline",
-            "image": "https://cdn.custom-cursor.com/packs/13/ext/Modern Black Outline.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 50,
-                "name": "Modern Black Outline Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_50.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 49,
-                "name": "Modern Black Outline Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_49.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 46,
-                "offsetY": 0
-            }
-        }, {
-            "id": 17,
-            "name": "Rock Hand",
-            "image": "https://cdn.custom-cursor.com/packs/17/ext/Rock Hand.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 66,
-                "name": "Rock Hand cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_66.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 65,
-                "name": "Rock Hand Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_65.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 48,
-                "offsetY": 0
-            }
-        }, {
-            "id": 281,
-            "name": "Smiley",
-            "image": "https://cdn.custom-cursor.com/packs/281/ext/Smiley.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1126,
-                "name": "Smiley Cursor",
-                "path": "https://cdn.custom-cursor.com/128/assets/arrows/arrow246.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1125,
-                "name": "Smiley Cursor",
-                "path": "https://cdn.custom-cursor.com/128/assets/pointers/arrow246.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 45,
-                "offsetY": 2
-            }
-        }, {
-            "id": 327,
-            "name": "Color Stroke",
-            "image": "https://cdn.custom-cursor.com/packs/327/ext/Color Stroke.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1238,
-                "name": "Color Stroke Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1238.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1237,
-                "name": "Color Stroke Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1237.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 50,
-                "offsetY": 0
-            }
-        }, {
-            "id": 352,
-            "name": "Custom Cursor Logo",
-            "image": "https://cdn.custom-cursor.com/packs/352/ext/Custom Cursor Logo.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1288,
-                "name": "Custom Cursor Logo Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1288.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1287,
-                "name": "Custom Cursor Logo Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1287.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 44,
-                "offsetY": 0
-            }
-        }, {
-            "id": 464,
-            "name": "Checkered with Lime",
-            "image": "https://cdn.custom-cursor.com/packs/464/ext/Checkered with Lime.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1512,
-                "name": "Checkered with Lime Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1512.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 2
-            },
-            "pointer": {
-                "id": 1511,
-                "name": "Checkered with Lime Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1511.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 32,
-                "offsetY": 5
-            }
-        }, {
-            "id": 534,
-            "name": "Yin and Yang",
-            "image": "https://cdn.custom-cursor.com/packs/534/ext/Yin and Yang.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1652,
-                "name": "Yin and Yang Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1652.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 3
-            },
-            "pointer": {
-                "id": 1651,
-                "name": "Yin and Yang Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1651.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 5
-            }
-        }, {
-            "id": 566,
-            "name": "Blue Squares",
-            "image": "https://cdn.custom-cursor.com/packs/566/ext/Blue Squares.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1716,
-                "name": "Blue Squares Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1716.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 11,
-                "offsetY": 11
-            },
-            "pointer": {
-                "id": 1715,
-                "name": "Blue Squares Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1715.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 41,
-                "offsetY": 5
-            }
-        }]
-    }, "color": {
-        "id": 2,
-        "name": "Color",
-        "slug": "color",
-        "image": "https://cdn.custom-cursor.com/collections/color.png",
-        "items": [{
-            "id": 29,
-            "name": "Black",
-            "image": "https://cdn.custom-cursor.com/packs/29/ext/Black.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 114,
-                "name": "Black cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_114.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 113,
-                "name": "Black pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_113.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 30,
-            "name": "Gray",
-            "image": "https://cdn.custom-cursor.com/packs/30/ext/Gray.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 118,
-                "name": "Gray cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_118.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 117,
-                "name": "Gray pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_117.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 32,
-            "name": "Navy",
-            "image": "https://cdn.custom-cursor.com/packs/32/ext/Navy.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 126,
-                "name": "Navy cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_126.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 125,
-                "name": "Navy pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_125.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 33,
-            "name": "Blue",
-            "image": "https://cdn.custom-cursor.com/packs/33/ext/Blue.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 130,
-                "name": "Blue cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_130.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 129,
-                "name": "Blue pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_129.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 34,
-            "name": "Teal",
-            "image": "https://cdn.custom-cursor.com/packs/34/ext/Teal.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 134,
-                "name": "Teal cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_134.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 133,
-                "name": "Teal pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_133.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 35,
-            "name": "Olive",
-            "image": "https://cdn.custom-cursor.com/packs/35/ext/Olive.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 138,
-                "name": "Olive cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_138.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 137,
-                "name": "Olive pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_137.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 36,
-            "name": "Lime",
-            "image": "https://cdn.custom-cursor.com/packs/36/ext/Lime.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 142,
-                "name": "Lime cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_142.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 141,
-                "name": "Lime pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_141.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 37,
-            "name": "Yellow",
-            "image": "https://cdn.custom-cursor.com/packs/37/ext/Yellow.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 146,
-                "name": "Yellow cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_146.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 145,
-                "name": "Yellow pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_145.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 38,
-            "name": "Orange",
-            "image": "https://cdn.custom-cursor.com/packs/38/ext/Orange.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 150,
-                "name": "Orange cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_150.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 149,
-                "name": "Orange pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_149.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 39,
-            "name": "Red",
-            "image": "https://cdn.custom-cursor.com/packs/39/ext/Red.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 154,
-                "name": "Red curson",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_154.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 153,
-                "name": "Red pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_153.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 40,
-            "name": "Maroon",
-            "image": "https://cdn.custom-cursor.com/packs/40/ext/Maroon.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 158,
-                "name": "Maroon cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_158.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 157,
-                "name": "Maroon pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_157.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }, {
-            "id": 41,
-            "name": "Fuchsia",
-            "image": "https://cdn.custom-cursor.com/packs/41/ext/Fuchsia.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 162,
-                "name": "Fuchsia cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_162.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 161,
-                "name": "Fuchsia pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_161.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 10
-            }
-        }]
-    }, "cartoons": {
-        "id": 107,
-        "name": "Cartoons",
-        "slug": "cartoons",
-        "image": "https://cdn.custom-cursor.com/collections/cartoons.png",
-        "items": [{
-            "id": 56,
-            "name": "Teenage Mutant Ninja Turtles Leonardo",
-            "image": "https://cdn.custom-cursor.com/packs/56/ext/Teenage Mutant Ninja Turtles Leonardo.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 222,
-                "name": "Teenage Mutant Ninja Turtles Leonardo Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2264.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 221,
-                "name": "Teenage Mutant Ninja Turtles Leonardo Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2264.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 16,
-                "offsetY": 6
-            }
-        }, {
-            "id": 80,
-            "name": "Popeye Sailor Man",
-            "image": "https://cdn.custom-cursor.com/packs/80/ext/Popeye Sailor Man.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 318,
-                "name": "Popeye Sailor Man Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2229.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 12
-            },
-            "pointer": {
-                "id": 317,
-                "name": "Popeye Sailor Man Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2229.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 58,
-                "offsetY": 10
-            }
-        }, {
-            "id": 355,
-            "name": "Minions",
-            "image": "https://cdn.custom-cursor.com/packs/355/ext/Minions.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1294,
-                "name": "Minion with Banana Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1294.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1293,
-                "name": "Evil Minion Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1293.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 0
-            }
-        }, {
-            "id": 363,
-            "name": "Felix the Cat",
-            "image": "https://cdn.custom-cursor.com/packs/363/ext/Felix the Cat.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1310,
-                "name": "Felix the Cat Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1310.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1309,
-                "name": "Felix the Cat Magic Bag Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1309.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 81,
-                "offsetY": 0
-            }
-        }, {
-            "id": 452,
-            "name": "We Bare Bears Grizz and Panda",
-            "image": "https://cdn.custom-cursor.com/packs/452/ext/We Bare Bears Grizz and Panda.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1488,
-                "name": "We Bare Bears Grizz Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1488.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1487,
-                "name": "We Bare Bears Panda Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1487.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 65,
-                "offsetY": 6
-            }
-        }, {
-            "id": 454,
-            "name": "Regular Show Mordecai and Rigby",
-            "image": "https://cdn.custom-cursor.com/packs/454/ext/Regular Show Mordecai and Rigby.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1492,
-                "name": "Regular Show Mordecai Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1492.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 3,
-                "offsetY": 9
-            },
-            "pointer": {
-                "id": 1491,
-                "name": "Regular Show Rigby Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1491.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 9
-            }
-        }, {
-            "id": 485,
-            "name": "Shrek and Donkey",
-            "image": "https://cdn.custom-cursor.com/packs/485/ext/Shrek and Donkey.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1554,
-                "name": "Shrek Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1554.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1553,
-                "name": "Shrek Donkey Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1553.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 5
-            }
-        }, {
-            "id": 555,
-            "name": "Tom and Jerry",
-            "image": "https://cdn.custom-cursor.com/packs/555/ext/Tom and Jerry.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1694,
-                "name": "Tom and Jerry Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1694.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1693,
-                "name": "Tom and Jerry Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1693.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 41,
-                "offsetY": 5
-            }
-        }, {
-            "id": 570,
-            "name": "HTTYD Hiccup & Toothless",
-            "image": "https://cdn.custom-cursor.com/packs/570/ext/HTTYD Hiccup & Toothless.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1724,
-                "name": "HTTYD Hiccup Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1724.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 2
-            },
-            "pointer": {
-                "id": 1723,
-                "name": "HTTYD Toothless Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1723.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 36,
-                "offsetY": 5
-            }
-        }, {
-            "id": 720,
-            "name": "Ben 10",
-            "image": "https://cdn.custom-cursor.com/packs/720/ext/Ben 10.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 2024,
-                "name": "Ben 10 Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_2024.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 7,
-                "offsetY": 6
-            },
-            "pointer": {
-                "id": 2023,
-                "name": "Ben 10 Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_2023.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 55,
-                "offsetY": 6
-            }
-        }, {
-            "id": 1149,
-            "name": "Garfield Lasagna",
-            "image": "https://cdn.custom-cursor.com/packs/1149/ext/Garfield Lasagna.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 2882,
-                "name": "Garfield Lasagna Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_2882.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 14,
-                "offsetY": 28
-            },
-            "pointer": {
-                "id": 2881,
-                "name": "Garfield Lasagna Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_2881.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 42,
-                "offsetY": 10
-            }
-        }, {
-            "id": 1327,
-            "name": "The Grinch and Max",
-            "image": "https://cdn.custom-cursor.com/packs/1327/ext/The Grinch and Max.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 3238,
-                "name": "The Grinch and Max Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_3238.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 6,
-                "offsetY": 32
-            },
-            "pointer": {
-                "id": 3237,
-                "name": "The Grinch and Max Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_3237.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 42,
-                "offsetY": 12
-            }
-        }]
-    }, "movies-and-tv": {
-        "id": 106,
-        "name": "Movies & TV",
-        "slug": "movies-and-tv",
-        "image": "https://cdn.custom-cursor.com/collections/106/coll_movies.png",
-        "items": [{
-            "id": 60,
-            "name": "Sonic Screwdriver",
-            "image": "https://cdn.custom-cursor.com/packs/60/ext/Sonic Screwdriver.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 238,
-                "name": "Sonic Screwdriver",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_238.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 17,
-                "name": "Bow Arrow",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_17.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 25,
-                "offsetY": 0
-            }
-        }, {
-            "id": 335,
-            "name": "Man in Black Agent J",
-            "image": "https://cdn.custom-cursor.com/packs/335/ext/Man in Black Agent J.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1254,
-                "name": "Noisy Cricket Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1254.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 2
-            },
-            "pointer": {
-                "id": 1253,
-                "name": "Agent J Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1253.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 43,
-                "offsetY": 2
-            }
-        }, {
-            "id": 397,
-            "name": "Jack Sparrow Sword",
-            "image": "https://cdn.custom-cursor.com/packs/397/ext/Jack Sparrow Sword.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1378,
-                "name": "Jack Sparrow Sword Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1378.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1377,
-                "name": "Jack Sparrow Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1377.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 48,
-                "offsetY": 0
-            }
-        }, {
-            "id": 516,
-            "name": "Lord of the Rings Frodo Baggins & One Ring",
-            "image": "https://cdn.custom-cursor.com/packs/516/ext/Lord of the Rings Frodo Baggins & One Ring.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1616,
-                "name": "Lord of the Rings One Ring Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1616.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1615,
-                "name": "Lord of the Rings Frodo Baggins Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1615.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 33,
-                "offsetY": 5
-            }
-        }, {
-            "id": 519,
-            "name": "Game of Thrones Jon Snow Longclaw Sword",
-            "image": "https://cdn.custom-cursor.com/packs/519/ext/Game of Thrones Jon Snow Longclaw Sword.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1622,
-                "name": "Game of Thrones Longclaw Sword Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1622.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 3,
-                "offsetY": 3
-            },
-            "pointer": {
-                "id": 1621,
-                "name": "Game of Thrones Jon Snow Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1621.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 60,
-                "offsetY": 4
-            }
-        }, {
-            "id": 545,
-            "name": "Indiana Jones Bullwhip",
-            "image": "https://cdn.custom-cursor.com/packs/545/ext/Indiana Jones Bullwhip.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1674,
-                "name": "Indiana Jones Bullwhip Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1674.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 1673,
-                "name": "Indiana Jones Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1673.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 45,
-                "offsetY": 5
-            }
-        }]
-    }, "job": {
-        "id": 9,
-        "name": "Job",
-        "slug": "job",
-        "image": "https://cdn.custom-cursor.com/collections/job.png",
-        "items": [{
-            "id": 67,
-            "name": "Radio Host",
-            "image": "https://cdn.custom-cursor.com/packs/67/ext/Radio Host.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 266,
-                "name": "Radio Host Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_266.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 265,
-                "name": "Radio Host Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_265.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 28,
-                "offsetY": 8
-            }
-        }, {
-            "id": 141,
-            "name": "Florist",
-            "image": "https://cdn.custom-cursor.com/packs/141/ext/Florist.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 562,
-                "name": "Florist Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_562.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 16,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 561,
-                "name": "Florist Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_561.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 18,
-                "offsetY": 8
-            }
-        }, {
-            "id": 142,
-            "name": "Gardener",
-            "image": "https://cdn.custom-cursor.com/packs/142/ext/Gardener.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 566,
-                "name": "Gardener Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_566.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 565,
-                "name": "Gardener Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_565.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 28,
-                "offsetY": 6
-            }
-        }, {
-            "id": 143,
-            "name": "Builder",
-            "image": "https://cdn.custom-cursor.com/packs/143/ext/Builder.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 570,
-                "name": "Builder Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_570.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 569,
-                "name": "Builder Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_569.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 18,
-                "offsetY": 6
-            }
-        }, {
-            "id": 148,
-            "name": "Astronaut",
-            "image": "https://cdn.custom-cursor.com/packs/148/ext/Astronaut.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 590,
-                "name": "Astronaut Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_590.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 14,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 589,
-                "name": "Astronaut Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_589.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 50,
-                "offsetY": 8
-            }
-        }, {
-            "id": 149,
-            "name": "Samurai",
-            "image": "https://cdn.custom-cursor.com/packs/149/ext/Samurai.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 594,
-                "name": "Samurai Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_594.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 2
-            },
-            "pointer": {
-                "id": 593,
-                "name": "Samurai Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_593.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 14,
-                "offsetY": 8
-            }
-        }, {
-            "id": 150,
-            "name": "Ninja",
-            "image": "https://cdn.custom-cursor.com/packs/150/ext/Ninja.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 598,
-                "name": "Ninja Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_598.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 597,
-                "name": "Ninja Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_597.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 6
-            }
-        }, {
-            "id": 152,
-            "name": "Barber",
-            "image": "https://cdn.custom-cursor.com/packs/152/ext/Barber.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 606,
-                "name": "Barber Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_606.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 6,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 605,
-                "name": "Barber Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_605.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 20,
-                "offsetY": 10
-            }
-        }, {
-            "id": 153,
-            "name": "Detective",
-            "image": "https://cdn.custom-cursor.com/packs/153/ext/Detective.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 610,
-                "name": "Detective Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_610.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 14,
-                "offsetY": 14
-            },
-            "pointer": {
-                "id": 609,
-                "name": "Detective Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_609.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 8,
-                "offsetY": 10
-            }
-        }, {
-            "id": 154,
-            "name": "Policeman",
-            "image": "https://cdn.custom-cursor.com/packs/154/ext/Policeman.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 614,
-                "name": "Policeman Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_614.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 613,
-                "name": "Policeman Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_613.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 24,
-                "offsetY": 8
-            }
-        }, {
-            "id": 155,
-            "name": "Doctor",
-            "image": "https://cdn.custom-cursor.com/packs/155/ext/Doctor.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 618,
-                "name": "Doctor Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_618.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 8,
-                "offsetY": 8
-            },
-            "pointer": {
-                "id": 617,
-                "name": "Doctor Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_617.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 50,
-                "offsetY": 8
-            }
-        }, {
-            "id": 156,
-            "name": "Master",
-            "image": "https://cdn.custom-cursor.com/packs/156/ext/Master.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 622,
-                "name": "Master Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_622.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 621,
-                "name": "Master Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_621.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 8,
-                "offsetY": 6
-            }
-        }]
-    }, "holidays": {
-        "id": 4,
-        "name": "Holidays",
-        "slug": "holidays",
-        "image": "https://cdn.custom-cursor.com/collections/coll_hollidays.png",
-        "items": [{
-            "id": 82,
-            "name": "Christmas Candies",
-            "image": "https://cdn.custom-cursor.com/packs/82/ext/Christmas Candies.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 326,
-                "name": "Christmas Candies Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2063.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 6,
-                "offsetY": 6
-            },
-            "pointer": {
-                "id": 325,
-                "name": "Christmas Candies Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2063.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 30,
-                "offsetY": 6
-            }
-        }, {
-            "id": 83,
-            "name": "Santa Hat",
-            "image": "https://cdn.custom-cursor.com/packs/83/ext/Santa Hat.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 330,
-                "name": "Santa Hat Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_330.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 329,
-                "name": "Santa Hat",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_329.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 12,
-                "offsetY": 8
-            }
-        }, {
-            "id": 86,
-            "name": "Valentine Heart",
-            "image": "https://cdn.custom-cursor.com/packs/86/ext/Valentine Heart.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 342,
-                "name": "Valentine Heart Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_342.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 341,
-                "name": "Valentine Heart",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_341.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            }
-        }, {
-            "id": 88,
-            "name": "Witch Broom and Hat",
-            "image": "https://cdn.custom-cursor.com/packs/88/ext/Witch Broom and Hat.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 350,
-                "name": "Witch Broom and Hat Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_350.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 349,
-                "name": "Witch Broom and Hat Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_349.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 34,
-                "offsetY": 6
-            }
-        }, {
-            "id": 89,
-            "name": "Christmas Tree and Bell",
-            "image": "https://cdn.custom-cursor.com/packs/89/ext/Christmas Tree and Bell.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 354,
-                "name": "Christmas Tree Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_354.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 353,
-                "name": "Christmas Tree",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_353.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 24,
-                "offsetY": 6
-            }
-        }, {
-            "id": 291,
-            "name": "Birthday",
-            "image": "https://cdn.custom-cursor.com/packs/291/ext/Birthday.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1166,
-                "name": "Birthday Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1166.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 1165,
-                "name": "Birthday Cursor",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1165.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 52,
-                "offsetY": 12
-            }
-        }, {
-            "id": 457,
-            "name": "Colorful Easter Egg and Bunny",
-            "image": "https://cdn.custom-cursor.com/packs/457/ext/Colorful Easter Egg and Bunny.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1498,
-                "name": "Colorful Easter Egg and Bunny Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1498.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 1497,
-                "name": "Colorful Easter Egg and Bunny Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1497.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 7,
-                "offsetY": 5
-            }
-        }, {
-            "id": 777,
-            "name": "Labor Day",
-            "image": "https://cdn.custom-cursor.com/packs/777/ext/Labor Day.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 2138,
-                "name": "Labor Day Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_2138.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 5,
-                "offsetY": 18
-            },
-            "pointer": {
-                "id": 2137,
-                "name": "Labor Day Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_2137.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 65,
-                "offsetY": 12
-            }
-        }, {
-            "id": 1270,
-            "name": "Thanksgiving Day Pilgrim Hat and Turkey",
-            "image": "https://cdn.custom-cursor.com/packs/1270/ext/Thanksgiving Day Pilgrim Hat and Turkey.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 3124,
-                "name": "Thanksgiving Day Pilgrim Hat and Turkey Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_3124.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 28,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 3123,
-                "name": "Thanksgiving Day Pilgrim Hat and Turkey Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_3123.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 66,
-                "offsetY": 10
-            }
-        }, {
-            "id": 1277,
-            "name": "Thanksgiving Day Indian and Pilgrim",
-            "image": "https://cdn.custom-cursor.com/packs/1277/ext/Thanksgiving Day Indian and Pilgrim.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 3138,
-                "name": "Thanksgiving Day Indian and Pilgrim Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_3138.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 3137,
-                "name": "Thanksgiving Day Indian and Pilgrim Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_3137.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 46,
-                "offsetY": 8
-            }
-        }, {
-            "id": 1278,
-            "name": "Thanksgiving Day Pumpkin Pie and Tea",
-            "image": "https://cdn.custom-cursor.com/packs/1278/ext/Thanksgiving Day Pumpkin Pie and Tea.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 3140,
-                "name": "Thanksgiving Day Pumpkin Pie and Tea Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_3140.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 3139,
-                "name": "Thanksgiving Day Pumpkin Pie and Tea Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_3139.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 44,
-                "offsetY": 6
-            }
-        }, {
-            "id": 1279,
-            "name": "Thanksgiving Day Parade Balloons",
-            "image": "https://cdn.custom-cursor.com/packs/1279/ext/Thanksgiving Day Parade Balloons.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 3142,
-                "name": "Thanksgiving Day Parade Balloons Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_3142.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 16,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 3141,
-                "name": "Thanksgiving Day Parade Balloons Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_3141.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 46,
-                "offsetY": 4
-            }
-        }]
-    }, "life-style": {
-        "id": 6,
-        "name": "Lifestyle",
-        "slug": "life-style",
-        "image": "https://cdn.custom-cursor.com/collections/coll_life_style.png",
-        "items": [{
-            "id": 103,
-            "name": "Skateboard",
-            "image": "https://cdn.custom-cursor.com/packs/103/ext/Skateboard.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 410,
-                "name": "Skateboard Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2108.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 8,
-                "offsetY": 6
-            },
-            "pointer": {
-                "id": 409,
-                "name": "Skateboard Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2108.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 16,
-                "offsetY": 4
-            }
-        }, {
-            "id": 106,
-            "name": "Sneaker",
-            "image": "https://cdn.custom-cursor.com/packs/106/ext/Sneaker.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 422,
-                "name": "Sneaker Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2095.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 6,
-                "offsetY": 8
-            },
-            "pointer": {
-                "id": 421,
-                "name": "Sneaker Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2095.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 8,
-                "offsetY": 6
-            }
-        }, {
-            "id": 109,
-            "name": "Ruler",
-            "image": "https://cdn.custom-cursor.com/packs/109/ext/Ruler.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 434,
-                "name": "Ruler Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_434.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 12,
-                "offsetY": 12
-            },
-            "pointer": {
-                "id": 433,
-                "name": "Ruler Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_433.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 60,
-                "offsetY": 6
-            }
-        }, {
-            "id": 110,
-            "name": "Pencil",
-            "image": "https://cdn.custom-cursor.com/packs/110/ext/Pencil.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 438,
-                "name": "Pencil Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_438.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 437,
-                "name": "pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_437.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 20,
-                "offsetY": 0
-            }
-        }, {
-            "id": 111,
-            "name": "Conical Flask",
-            "image": "https://cdn.custom-cursor.com/packs/111/ext/Conical Flask.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 442,
-                "name": "Conical Flask Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_442.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 441,
-                "name": "pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_441.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 15,
-                "offsetY": 0
-            }
-        }, {
-            "id": 112,
-            "name": "Marker",
-            "image": "https://cdn.custom-cursor.com/packs/112/ext/Marker.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 446,
-                "name": "Marker Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_446.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 445,
-                "name": "pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_445.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 19,
-                "offsetY": 0
-            }
-        }, {
-            "id": 113,
-            "name": "Tree Leaf",
-            "image": "https://cdn.custom-cursor.com/packs/113/ext/Tree Leaf.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 450,
-                "name": "Tree Leaf Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_450.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 6,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 449,
-                "name": "Tree Leaf Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_449.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            }
-        }, {
-            "id": 114,
-            "name": "Key and Lock",
-            "image": "https://cdn.custom-cursor.com/packs/114/ext/Key and Lock.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 454,
-                "name": "Key and Lock Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_454.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 2,
-                "offsetY": 6
-            },
-            "pointer": {
-                "id": 453,
-                "name": "Key and Lock Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_453.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 40,
-                "offsetY": 6
-            }
-        }, {
-            "id": 334,
-            "name": "Lego Brick",
-            "image": "https://cdn.custom-cursor.com/packs/334/ext/Lego Brick.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1252,
-                "name": "Lego Brick Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1252.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1251,
-                "name": "Lego Man Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1251.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 45,
-                "offsetY": 0
-            }
-        }, {
-            "id": 833,
-            "name": "Hair Brush and Hair Clip",
-            "image": "https://cdn.custom-cursor.com/packs/833/ext/Hair Brush and Hair Clip.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 2250,
-                "name": "Hair Brush and Hair Clip Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_2250.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 2249,
-                "name": "Hair Brush and Hair Clip Cursor Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_2249.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 13,
-                "offsetY": 8
-            }
-        }, {
-            "id": 1162,
-            "name": "Makeup Brush and Mirror",
-            "image": "https://cdn.custom-cursor.com/packs/1162/ext/Makeup Brush and Mirror.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 2908,
-                "name": "Makeup Brush and Mirror Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_2908.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 14,
-                "offsetY": 14
-            },
-            "pointer": {
-                "id": 2907,
-                "name": "Makeup Brush and Mirror Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_2907.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 30,
-                "offsetY": 12
-            }
-        }, {
-            "id": 1176,
-            "name": "Drumstick and Drum",
-            "image": "https://cdn.custom-cursor.com/packs/1176/ext/Drumstick and Drum.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 2936,
-                "name": "Drumstick and Drum Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_2936.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 2935,
-                "name": "Drumstick and Drum Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_2935.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 36,
-                "offsetY": 14
-            }
-        }]
-    }, "sport": {
-        "id": 7,
-        "name": "Sport",
-        "slug": "sport",
-        "image": "https://cdn.custom-cursor.com/collections/sport.png",
-        "items": [{
-            "id": 124,
-            "name": "Table Tennis",
-            "image": "https://cdn.custom-cursor.com/packs/124/ext/Table Tennis.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 494,
-                "name": "Table Tennis Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2139.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 20,
-                "offsetY": 8
-            },
-            "pointer": {
-                "id": 493,
-                "name": "Table Tennis Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2139.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 38,
-                "offsetY": 6
-            }
-        }, {
-            "id": 125,
-            "name": "Archery",
-            "image": "https://cdn.custom-cursor.com/packs/125/ext/Archery.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 498,
-                "name": "Archery Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2140.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 4,
-                "offsetY": 4
-            },
-            "pointer": {
-                "id": 497,
-                "name": "Archery Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2140.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 14,
-                "offsetY": 10
-            }
-        }, {
-            "id": 126,
-            "name": "Chess",
-            "image": "https://cdn.custom-cursor.com/packs/126/ext/Chess.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 502,
-                "name": "Chess Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2106.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 6,
-                "offsetY": 6
-            },
-            "pointer": {
-                "id": 501,
-                "name": "Chess Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2106.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 26,
-                "offsetY": 6
-            }
-        }, {
-            "id": 127,
-            "name": "Motorcycle Racing",
-            "image": "https://cdn.custom-cursor.com/packs/127/ext/Motorcycle Racing.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 506,
-                "name": "Motorcycle Racing Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2141.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 12,
-                "offsetY": 16
-            },
-            "pointer": {
-                "id": 505,
-                "name": "Motorcycle Racing Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2141.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 62,
-                "offsetY": 6
-            }
-        }, {
-            "id": 128,
-            "name": "Football",
-            "image": "https://cdn.custom-cursor.com/packs/128/ext/Football.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 510,
-                "name": "Football Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2126.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 8,
-                "offsetY": 8
-            },
-            "pointer": {
-                "id": 509,
-                "name": "Football Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2126.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 6
-            }
-        }, {
-            "id": 129,
-            "name": "Basketball",
-            "image": "https://cdn.custom-cursor.com/packs/129/ext/Basketball.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 514,
-                "name": "Basketball Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2138.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 12,
-                "offsetY": 8
-            },
-            "pointer": {
-                "id": 513,
-                "name": "Basketball",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2138.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 64,
-                "offsetY": 8
-            }
-        }, {
-            "id": 130,
-            "name": "Volleyball",
-            "image": "https://cdn.custom-cursor.com/packs/130/ext/Volleyball.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 518,
-                "name": "Volleyball Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/arrow2137.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 12,
-                "offsetY": 14
-            },
-            "pointer": {
-                "id": 517,
-                "name": "Volleyball Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/arrow2137.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 64,
-                "offsetY": 8
-            }
-        }, {
-            "id": 246,
-            "name": "Hockey",
-            "image": "https://cdn.custom-cursor.com/packs/246/ext/Hockey.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 982,
-                "name": "Hockey Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_982.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 981,
-                "name": "Hockey Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_981.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 16,
-                "offsetY": 0
-            }
-        }, {
-            "id": 328,
-            "name": "Baseball",
-            "image": "https://cdn.custom-cursor.com/packs/328/ext/Baseball.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1240,
-                "name": "Baseball Bat Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1240.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1239,
-                "name": "Baseball Glove Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1239.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 53,
-                "offsetY": 0
-            }
-        }, {
-            "id": 390,
-            "name": "Cheerleading",
-            "image": "https://cdn.custom-cursor.com/packs/390/ext/Cheerleading.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1364,
-                "name": "Cheerleading Megaphone Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1364.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1363,
-                "name": "Cheerleading Pom Pom",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1363.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 57,
-                "offsetY": 0
-            }
-        }, {
-            "id": 438,
-            "name": "Soccer Ball",
-            "image": "https://cdn.custom-cursor.com/packs/438/ext/Soccer Ball.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1460,
-                "name": "Soccer Ball Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1460.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 0,
-                "offsetY": 0
-            },
-            "pointer": {
-                "id": 1459,
-                "name": "Goalkeeper Glove Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1459.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 26,
-                "offsetY": 4
-            }
-        }, {
-            "id": 639,
-            "name": "Tennis",
-            "image": "https://cdn.custom-cursor.com/packs/639/ext/Tennis.png",
-            "count_download": 0,
-            "cursor": {
-                "id": 1862,
-                "name": "Tennis Cursor",
-                "path": "https://cdn.custom-cursor.com/db/cursor/pointer_1862.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 10,
-                "offsetY": 10
-            },
-            "pointer": {
-                "id": 1861,
-                "name": "Tennis Pointer",
-                "path": "https://cdn.custom-cursor.com/db/pointer/pointer_1861.png",
-                "width": 128,
-                "height": 128,
-                "offsetX": 57,
-                "offsetY": 5
-            }
-        }]
-    }
+  "solid": {
+    "id": "gen-solid",
+    "name": "Solid",
+    "slug": "solid",
+    "order": 0,
+    "image": "cursors/solid/ink/pack.png",
+    "items": [
+      {
+        "id": "gen-solid-ink",
+        "name": "Ink",
+        "image": "cursors/solid/ink/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-ink-cursor",
+          "name": "Ink cursor",
+          "path": "cursors/solid/ink/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/ink/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-ink-pointer",
+          "name": "Ink pointer",
+          "path": "cursors/solid/ink/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/ink/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#111827",
+            "#9ca3af"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-snow",
+        "name": "Snow",
+        "image": "cursors/solid/snow/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-snow-cursor",
+          "name": "Snow cursor",
+          "path": "cursors/solid/snow/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/snow/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-snow-pointer",
+          "name": "Snow pointer",
+          "path": "cursors/solid/snow/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/snow/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffffff",
+            "#94a3b8"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-slate",
+        "name": "Slate",
+        "image": "cursors/solid/slate/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-slate-cursor",
+          "name": "Slate cursor",
+          "path": "cursors/solid/slate/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/slate/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-slate-pointer",
+          "name": "Slate pointer",
+          "path": "cursors/solid/slate/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/slate/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#64748b"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-cherry",
+        "name": "Cherry",
+        "image": "cursors/solid/cherry/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-cherry-cursor",
+          "name": "Cherry cursor",
+          "path": "cursors/solid/cherry/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/cherry/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-cherry-pointer",
+          "name": "Cherry pointer",
+          "path": "cursors/solid/cherry/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/cherry/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ef4444"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-tangerine",
+        "name": "Tangerine",
+        "image": "cursors/solid/tangerine/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-tangerine-cursor",
+          "name": "Tangerine cursor",
+          "path": "cursors/solid/tangerine/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/tangerine/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-tangerine-pointer",
+          "name": "Tangerine pointer",
+          "path": "cursors/solid/tangerine/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/tangerine/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#f97316"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-honey",
+        "name": "Honey",
+        "image": "cursors/solid/honey/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-honey-cursor",
+          "name": "Honey cursor",
+          "path": "cursors/solid/honey/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/honey/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-honey-pointer",
+          "name": "Honey pointer",
+          "path": "cursors/solid/honey/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/honey/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#f5b301"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-lime",
+        "name": "Lime",
+        "image": "cursors/solid/lime/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-lime-cursor",
+          "name": "Lime cursor",
+          "path": "cursors/solid/lime/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/lime/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-lime-pointer",
+          "name": "Lime pointer",
+          "path": "cursors/solid/lime/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/lime/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#84cc16"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-emerald",
+        "name": "Emerald",
+        "image": "cursors/solid/emerald/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-emerald-cursor",
+          "name": "Emerald cursor",
+          "path": "cursors/solid/emerald/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/emerald/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-emerald-pointer",
+          "name": "Emerald pointer",
+          "path": "cursors/solid/emerald/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/emerald/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#10b981"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-lagoon",
+        "name": "Lagoon",
+        "image": "cursors/solid/lagoon/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-lagoon-cursor",
+          "name": "Lagoon cursor",
+          "path": "cursors/solid/lagoon/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/lagoon/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-lagoon-pointer",
+          "name": "Lagoon pointer",
+          "path": "cursors/solid/lagoon/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/lagoon/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#06b6d4"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-sky",
+        "name": "Sky",
+        "image": "cursors/solid/sky/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-sky-cursor",
+          "name": "Sky cursor",
+          "path": "cursors/solid/sky/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/sky/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-sky-pointer",
+          "name": "Sky pointer",
+          "path": "cursors/solid/sky/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/sky/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#3b82f6"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-grape",
+        "name": "Grape",
+        "image": "cursors/solid/grape/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-grape-cursor",
+          "name": "Grape cursor",
+          "path": "cursors/solid/grape/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/grape/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-grape-pointer",
+          "name": "Grape pointer",
+          "path": "cursors/solid/grape/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/grape/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#8b5cf6"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-bubblegum",
+        "name": "Bubblegum",
+        "image": "cursors/solid/bubblegum/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-bubblegum-cursor",
+          "name": "Bubblegum cursor",
+          "path": "cursors/solid/bubblegum/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/bubblegum/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-bubblegum-pointer",
+          "name": "Bubblegum pointer",
+          "path": "cursors/solid/bubblegum/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/bubblegum/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ec4899"
+          ]
+        }
+      }
+    ]
+  },
+  "gradient": {
+    "id": "gen-gradient",
+    "name": "Gradient",
+    "slug": "gradient",
+    "order": 1,
+    "image": "cursors/gradient/sunset/pack.png",
+    "items": [
+      {
+        "id": "gen-gradient-sunset",
+        "name": "Sunset",
+        "image": "cursors/gradient/sunset/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-sunset-cursor",
+          "name": "Sunset cursor",
+          "path": "cursors/gradient/sunset/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/sunset/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-sunset-pointer",
+          "name": "Sunset pointer",
+          "path": "cursors/gradient/sunset/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/sunset/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffb347",
+            "#ff2d78"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-ocean",
+        "name": "Ocean",
+        "image": "cursors/gradient/ocean/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-ocean-cursor",
+          "name": "Ocean cursor",
+          "path": "cursors/gradient/ocean/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/ocean/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-ocean-pointer",
+          "name": "Ocean pointer",
+          "path": "cursors/gradient/ocean/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/ocean/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#22d3ee",
+            "#1d4ed8"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-aurora",
+        "name": "Aurora",
+        "image": "cursors/gradient/aurora/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-aurora-cursor",
+          "name": "Aurora cursor",
+          "path": "cursors/gradient/aurora/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/aurora/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-aurora-pointer",
+          "name": "Aurora pointer",
+          "path": "cursors/gradient/aurora/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/aurora/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#34f5c5",
+            "#7c3aed"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-candy",
+        "name": "Candy",
+        "image": "cursors/gradient/candy/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-candy-cursor",
+          "name": "Candy cursor",
+          "path": "cursors/gradient/candy/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/candy/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-candy-pointer",
+          "name": "Candy pointer",
+          "path": "cursors/gradient/candy/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/candy/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ff9ac8",
+            "#8f7bff"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-citrus",
+        "name": "Citrus",
+        "image": "cursors/gradient/citrus/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-citrus-cursor",
+          "name": "Citrus cursor",
+          "path": "cursors/gradient/citrus/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/citrus/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-citrus-pointer",
+          "name": "Citrus pointer",
+          "path": "cursors/gradient/citrus/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/citrus/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#fde047",
+            "#f9572a"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-mint",
+        "name": "Mint",
+        "image": "cursors/gradient/mint/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-mint-cursor",
+          "name": "Mint cursor",
+          "path": "cursors/gradient/mint/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/mint/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-mint-pointer",
+          "name": "Mint pointer",
+          "path": "cursors/gradient/mint/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/mint/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#bbf7a0",
+            "#059669"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-berry",
+        "name": "Berry",
+        "image": "cursors/gradient/berry/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-berry-cursor",
+          "name": "Berry cursor",
+          "path": "cursors/gradient/berry/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/berry/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-berry-pointer",
+          "name": "Berry pointer",
+          "path": "cursors/gradient/berry/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/berry/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#d946ef",
+            "#e11d48"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-midnight",
+        "name": "Midnight",
+        "image": "cursors/gradient/midnight/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-midnight-cursor",
+          "name": "Midnight cursor",
+          "path": "cursors/gradient/midnight/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/midnight/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-midnight-pointer",
+          "name": "Midnight pointer",
+          "path": "cursors/gradient/midnight/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/midnight/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#6d8bff",
+            "#131a3a"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-peach",
+        "name": "Peach",
+        "image": "cursors/gradient/peach/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-peach-cursor",
+          "name": "Peach cursor",
+          "path": "cursors/gradient/peach/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/peach/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-peach-pointer",
+          "name": "Peach pointer",
+          "path": "cursors/gradient/peach/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/peach/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffe1a8",
+            "#ff6f91"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-flame",
+        "name": "Flame",
+        "image": "cursors/gradient/flame/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-flame-cursor",
+          "name": "Flame cursor",
+          "path": "cursors/gradient/flame/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/flame/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-flame-pointer",
+          "name": "Flame pointer",
+          "path": "cursors/gradient/flame/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/flame/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffd000",
+            "#e3170a"
+          ]
+        }
+      }
+    ]
+  },
+  "neon": {
+    "id": "gen-neon",
+    "name": "Neon",
+    "slug": "neon",
+    "order": 2,
+    "image": "cursors/neon/cyan/pack.png",
+    "items": [
+      {
+        "id": "gen-neon-cyan",
+        "name": "Neon Cyan",
+        "image": "cursors/neon/cyan/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-cyan-cursor",
+          "name": "Neon Cyan cursor",
+          "path": "cursors/neon/cyan/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/cyan/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/cyan/cursor-1.png",
+            "cursors/neon/cyan/cursor-2.png",
+            "cursors/neon/cyan/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-cyan-pointer",
+          "name": "Neon Cyan pointer",
+          "path": "cursors/neon/cyan/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/cyan/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/cyan/pointer-1.png",
+            "cursors/neon/cyan/pointer-2.png",
+            "cursors/neon/cyan/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#22e6ff"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-magenta",
+        "name": "Neon Magenta",
+        "image": "cursors/neon/magenta/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-magenta-cursor",
+          "name": "Neon Magenta cursor",
+          "path": "cursors/neon/magenta/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/magenta/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/magenta/cursor-1.png",
+            "cursors/neon/magenta/cursor-2.png",
+            "cursors/neon/magenta/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-magenta-pointer",
+          "name": "Neon Magenta pointer",
+          "path": "cursors/neon/magenta/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/magenta/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/magenta/pointer-1.png",
+            "cursors/neon/magenta/pointer-2.png",
+            "cursors/neon/magenta/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#ff3df2"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-lime",
+        "name": "Neon Lime",
+        "image": "cursors/neon/lime/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-lime-cursor",
+          "name": "Neon Lime cursor",
+          "path": "cursors/neon/lime/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/lime/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/lime/cursor-1.png",
+            "cursors/neon/lime/cursor-2.png",
+            "cursors/neon/lime/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-lime-pointer",
+          "name": "Neon Lime pointer",
+          "path": "cursors/neon/lime/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/lime/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/lime/pointer-1.png",
+            "cursors/neon/lime/pointer-2.png",
+            "cursors/neon/lime/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#a3ff12"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-orange",
+        "name": "Neon Orange",
+        "image": "cursors/neon/orange/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-orange-cursor",
+          "name": "Neon Orange cursor",
+          "path": "cursors/neon/orange/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/orange/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/orange/cursor-1.png",
+            "cursors/neon/orange/cursor-2.png",
+            "cursors/neon/orange/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-orange-pointer",
+          "name": "Neon Orange pointer",
+          "path": "cursors/neon/orange/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/orange/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/orange/pointer-1.png",
+            "cursors/neon/orange/pointer-2.png",
+            "cursors/neon/orange/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#ff9d0a"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-violet",
+        "name": "Neon Violet",
+        "image": "cursors/neon/violet/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-violet-cursor",
+          "name": "Neon Violet cursor",
+          "path": "cursors/neon/violet/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/violet/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/violet/cursor-1.png",
+            "cursors/neon/violet/cursor-2.png",
+            "cursors/neon/violet/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-violet-pointer",
+          "name": "Neon Violet pointer",
+          "path": "cursors/neon/violet/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/violet/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/violet/pointer-1.png",
+            "cursors/neon/violet/pointer-2.png",
+            "cursors/neon/violet/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#a67cff"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-yellow",
+        "name": "Neon Yellow",
+        "image": "cursors/neon/yellow/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-yellow-cursor",
+          "name": "Neon Yellow cursor",
+          "path": "cursors/neon/yellow/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/yellow/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/yellow/cursor-1.png",
+            "cursors/neon/yellow/cursor-2.png",
+            "cursors/neon/yellow/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-yellow-pointer",
+          "name": "Neon Yellow pointer",
+          "path": "cursors/neon/yellow/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/yellow/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/yellow/pointer-1.png",
+            "cursors/neon/yellow/pointer-2.png",
+            "cursors/neon/yellow/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#fff01f"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-red",
+        "name": "Neon Red",
+        "image": "cursors/neon/red/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-red-cursor",
+          "name": "Neon Red cursor",
+          "path": "cursors/neon/red/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/red/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/red/cursor-1.png",
+            "cursors/neon/red/cursor-2.png",
+            "cursors/neon/red/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-red-pointer",
+          "name": "Neon Red pointer",
+          "path": "cursors/neon/red/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/red/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/red/pointer-1.png",
+            "cursors/neon/red/pointer-2.png",
+            "cursors/neon/red/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#ff3b4e"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-ice",
+        "name": "Neon Ice",
+        "image": "cursors/neon/ice/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-ice-cursor",
+          "name": "Neon Ice cursor",
+          "path": "cursors/neon/ice/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/ice/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/ice/cursor-1.png",
+            "cursors/neon/ice/cursor-2.png",
+            "cursors/neon/ice/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-ice-pointer",
+          "name": "Neon Ice pointer",
+          "path": "cursors/neon/ice/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/ice/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/ice/pointer-1.png",
+            "cursors/neon/ice/pointer-2.png",
+            "cursors/neon/ice/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#eaf6ff"
+          ]
+        }
+      }
+    ]
+  },
+  "pixel": {
+    "id": "gen-pixel",
+    "name": "Pixel",
+    "slug": "pixel",
+    "order": 3,
+    "image": "cursors/pixel/classic/pack.png",
+    "items": [
+      {
+        "id": "gen-pixel-classic",
+        "name": "Pixel Classic",
+        "image": "cursors/pixel/classic/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-classic-cursor",
+          "name": "Pixel Classic cursor",
+          "path": "cursors/pixel/classic/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/classic/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-classic-pointer",
+          "name": "Pixel Classic pointer",
+          "path": "cursors/pixel/classic/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/classic/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ffffff",
+            "#141824"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-leaf",
+        "name": "Pixel Leaf",
+        "image": "cursors/pixel/leaf/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-leaf-cursor",
+          "name": "Pixel Leaf cursor",
+          "path": "cursors/pixel/leaf/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/leaf/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-leaf-pointer",
+          "name": "Pixel Leaf pointer",
+          "path": "cursors/pixel/leaf/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/leaf/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#8bd450"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-ruby",
+        "name": "Pixel Ruby",
+        "image": "cursors/pixel/ruby/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-ruby-cursor",
+          "name": "Pixel Ruby cursor",
+          "path": "cursors/pixel/ruby/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ruby/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-ruby-pointer",
+          "name": "Pixel Ruby pointer",
+          "path": "cursors/pixel/ruby/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ruby/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ff5d5d"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-sapphire",
+        "name": "Pixel Sapphire",
+        "image": "cursors/pixel/sapphire/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-sapphire-cursor",
+          "name": "Pixel Sapphire cursor",
+          "path": "cursors/pixel/sapphire/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/sapphire/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-sapphire-pointer",
+          "name": "Pixel Sapphire pointer",
+          "path": "cursors/pixel/sapphire/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/sapphire/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#4d9bff"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-gold",
+        "name": "Pixel Gold",
+        "image": "cursors/pixel/gold/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-gold-cursor",
+          "name": "Pixel Gold cursor",
+          "path": "cursors/pixel/gold/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/gold/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-gold-pointer",
+          "name": "Pixel Gold pointer",
+          "path": "cursors/pixel/gold/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/gold/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ffcf40"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-amethyst",
+        "name": "Pixel Amethyst",
+        "image": "cursors/pixel/amethyst/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-amethyst-cursor",
+          "name": "Pixel Amethyst cursor",
+          "path": "cursors/pixel/amethyst/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/amethyst/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-amethyst-pointer",
+          "name": "Pixel Amethyst pointer",
+          "path": "cursors/pixel/amethyst/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/amethyst/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#b085ff"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-rose",
+        "name": "Pixel Rose",
+        "image": "cursors/pixel/rose/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-rose-cursor",
+          "name": "Pixel Rose cursor",
+          "path": "cursors/pixel/rose/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/rose/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-rose-pointer",
+          "name": "Pixel Rose pointer",
+          "path": "cursors/pixel/rose/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/rose/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ff8ac4"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-ember",
+        "name": "Pixel Ember",
+        "image": "cursors/pixel/ember/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-ember-cursor",
+          "name": "Pixel Ember cursor",
+          "path": "cursors/pixel/ember/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ember/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-ember-pointer",
+          "name": "Pixel Ember pointer",
+          "path": "cursors/pixel/ember/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ember/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ff9547"
+          ]
+        }
+      }
+    ]
+  },
+  "objects": {
+    "id": "gen-objects",
+    "name": "Objects",
+    "slug": "objects",
+    "order": 4,
+    "image": "cursors/objects/stargazer/pack.png",
+    "items": [
+      {
+        "id": "gen-objects-stargazer",
+        "name": "Stargazer Wand",
+        "image": "cursors/objects/stargazer/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-stargazer-cursor",
+          "name": "Stargazer Wand cursor",
+          "path": "cursors/objects/stargazer/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 10,
+          "pressed": "cursors/objects/stargazer/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-stargazer-pointer",
+          "name": "Stargazer Wand pointer",
+          "path": "cursors/objects/stargazer/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 64,
+          "offsetY": 5,
+          "pressed": "cursors/objects/stargazer/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "stars",
+          "trail": "stars",
+          "colors": [
+            "#ffd23f",
+            "#ffb703",
+            "#fff3b0"
+          ],
+          "origin": [
+            19,
+            19
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-liftoff",
+        "name": "Liftoff",
+        "image": "cursors/objects/liftoff/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-liftoff-cursor",
+          "name": "Liftoff cursor",
+          "path": "cursors/objects/liftoff/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 10,
+          "pressed": "cursors/objects/liftoff/cursor-pressed.png",
+          "frames": [
+            "cursors/objects/liftoff/cursor-1.png",
+            "cursors/objects/liftoff/cursor-2.png",
+            "cursors/objects/liftoff/cursor-3.png"
+          ]
+        },
+        "fps": 9,
+        "pointer": {
+          "id": "gen-objects-liftoff-pointer",
+          "name": "Liftoff pointer",
+          "path": "cursors/objects/liftoff/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 38,
+          "offsetY": 38,
+          "pressed": "cursors/objects/liftoff/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "sparks",
+          "trail": "flame",
+          "colors": [
+            "#ffe066",
+            "#ff9f1c",
+            "#ff4d5a"
+          ],
+          "origin": [
+            86,
+            86
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-knight",
+        "name": "Knight",
+        "image": "cursors/objects/knight/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-knight-cursor",
+          "name": "Knight cursor",
+          "path": "cursors/objects/knight/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/knight/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-knight-pointer",
+          "name": "Knight pointer",
+          "path": "cursors/objects/knight/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 64,
+          "offsetY": 5,
+          "pressed": "cursors/objects/knight/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "slash",
+          "colors": [
+            "#aab4c5",
+            "#ffc928"
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-bright-idea",
+        "name": "Bright Idea",
+        "image": "cursors/objects/bright-idea/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-bright-idea-cursor",
+          "name": "Bright Idea cursor",
+          "path": "cursors/objects/bright-idea/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/bright-idea/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-bright-idea-pointer",
+          "name": "Bright Idea pointer",
+          "path": "cursors/objects/bright-idea/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 64,
+          "offsetY": 8,
+          "pressed": "cursors/objects/bright-idea/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "sparks",
+          "colors": [
+            "#ffd43b",
+            "#ff9f1c"
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-cupid",
+        "name": "Cupid",
+        "image": "cursors/objects/cupid/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-cupid-cursor",
+          "name": "Cupid cursor",
+          "path": "cursors/objects/cupid/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/cupid/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-cupid-pointer",
+          "name": "Cupid pointer",
+          "path": "cursors/objects/cupid/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 15,
+          "offsetY": 15,
+          "pressed": "cursors/objects/cupid/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "hearts",
+          "colors": [
+            "#ff4d6d",
+            "#ff8fa3"
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-air-mail",
+        "name": "Air Mail",
+        "image": "cursors/objects/air-mail/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-air-mail-cursor",
+          "name": "Air Mail cursor",
+          "path": "cursors/objects/air-mail/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/air-mail/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-air-mail-pointer",
+          "name": "Air Mail pointer",
+          "path": "cursors/objects/air-mail/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 21,
+          "offsetY": 21,
+          "pressed": "cursors/objects/air-mail/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "dashes",
+          "colors": [
+            "#94a3b8"
+          ],
+          "origin": [
+            51,
+            53
+          ]
+        }
+      }
+    ]
+  }
 }
