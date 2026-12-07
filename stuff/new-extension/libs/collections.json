@@ -1,0 +1,1666 @@
+{
+  "solid": {
+    "id": "gen-solid",
+    "name": "Solid",
+    "slug": "solid",
+    "order": 0,
+    "image": "cursors/solid/ink/pack.png",
+    "items": [
+      {
+        "id": "gen-solid-ink",
+        "name": "Ink",
+        "image": "cursors/solid/ink/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-ink-cursor",
+          "name": "Ink cursor",
+          "path": "cursors/solid/ink/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/ink/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-ink-pointer",
+          "name": "Ink pointer",
+          "path": "cursors/solid/ink/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/ink/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#111827",
+            "#9ca3af"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-snow",
+        "name": "Snow",
+        "image": "cursors/solid/snow/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-snow-cursor",
+          "name": "Snow cursor",
+          "path": "cursors/solid/snow/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/snow/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-snow-pointer",
+          "name": "Snow pointer",
+          "path": "cursors/solid/snow/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/snow/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffffff",
+            "#94a3b8"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-slate",
+        "name": "Slate",
+        "image": "cursors/solid/slate/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-slate-cursor",
+          "name": "Slate cursor",
+          "path": "cursors/solid/slate/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/slate/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-slate-pointer",
+          "name": "Slate pointer",
+          "path": "cursors/solid/slate/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/slate/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#64748b"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-cherry",
+        "name": "Cherry",
+        "image": "cursors/solid/cherry/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-cherry-cursor",
+          "name": "Cherry cursor",
+          "path": "cursors/solid/cherry/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/cherry/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-cherry-pointer",
+          "name": "Cherry pointer",
+          "path": "cursors/solid/cherry/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/cherry/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ef4444"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-tangerine",
+        "name": "Tangerine",
+        "image": "cursors/solid/tangerine/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-tangerine-cursor",
+          "name": "Tangerine cursor",
+          "path": "cursors/solid/tangerine/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/tangerine/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-tangerine-pointer",
+          "name": "Tangerine pointer",
+          "path": "cursors/solid/tangerine/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/tangerine/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#f97316"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-honey",
+        "name": "Honey",
+        "image": "cursors/solid/honey/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-honey-cursor",
+          "name": "Honey cursor",
+          "path": "cursors/solid/honey/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/honey/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-honey-pointer",
+          "name": "Honey pointer",
+          "path": "cursors/solid/honey/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/honey/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#f5b301"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-lime",
+        "name": "Lime",
+        "image": "cursors/solid/lime/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-lime-cursor",
+          "name": "Lime cursor",
+          "path": "cursors/solid/lime/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/lime/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-lime-pointer",
+          "name": "Lime pointer",
+          "path": "cursors/solid/lime/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/lime/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#84cc16"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-emerald",
+        "name": "Emerald",
+        "image": "cursors/solid/emerald/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-emerald-cursor",
+          "name": "Emerald cursor",
+          "path": "cursors/solid/emerald/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/emerald/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-emerald-pointer",
+          "name": "Emerald pointer",
+          "path": "cursors/solid/emerald/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/emerald/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#10b981"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-lagoon",
+        "name": "Lagoon",
+        "image": "cursors/solid/lagoon/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-lagoon-cursor",
+          "name": "Lagoon cursor",
+          "path": "cursors/solid/lagoon/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/lagoon/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-lagoon-pointer",
+          "name": "Lagoon pointer",
+          "path": "cursors/solid/lagoon/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/lagoon/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#06b6d4"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-sky",
+        "name": "Sky",
+        "image": "cursors/solid/sky/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-sky-cursor",
+          "name": "Sky cursor",
+          "path": "cursors/solid/sky/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/sky/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-sky-pointer",
+          "name": "Sky pointer",
+          "path": "cursors/solid/sky/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/sky/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#3b82f6"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-grape",
+        "name": "Grape",
+        "image": "cursors/solid/grape/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-grape-cursor",
+          "name": "Grape cursor",
+          "path": "cursors/solid/grape/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/grape/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-grape-pointer",
+          "name": "Grape pointer",
+          "path": "cursors/solid/grape/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/grape/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#8b5cf6"
+          ]
+        }
+      },
+      {
+        "id": "gen-solid-bubblegum",
+        "name": "Bubblegum",
+        "image": "cursors/solid/bubblegum/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-solid-bubblegum-cursor",
+          "name": "Bubblegum cursor",
+          "path": "cursors/solid/bubblegum/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 5,
+          "pressed": "cursors/solid/bubblegum/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-solid-bubblegum-pointer",
+          "name": "Bubblegum pointer",
+          "path": "cursors/solid/bubblegum/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/solid/bubblegum/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ec4899"
+          ]
+        }
+      }
+    ]
+  },
+  "gradient": {
+    "id": "gen-gradient",
+    "name": "Gradient",
+    "slug": "gradient",
+    "order": 1,
+    "image": "cursors/gradient/sunset/pack.png",
+    "items": [
+      {
+        "id": "gen-gradient-sunset",
+        "name": "Sunset",
+        "image": "cursors/gradient/sunset/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-sunset-cursor",
+          "name": "Sunset cursor",
+          "path": "cursors/gradient/sunset/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/sunset/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-sunset-pointer",
+          "name": "Sunset pointer",
+          "path": "cursors/gradient/sunset/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/sunset/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffb347",
+            "#ff2d78"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-ocean",
+        "name": "Ocean",
+        "image": "cursors/gradient/ocean/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-ocean-cursor",
+          "name": "Ocean cursor",
+          "path": "cursors/gradient/ocean/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/ocean/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-ocean-pointer",
+          "name": "Ocean pointer",
+          "path": "cursors/gradient/ocean/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/ocean/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#22d3ee",
+            "#1d4ed8"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-aurora",
+        "name": "Aurora",
+        "image": "cursors/gradient/aurora/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-aurora-cursor",
+          "name": "Aurora cursor",
+          "path": "cursors/gradient/aurora/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/aurora/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-aurora-pointer",
+          "name": "Aurora pointer",
+          "path": "cursors/gradient/aurora/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/aurora/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#34f5c5",
+            "#7c3aed"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-candy",
+        "name": "Candy",
+        "image": "cursors/gradient/candy/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-candy-cursor",
+          "name": "Candy cursor",
+          "path": "cursors/gradient/candy/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/candy/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-candy-pointer",
+          "name": "Candy pointer",
+          "path": "cursors/gradient/candy/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/candy/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ff9ac8",
+            "#8f7bff"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-citrus",
+        "name": "Citrus",
+        "image": "cursors/gradient/citrus/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-citrus-cursor",
+          "name": "Citrus cursor",
+          "path": "cursors/gradient/citrus/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/citrus/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-citrus-pointer",
+          "name": "Citrus pointer",
+          "path": "cursors/gradient/citrus/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/citrus/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#fde047",
+            "#f9572a"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-mint",
+        "name": "Mint",
+        "image": "cursors/gradient/mint/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-mint-cursor",
+          "name": "Mint cursor",
+          "path": "cursors/gradient/mint/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/mint/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-mint-pointer",
+          "name": "Mint pointer",
+          "path": "cursors/gradient/mint/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/mint/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#bbf7a0",
+            "#059669"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-berry",
+        "name": "Berry",
+        "image": "cursors/gradient/berry/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-berry-cursor",
+          "name": "Berry cursor",
+          "path": "cursors/gradient/berry/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/berry/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-berry-pointer",
+          "name": "Berry pointer",
+          "path": "cursors/gradient/berry/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/berry/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#d946ef",
+            "#e11d48"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-midnight",
+        "name": "Midnight",
+        "image": "cursors/gradient/midnight/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-midnight-cursor",
+          "name": "Midnight cursor",
+          "path": "cursors/gradient/midnight/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/midnight/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-midnight-pointer",
+          "name": "Midnight pointer",
+          "path": "cursors/gradient/midnight/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/midnight/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#6d8bff",
+            "#131a3a"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-peach",
+        "name": "Peach",
+        "image": "cursors/gradient/peach/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-peach-cursor",
+          "name": "Peach cursor",
+          "path": "cursors/gradient/peach/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/peach/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-peach-pointer",
+          "name": "Peach pointer",
+          "path": "cursors/gradient/peach/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/peach/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffe1a8",
+            "#ff6f91"
+          ]
+        }
+      },
+      {
+        "id": "gen-gradient-flame",
+        "name": "Flame",
+        "image": "cursors/gradient/flame/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-gradient-flame-cursor",
+          "name": "Flame cursor",
+          "path": "cursors/gradient/flame/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/gradient/flame/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-gradient-flame-pointer",
+          "name": "Flame pointer",
+          "path": "cursors/gradient/flame/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/gradient/flame/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "fade",
+          "colors": [
+            "#ffd000",
+            "#e3170a"
+          ]
+        }
+      }
+    ]
+  },
+  "neon": {
+    "id": "gen-neon",
+    "name": "Neon",
+    "slug": "neon",
+    "order": 2,
+    "image": "cursors/neon/cyan/pack.png",
+    "items": [
+      {
+        "id": "gen-neon-cyan",
+        "name": "Neon Cyan",
+        "image": "cursors/neon/cyan/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-cyan-cursor",
+          "name": "Neon Cyan cursor",
+          "path": "cursors/neon/cyan/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/cyan/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/cyan/cursor-1.png",
+            "cursors/neon/cyan/cursor-2.png",
+            "cursors/neon/cyan/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-cyan-pointer",
+          "name": "Neon Cyan pointer",
+          "path": "cursors/neon/cyan/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/cyan/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/cyan/pointer-1.png",
+            "cursors/neon/cyan/pointer-2.png",
+            "cursors/neon/cyan/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#22e6ff"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-magenta",
+        "name": "Neon Magenta",
+        "image": "cursors/neon/magenta/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-magenta-cursor",
+          "name": "Neon Magenta cursor",
+          "path": "cursors/neon/magenta/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/magenta/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/magenta/cursor-1.png",
+            "cursors/neon/magenta/cursor-2.png",
+            "cursors/neon/magenta/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-magenta-pointer",
+          "name": "Neon Magenta pointer",
+          "path": "cursors/neon/magenta/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/magenta/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/magenta/pointer-1.png",
+            "cursors/neon/magenta/pointer-2.png",
+            "cursors/neon/magenta/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#ff3df2"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-lime",
+        "name": "Neon Lime",
+        "image": "cursors/neon/lime/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-lime-cursor",
+          "name": "Neon Lime cursor",
+          "path": "cursors/neon/lime/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/lime/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/lime/cursor-1.png",
+            "cursors/neon/lime/cursor-2.png",
+            "cursors/neon/lime/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-lime-pointer",
+          "name": "Neon Lime pointer",
+          "path": "cursors/neon/lime/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/lime/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/lime/pointer-1.png",
+            "cursors/neon/lime/pointer-2.png",
+            "cursors/neon/lime/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#a3ff12"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-orange",
+        "name": "Neon Orange",
+        "image": "cursors/neon/orange/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-orange-cursor",
+          "name": "Neon Orange cursor",
+          "path": "cursors/neon/orange/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/orange/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/orange/cursor-1.png",
+            "cursors/neon/orange/cursor-2.png",
+            "cursors/neon/orange/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-orange-pointer",
+          "name": "Neon Orange pointer",
+          "path": "cursors/neon/orange/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/orange/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/orange/pointer-1.png",
+            "cursors/neon/orange/pointer-2.png",
+            "cursors/neon/orange/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#ff9d0a"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-violet",
+        "name": "Neon Violet",
+        "image": "cursors/neon/violet/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-violet-cursor",
+          "name": "Neon Violet cursor",
+          "path": "cursors/neon/violet/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/violet/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/violet/cursor-1.png",
+            "cursors/neon/violet/cursor-2.png",
+            "cursors/neon/violet/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-violet-pointer",
+          "name": "Neon Violet pointer",
+          "path": "cursors/neon/violet/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/violet/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/violet/pointer-1.png",
+            "cursors/neon/violet/pointer-2.png",
+            "cursors/neon/violet/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#a67cff"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-yellow",
+        "name": "Neon Yellow",
+        "image": "cursors/neon/yellow/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-yellow-cursor",
+          "name": "Neon Yellow cursor",
+          "path": "cursors/neon/yellow/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/yellow/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/yellow/cursor-1.png",
+            "cursors/neon/yellow/cursor-2.png",
+            "cursors/neon/yellow/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-yellow-pointer",
+          "name": "Neon Yellow pointer",
+          "path": "cursors/neon/yellow/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/yellow/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/yellow/pointer-1.png",
+            "cursors/neon/yellow/pointer-2.png",
+            "cursors/neon/yellow/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#fff01f"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-red",
+        "name": "Neon Red",
+        "image": "cursors/neon/red/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-red-cursor",
+          "name": "Neon Red cursor",
+          "path": "cursors/neon/red/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/red/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/red/cursor-1.png",
+            "cursors/neon/red/cursor-2.png",
+            "cursors/neon/red/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-red-pointer",
+          "name": "Neon Red pointer",
+          "path": "cursors/neon/red/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/red/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/red/pointer-1.png",
+            "cursors/neon/red/pointer-2.png",
+            "cursors/neon/red/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#ff3b4e"
+          ]
+        }
+      },
+      {
+        "id": "gen-neon-ice",
+        "name": "Neon Ice",
+        "image": "cursors/neon/ice/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-neon-ice-cursor",
+          "name": "Neon Ice cursor",
+          "path": "cursors/neon/ice/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 11,
+          "offsetY": 11,
+          "pressed": "cursors/neon/ice/cursor-pressed.png",
+          "frames": [
+            "cursors/neon/ice/cursor-1.png",
+            "cursors/neon/ice/cursor-2.png",
+            "cursors/neon/ice/cursor-3.png"
+          ]
+        },
+        "fps": 5,
+        "pointer": {
+          "id": "gen-neon-ice-pointer",
+          "name": "Neon Ice pointer",
+          "path": "cursors/neon/ice/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 9,
+          "pressed": "cursors/neon/ice/pointer-pressed.png",
+          "frames": [
+            "cursors/neon/ice/pointer-1.png",
+            "cursors/neon/ice/pointer-2.png",
+            "cursors/neon/ice/pointer-3.png"
+          ]
+        },
+        "effect": {
+          "click": "glow",
+          "trail": "neon",
+          "colors": [
+            "#eaf6ff"
+          ]
+        }
+      }
+    ]
+  },
+  "pixel": {
+    "id": "gen-pixel",
+    "name": "Pixel",
+    "slug": "pixel",
+    "order": 3,
+    "image": "cursors/pixel/classic/pack.png",
+    "items": [
+      {
+        "id": "gen-pixel-classic",
+        "name": "Pixel Classic",
+        "image": "cursors/pixel/classic/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-classic-cursor",
+          "name": "Pixel Classic cursor",
+          "path": "cursors/pixel/classic/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/classic/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-classic-pointer",
+          "name": "Pixel Classic pointer",
+          "path": "cursors/pixel/classic/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/classic/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ffffff",
+            "#141824"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-leaf",
+        "name": "Pixel Leaf",
+        "image": "cursors/pixel/leaf/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-leaf-cursor",
+          "name": "Pixel Leaf cursor",
+          "path": "cursors/pixel/leaf/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/leaf/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-leaf-pointer",
+          "name": "Pixel Leaf pointer",
+          "path": "cursors/pixel/leaf/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/leaf/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#8bd450"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-ruby",
+        "name": "Pixel Ruby",
+        "image": "cursors/pixel/ruby/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-ruby-cursor",
+          "name": "Pixel Ruby cursor",
+          "path": "cursors/pixel/ruby/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ruby/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-ruby-pointer",
+          "name": "Pixel Ruby pointer",
+          "path": "cursors/pixel/ruby/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ruby/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ff5d5d"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-sapphire",
+        "name": "Pixel Sapphire",
+        "image": "cursors/pixel/sapphire/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-sapphire-cursor",
+          "name": "Pixel Sapphire cursor",
+          "path": "cursors/pixel/sapphire/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/sapphire/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-sapphire-pointer",
+          "name": "Pixel Sapphire pointer",
+          "path": "cursors/pixel/sapphire/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/sapphire/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#4d9bff"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-gold",
+        "name": "Pixel Gold",
+        "image": "cursors/pixel/gold/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-gold-cursor",
+          "name": "Pixel Gold cursor",
+          "path": "cursors/pixel/gold/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/gold/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-gold-pointer",
+          "name": "Pixel Gold pointer",
+          "path": "cursors/pixel/gold/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/gold/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ffcf40"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-amethyst",
+        "name": "Pixel Amethyst",
+        "image": "cursors/pixel/amethyst/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-amethyst-cursor",
+          "name": "Pixel Amethyst cursor",
+          "path": "cursors/pixel/amethyst/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/amethyst/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-amethyst-pointer",
+          "name": "Pixel Amethyst pointer",
+          "path": "cursors/pixel/amethyst/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/amethyst/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#b085ff"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-rose",
+        "name": "Pixel Rose",
+        "image": "cursors/pixel/rose/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-rose-cursor",
+          "name": "Pixel Rose cursor",
+          "path": "cursors/pixel/rose/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/rose/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-rose-pointer",
+          "name": "Pixel Rose pointer",
+          "path": "cursors/pixel/rose/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/rose/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ff8ac4"
+          ]
+        }
+      },
+      {
+        "id": "gen-pixel-ember",
+        "name": "Pixel Ember",
+        "image": "cursors/pixel/ember/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-pixel-ember-cursor",
+          "name": "Pixel Ember cursor",
+          "path": "cursors/pixel/ember/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 8,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ember/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-pixel-ember-pointer",
+          "name": "Pixel Ember pointer",
+          "path": "cursors/pixel/ember/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 51,
+          "offsetY": 6,
+          "pressed": "cursors/pixel/ember/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "pixels",
+          "trail": "pixels",
+          "colors": [
+            "#ff9547"
+          ]
+        }
+      }
+    ]
+  },
+  "objects": {
+    "id": "gen-objects",
+    "name": "Objects",
+    "slug": "objects",
+    "order": 4,
+    "image": "cursors/objects/stargazer/pack.png",
+    "items": [
+      {
+        "id": "gen-objects-stargazer",
+        "name": "Stargazer Wand",
+        "image": "cursors/objects/stargazer/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-stargazer-cursor",
+          "name": "Stargazer Wand cursor",
+          "path": "cursors/objects/stargazer/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 10,
+          "pressed": "cursors/objects/stargazer/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-stargazer-pointer",
+          "name": "Stargazer Wand pointer",
+          "path": "cursors/objects/stargazer/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 64,
+          "offsetY": 5,
+          "pressed": "cursors/objects/stargazer/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "stars",
+          "trail": "stars",
+          "colors": [
+            "#ffd23f",
+            "#ffb703",
+            "#fff3b0"
+          ],
+          "origin": [
+            19,
+            19
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-liftoff",
+        "name": "Liftoff",
+        "image": "cursors/objects/liftoff/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-liftoff-cursor",
+          "name": "Liftoff cursor",
+          "path": "cursors/objects/liftoff/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 10,
+          "offsetY": 10,
+          "pressed": "cursors/objects/liftoff/cursor-pressed.png",
+          "frames": [
+            "cursors/objects/liftoff/cursor-1.png",
+            "cursors/objects/liftoff/cursor-2.png",
+            "cursors/objects/liftoff/cursor-3.png"
+          ]
+        },
+        "fps": 9,
+        "pointer": {
+          "id": "gen-objects-liftoff-pointer",
+          "name": "Liftoff pointer",
+          "path": "cursors/objects/liftoff/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 38,
+          "offsetY": 38,
+          "pressed": "cursors/objects/liftoff/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "sparks",
+          "trail": "flame",
+          "colors": [
+            "#ffe066",
+            "#ff9f1c",
+            "#ff4d5a"
+          ],
+          "origin": [
+            86,
+            86
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-knight",
+        "name": "Knight",
+        "image": "cursors/objects/knight/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-knight-cursor",
+          "name": "Knight cursor",
+          "path": "cursors/objects/knight/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/knight/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-knight-pointer",
+          "name": "Knight pointer",
+          "path": "cursors/objects/knight/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 64,
+          "offsetY": 5,
+          "pressed": "cursors/objects/knight/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "slash",
+          "colors": [
+            "#aab4c5",
+            "#ffc928"
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-bright-idea",
+        "name": "Bright Idea",
+        "image": "cursors/objects/bright-idea/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-bright-idea-cursor",
+          "name": "Bright Idea cursor",
+          "path": "cursors/objects/bright-idea/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/bright-idea/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-bright-idea-pointer",
+          "name": "Bright Idea pointer",
+          "path": "cursors/objects/bright-idea/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 64,
+          "offsetY": 8,
+          "pressed": "cursors/objects/bright-idea/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "sparks",
+          "colors": [
+            "#ffd43b",
+            "#ff9f1c"
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-cupid",
+        "name": "Cupid",
+        "image": "cursors/objects/cupid/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-cupid-cursor",
+          "name": "Cupid cursor",
+          "path": "cursors/objects/cupid/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/cupid/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-cupid-pointer",
+          "name": "Cupid pointer",
+          "path": "cursors/objects/cupid/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 15,
+          "offsetY": 15,
+          "pressed": "cursors/objects/cupid/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "hearts",
+          "colors": [
+            "#ff4d6d",
+            "#ff8fa3"
+          ]
+        }
+      },
+      {
+        "id": "gen-objects-air-mail",
+        "name": "Air Mail",
+        "image": "cursors/objects/air-mail/pack.png",
+        "count_download": 0,
+        "bundled": true,
+        "cursor": {
+          "id": "gen-objects-air-mail-cursor",
+          "name": "Air Mail cursor",
+          "path": "cursors/objects/air-mail/cursor.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 9,
+          "offsetY": 9,
+          "pressed": "cursors/objects/air-mail/cursor-pressed.png"
+        },
+        "pointer": {
+          "id": "gen-objects-air-mail-pointer",
+          "name": "Air Mail pointer",
+          "path": "cursors/objects/air-mail/pointer.png",
+          "width": 128,
+          "height": 128,
+          "offsetX": 21,
+          "offsetY": 21,
+          "pressed": "cursors/objects/air-mail/pointer-pressed.png"
+        },
+        "effect": {
+          "click": "ripple",
+          "trail": "dashes",
+          "colors": [
+            "#94a3b8"
+          ],
+          "origin": [
+            51,
+            53
+          ]
+        }
+      }
+    ]
+  }
+}
