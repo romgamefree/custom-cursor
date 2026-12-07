@@ -7,40 +7,11 @@ const elements = {
   size: document.querySelector('#size-input'),
   output: document.querySelector('#size-output'),
   status: document.querySelector('#status'),
+  effects: document.querySelector('#effects-input'),
   clear: document.querySelector('#clear-button')
 };
 
 function setStatus(message) { elements.status.textContent = message; }
-
-function resizeImage(path, size) {
-  return fetch(path)
-    .then(response => response.blob())
-    .then(blob => createImageBitmap(blob))
-    .then(image => {
-      const canvas = document.createElement('canvas');
-      canvas.width = size;
-      canvas.height = size;
-      const context = canvas.getContext('2d');
-      context.imageSmoothingEnabled = true;
-      context.imageSmoothingQuality = 'high';
-      context.drawImage(image, 0, 0, size, size);
-      image.close();
-      return canvas.toDataURL('image/png');
-    });
-}
-
-async function scalePack(pack, size) {
-  const ratio = 128 / size;
-  const selected = structuredClone(pack);
-  for (const part of ['cursor', 'pointer']) {
-    if (!selected[part]) continue;
-    selected[part].originalPath ||= selected[part].path;
-    selected[part].path = await resizeImage(selected[part].originalPath, size);
-    selected[part].offsetSizeX = Math.floor((selected[part].offsetX || 0) / ratio);
-    selected[part].offsetSizeY = Math.floor((selected[part].offsetY || 0) / ratio);
-  }
-  return selected;
-}
 
 async function sendToTabs(message) {
   const tabs = await chrome.tabs.query({});
@@ -66,8 +37,11 @@ async function clearCursor() {
   render();
 }
 
+// Storage returns collections in key order, so bundled ones carry an explicit
+// `order`; collections installed from a web page follow them.
 function allPacks() {
-  return Object.values(state.collections).flatMap(collection =>
+  const ordered = Object.values(state.collections).sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity));
+  return ordered.flatMap(collection =>
     (collection.items || []).map(pack => ({ pack, collection: collection.name }))
   );
 }
@@ -133,13 +107,13 @@ function render() {
 }
 
 async function init() {
-  const saved = await storage.get(['selected', 'size', 'collection']);
+  const saved = await storage.get(['selected', 'size', 'effects']);
+  elements.effects.checked = saved.effects ?? true;
   state.selected = saved.selected || null;
   state.size = Number(saved.size) || DEFAULT_SIZE;
   elements.size.value = state.size;
   elements.output.value = `${state.size}px`;
-  state.collections = saved.collection || await fetch(chrome.runtime.getURL('libs/collections.json')).then(response => response.json());
-  if (!saved.collection) await storage.set({ collection: state.collections });
+  state.collections = await syncBundledCollections();
   state.openCollections = new Set(Object.values(state.collections).map(collection => collection.name));
   render();
 }
@@ -149,6 +123,11 @@ elements.size.addEventListener('input', async event => {
   state.size = Number(event.target.value);
   elements.output.value = `${state.size}px`;
   if (state.selected) await applyPack(state.selected);
+});
+elements.effects.addEventListener('change', async () => {
+  await storage.set({ effects: elements.effects.checked });
+  await sendToTabs({ action: 'changeCursorPack' });
+  setStatus(elements.effects.checked ? 'Effects on' : 'Effects off');
 });
 elements.clear.addEventListener('click', clearCursor);
 storage.onChanged.addListener(changes => {
