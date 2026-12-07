@@ -2,6 +2,14 @@
   if (globalThis.customCursorContentLoaded) return;
   globalThis.customCursorContentLoaded = true;
 
+  if (window === window.top && location.origin === 'https://custom-cursor-4tf.pages.dev') {
+    const publishExtensionId = () => {
+      document.documentElement.setAttribute('data-custom-cursor-extension-id', chrome.runtime.id);
+    };
+    if (document.documentElement) publishExtensionId();
+    else document.addEventListener('DOMContentLoaded', publishExtensionId, { once: true });
+  }
+
   const STYLE_ID = 'vanilla-custom-cursor';
   const POINTER_TARGETS = ['a', 'button', '[role="button"]', 'input', 'textarea', 'select'];
   const DEFAULT_FPS = 6;

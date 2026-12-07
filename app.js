@@ -1,8 +1,9 @@
-﻿const EXTENSION_ID = 'hkpjdenplgfaklikdhipbalcgjpbjkdg'
+﻿const EXTENSION_ID = 'jdmjkpkkhbepkcpeepojhpfbgncopflb'
 const params = new URLSearchParams(location.search)
 const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname)
 const localExtensionId = isLocal ? params.get('extensionId') : null
-const extensionId = localExtensionId || (isLocal ? 'jdmjkpkkhbepkcpeepojhpfbgncopflb' : EXTENSION_ID)
+const defaultExtensionId = isLocal ? 'jdmjkpkkhbepkcpeepojhpfbgncopflb' : EXTENSION_ID
+const extensionIdAttribute = 'data-custom-cursor-extension-id'
 const state = { items: [], config: null, query: params.get('q') || '', category: 'all', readyOnly: false }
 const rows = document.querySelector('#cursorRows')
 const searchInput = document.querySelector('#searchInput')
@@ -24,8 +25,9 @@ function notify(message) {
 function sendExtensionMessage(message) {
   return new Promise((resolve, reject) => {
     const runtime = chromeRuntime()
+    const extensionId = localExtensionId || document.documentElement.getAttribute(extensionIdAttribute) || defaultExtensionId
     if (!/^[a-p]{32}$/.test(extensionId)) return reject(new Error('Invalid Chrome extension ID. Copy it from chrome://extensions.'))
-    if (!runtime?.sendMessage) return reject(new Error('Open this page in Chrome with the extension installed.'))
+    if (!runtime?.sendMessage) return reject(new Error('Open this page in Brave or Chrome with the extension installed.'))
     runtime.sendMessage(extensionId, message, (response) => {
       if (runtime.lastError) return reject(new Error(runtime.lastError.message || 'Extension did not respond.'))
       if (response?.error) return reject(new Error(response.error))

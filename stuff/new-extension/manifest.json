@@ -24,8 +24,7 @@
     "matches": [
       "http://localhost/*",
       "http://127.0.0.1/*",
-      "https://custom-cursor.com/*",
-      "https://www.custom-cursor.com/*"
+      "https://custom-cursor-4tf.pages.dev/*"
     ]
   },
   "web_accessible_resources": [

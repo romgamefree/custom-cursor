@@ -1,5 +1,5 @@
 ﻿// Shared by the popup (script tag) and the service worker (importScripts).
-const CURSOR_SITE_URL = 'http://127.0.0.1:8765/';
+const CURSOR_SITE_URL = 'https://custom-cursor-4tf.pages.dev/';
 const ART_SIZE = 128;
 
 function resolveSiteImage(path) {

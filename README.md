@@ -8,8 +8,6 @@ Connect the website repository to Cloudflare Pages. Set the production branch to
 
 ## Connect the extension
 
-Set `CURSOR_SITE_URL` in `new-extension/libs/library.js` to the published site URL with a trailing slash. Add the site hostname to `externally_connectable.matches` in the extension manifest to enable the site's **Add** button, and set `EXTENSION_ID` in `app.js` to the installed extension ID.
+Load `stuff/new-extension` as an unpacked extension. It reads the catalog and images from [the deployed Cloudflare Pages site](https://custom-cursor-4tf.pages.dev/). The bundled catalog is available as a fallback and resolves image paths to the same site.
 
-For local development, run `python3 -m http.server 8765 --bind 127.0.0.1 --directory web-static` from the parent repo. The extension points to that local URL until the production URL is configured.
-
-To connect an unpacked extension without editing the website, copy its ID from `chrome://extensions` and open `http://127.0.0.1:8765/?extensionId=YOUR_ID` in the same Chrome profile.
+For **Add**, deploy the updated `app.js` to the website, reload the unpacked extension, then refresh the web page. The website reads the ID announced by the extension.
