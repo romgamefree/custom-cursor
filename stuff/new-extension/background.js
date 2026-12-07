@@ -18,7 +18,12 @@ async function rotateCursor() {
   const nextId = favorites[(currentIndex + 1) % favorites.length];
   const nextPack = packs.find(pack => pack.id === nextId);
   if (!nextPack) return;
-  await chrome.storage.local.set({ selected: await scalePack(nextPack, size) });
+  const nextSelected = await scalePack(nextPack, size);
+  await updateCursorCatalog(async () => {
+    const latest = await chrome.storage.local.get(['selected', 'favorites']);
+    if (latest.selected?.id !== selected?.id || !latest.favorites?.includes(nextId)) return;
+    await chrome.storage.local.set({ selected: nextSelected });
+  });
 }
 
 async function initializeOpenTabs() {
@@ -54,9 +59,50 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   return false;
 });
 
+async function changePackMembership(message) {
+  const { action, slug, pack, category } = message;
+  const id = action === 'remove_pack' ? message.id : pack?.id;
+  if (typeof slug !== 'string' || !/^[a-z0-9-]+$/.test(slug) ||
+      !['string', 'number'].includes(typeof id) || String(id) === '' ||
+      (action === 'install_pack' && (!category?.name || !pack?.cursor?.path || !pack?.pointer?.path))) {
+    throw new Error('Invalid cursor pack');
+  }
+
+  return updateCursorCatalog(async () => {
+    const { collection = {}, removedPacks = [], favorites = [], selected } =
+      await chrome.storage.local.get(['collection', 'removedPacks', 'favorites', 'selected']);
+    const group = Object.hasOwn(collection, slug) ? collection[slug] : null;
+    const items = (group?.items || []).filter(item => String(item.id) !== String(id));
+    const removed = new Set(removedPacks);
+    const key = cursorPackKey(slug, id);
+    const changes = { collection };
+    if (action === 'remove_pack') {
+      removed.add(key);
+      if (items.length) collection[slug] = { ...group, items };
+      else delete collection[slug];
+      changes.favorites = favorites.filter(favorite => String(favorite) !== String(id));
+      if (selected && String(selected.id) === String(id)) changes.selected = null;
+    } else {
+      removed.delete(key);
+      collection[slug] = { id: category.id, name: category.name, slug, image: pack.image, ...group, items: [...items, pack] };
+    }
+    changes.removedPacks = [...removed];
+    await chrome.storage.local.set(changes);
+    return { collection };
+  });
+}
+
 chrome.runtime.onMessageExternal.addListener((message, sender, sendResponse) => {
   if (message.action === 'get_config') {
-    syncSiteCollections().catch(() => undefined).then(() => chrome.storage.local.get(null)).then(sendResponse);
+    syncSiteCollections().catch(() => undefined)
+      .then(() => chrome.storage.local.get(null))
+      .then(config => sendResponse({ ...config, supportsPackManagement: true }))
+      .catch(error => sendResponse({ error: error.message }));
+    return true;
+  }
+
+  if (message.action === 'install_pack' || message.action === 'remove_pack') {
+    changePackMembership(message).then(sendResponse).catch(error => sendResponse({ error: error.message }));
     return true;
   }
 
@@ -68,9 +114,11 @@ chrome.runtime.onMessageExternal.addListener((message, sender, sendResponse) => 
       return false;
     }
 
-    chrome.storage.local.get('collection').then(({ collection: saved = {} }) => {
+    updateCursorCatalog(async () => {
+      const { collection: saved = {}, removedPacks = [] } = await chrome.storage.local.get(['collection', 'removedPacks']);
       saved[slug] = collection;
-      return chrome.storage.local.set({ collection: saved });
+      const installedKeys = new Set((collection.items || []).map(pack => cursorPackKey(slug, pack.id)));
+      return chrome.storage.local.set({ collection: saved, removedPacks: removedPacks.filter(key => !installedKeys.has(key)) });
     }).then(() => sendResponse({ status: true, action: 'install_collection' }))
       .catch(error => sendResponse({ error: error.message }));
     return true;

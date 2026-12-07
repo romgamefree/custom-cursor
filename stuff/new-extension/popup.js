@@ -135,6 +135,14 @@ elements.effects.addEventListener('change', async () => {
 });
 elements.clear.addEventListener('click', clearCursor);
 storage.onChanged.addListener(changes => {
-  if (changes.selected) { state.selected = changes.selected.newValue || null; render(); }
+  if (changes.collection) {
+    const previousNames = new Set(Object.values(state.collections).map(group => group.name));
+    state.collections = changes.collection.newValue || {};
+    for (const group of Object.values(state.collections)) {
+      if (!previousNames.has(group.name)) state.openCollections.add(group.name);
+    }
+  }
+  if (changes.selected) state.selected = changes.selected.newValue || null;
+  if (changes.collection || changes.selected) render();
 });
 init().catch(error => setStatus(`Could not load cursors: ${error.message}`));

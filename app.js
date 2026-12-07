@@ -4,7 +4,7 @@ const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname)
 const localExtensionId = isLocal ? params.get('extensionId') : null
 const defaultExtensionId = isLocal ? 'jdmjkpkkhbepkcpeepojhpfbgncopflb' : EXTENSION_ID
 const extensionIdAttribute = 'data-custom-cursor-extension-id'
-const state = { items: [], config: null, query: params.get('q') || '', category: 'all', readyOnly: false }
+const state = { items: [], config: null, query: params.get('q') || '', category: 'all', readyOnly: false, pending: null }
 const rows = document.querySelector('#cursorRows')
 const searchInput = document.querySelector('#searchInput')
 const categorySelect = document.querySelector('#categorySelect')
@@ -71,7 +71,9 @@ function render() {
   rows.innerHTML = items.map(item => {
     const installed = isInstalled(item)
     const ready = hasAssets(item)
-    const button = installed ? 'Added' : ready ? 'Add' : 'Missing data'
+    const pending = state.pending === item
+    const requiresUpdate = installed && !state.config?.supportsPackManagement
+    const button = requiresUpdate ? 'Reload extension' : installed ? (pending ? 'Removing…' : 'Remove') : pending ? 'Adding…' : ready ? 'Add' : 'Missing data'
     const status = installed ? '<span class="status added">In extension</span>' : ready ? '<span class="status ready">Ready</span>' : '<span class="status">Needs cursor + pointer</span>'
     return `<tr>
       <td><div class="pack-cell"><img class="pack-image" src="${item.pack.image || ''}" alt="" loading="lazy"><span class="pack-name"><strong>${item.name}</strong><small>${item.slug || item.id}</small></span></div></td>
@@ -79,7 +81,7 @@ function render() {
       <td>${assetCell(item.cursor, 'Cursor')}</td>
       <td>${assetCell(item.pointer, 'Pointer')}</td>
       <td>${status}</td>
-      <td><button class="add-button" data-add-id="${item.id}" ${installed || !ready ? 'disabled' : ''}>${button}</button></td>
+      <td><button class="add-button ${installed ? 'remove-button' : ''}" data-pack-id="${item.id}" data-category="${item.category.slug}" ${!state.config || state.pending || requiresUpdate || (!installed && !ready) ? 'disabled' : ''}>${button}</button></td>
     </tr>`
   }).join('')
 }
@@ -124,29 +126,34 @@ async function preparePack(item) {
   return { ...item.pack, bundled: false, image, cursor, pointer }
 }
 
-async function addItem(item) {
-  if (isInstalled(item)) return
-  const button = document.querySelector(`[data-add-id="${item.id}"]`)
-  if (button) { button.disabled = true; button.textContent = 'Adding…' }
+async function toggleItem(item) {
+  if (state.pending || !state.config) return
+  const removing = isInstalled(item)
+  state.pending = item
+  render()
   try {
-    const pack = await preparePack(item)
-    const existing = state.config?.collection?.[item.category.slug]
-    const items = [...(existing?.items || []).filter(candidate => String(candidate.id) !== String(pack.id)), pack]
-    const collection = {
-      ...(existing || {}),
-      id: item.category.id,
-      name: item.category.name,
-      slug: item.category.slug,
-      image: pack.image,
-      items
+    const slug = item.category.slug
+    if (state.config.supportsPackManagement) {
+      const message = removing
+        ? { action: 'remove_pack', slug, id: item.id }
+        : { action: 'install_pack', slug, category: item.category, pack: await preparePack(item) }
+      const { collection } = await sendExtensionMessage(message)
+      if (!collection) throw new Error('Reload the extension to manage cursor packs.')
+      state.config = { ...state.config, collection }
+    } else {
+      if (removing) throw new Error('Reload version 1.0.1 of the extension to remove cursor packs.')
+      const pack = await preparePack(item)
+      const existing = state.config.collection?.[slug]
+      const collection = { ...item.category, image: pack.image, ...existing, items: [...(existing?.items || []), pack] }
+      await sendExtensionMessage({ action: 'install_collection', slug, name: slug, collection })
+      state.config = await sendExtensionMessage({ action: 'get_config' })
     }
-    await sendExtensionMessage({ action: 'install_collection', name: collection.slug, slug: collection.slug, collection })
-    state.config = await sendExtensionMessage({ action: 'get_config' })
-    notify(`${item.name} added to ${item.category.name}`)
-    render()
+    notify(`${item.name} ${removing ? 'removed from extension' : 'added to extension'}`)
   } catch (error) {
-    if (button) { button.disabled = false; button.textContent = 'Add' }
-    notify(error instanceof Error ? error.message : 'Unable to add cursor')
+    notify(error instanceof Error ? error.message : 'Unable to update cursor')
+  } finally {
+    state.pending = null
+    render()
   }
 }
 
@@ -155,6 +162,9 @@ async function loadExtension() {
     state.config = await sendExtensionMessage({ action: 'get_config' })
     extensionState.textContent = 'Extension connected'
     extensionState.dataset.state = 'ready'
+    if (!state.config.supportsPackManagement) {
+      document.querySelector('#pageNote').textContent = 'To remove cursor packs, reload extension version 1.0.1 from stuff/new-extension.'
+    }
   } catch (error) {
     extensionState.textContent = 'Extension not connected'
     extensionState.dataset.state = 'error'
@@ -195,7 +205,9 @@ searchInput.addEventListener('input', event => { state.query = event.target.valu
 categorySelect.addEventListener('change', event => { state.category = event.target.value; render() })
 readyOnly.addEventListener('change', event => { state.readyOnly = event.target.checked; render() })
 rows.addEventListener('click', event => {
-  const button = event.target.closest('[data-add-id]')
-  if (button) addItem(state.items.find(item => String(item.id) === String(button.dataset.addId)))
+  const button = event.target.closest('[data-pack-id]')
+  if (!button) return
+  const item = state.items.find(item => String(item.id) === button.dataset.packId && item.category.slug === button.dataset.category)
+  if (item) toggleItem(item)
 })
 boot()

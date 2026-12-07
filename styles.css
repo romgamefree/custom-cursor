@@ -1,4 +1,4 @@
-:root { color-scheme: light; --bg: #f3f7f8; --panel: #fff; --ink: #172126; --muted: #718087; --line: #dce6e8; --blue: #168ce5; --purple: #a875df; --green: #16835a; --red: #bd4b62; }
+﻿:root { color-scheme: light; --bg: #f3f7f8; --panel: #fff; --ink: #172126; --muted: #718087; --line: #dce6e8; --blue: #168ce5; --purple: #a875df; --green: #16835a; --red: #bd4b62; }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--ink); background: var(--bg); font: 14px/1.45 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 button, input, select { font: inherit; }
@@ -38,6 +38,8 @@ tbody tr:hover { background: #fbfdff; }
 .status.added { color: var(--purple); font-weight: 700; }
 .add-button { min-width: 82px; height: 35px; padding: 0 12px; border: 0; border-radius: 7px; color: white; background: var(--blue); font-weight: 750; cursor: pointer; }
 .add-button:hover { background: #0f79c6; }
+.remove-button { color: #9f1239; background: #fff1f2; }
+.remove-button:hover { background: #ffe4e6; }
 .add-button:disabled { color: #8d9b9f; background: #e7eef0; cursor: not-allowed; }
 .loading, .empty { padding: 40px 15px; color: var(--muted); text-align: center; }
 .page-note { color: var(--muted); font-size: 12px; }

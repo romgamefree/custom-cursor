@@ -39,7 +39,19 @@ async function loadCatalog(url, options) {
   ]));
 }
 
-async function syncSiteCollections() {
+function updateCursorCatalog(update) {
+  return navigator.locks.request('cursor-catalog', update);
+}
+
+function cursorPackKey(slug, id) {
+  return `${slug}/${id}`;
+}
+
+function syncSiteCollections() {
+  return updateCursorCatalog(refreshSiteCollections);
+}
+
+async function refreshSiteCollections() {
   const catalogUrl = new URL('libs/collections.json', CURSOR_SITE_URL).href;
   let collection;
   let cachedCatalogUrl = catalogUrl;
@@ -52,7 +64,7 @@ async function syncSiteCollections() {
     cachedCatalogUrl = null;
   }
 
-  const saved = await chrome.storage.local.get('collection');
+  const saved = await chrome.storage.local.get(['collection', 'removedPacks']);
   for (const [slug, group] of Object.entries(saved.collection || {})) {
     const remote = Object.hasOwn(collection, slug) ? collection[slug] : null;
     const remoteIds = new Set((remote?.items || []).map(pack => String(pack.id)));
@@ -62,8 +74,14 @@ async function syncSiteCollections() {
     if (!items.length) continue;
     Object.defineProperty(collection, slug, {
       enumerable: true,
+      configurable: true,
       value: remote ? { ...remote, items: [...remote.items, ...items] } : { ...group, items }
     });
+  }
+  const removed = new Set(saved.removedPacks);
+  for (const [slug, group] of Object.entries(collection)) {
+    group.items = group.items.filter(pack => !removed.has(cursorPackKey(slug, pack.id)));
+    if (!group.items.length) delete collection[slug];
   }
   await chrome.storage.local.set({ collection, catalogUrl: cachedCatalogUrl });
   return collection;
