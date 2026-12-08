@@ -25,7 +25,14 @@
     document.body?.style.removeProperty('cursor');
   }
 
-  const cursorValue = (asset, path, fallback) => `url("${path}") ${asset.offsetSizeX || 0} ${asset.offsetSizeY || 0}, ${fallback}`;
+  // `sharpPath` is the same image with more pixels, for high-density screens.
+  // The hotspot is given in cursor pixels either way.
+  const cursorValue = (asset, path, sharpPath, fallback) => {
+    const image = sharpPath ? `image-set(url("${path}") 1x, url("${sharpPath}") ${asset.sharp.scale}x)` : `url("${path}")`;
+    return `${image} ${asset.offsetSizeX || 0} ${asset.offsetSizeY || 0}, ${fallback}`;
+  };
+  const baseValue = (asset, fallback) => cursorValue(asset, asset.path, asset.sharp?.path, fallback);
+  const pressedValue = (asset, fallback) => cursorValue(asset, asset.pressed, asset.sharp?.pressed, fallback);
 
   // Chrome does not animate cursor images, so an animated pack is a list of
   // frames swapped on a timer. The rules read the current image from a custom
@@ -33,7 +40,7 @@
   // timer only runs while the pointer is over this document and the tab is visible.
   function animateFrames(declaration, tracks, fps) {
     const animated = tracks
-      .map(([name, asset, fallback]) => [name, [asset.path, ...(asset.frames || [])].map(path => cursorValue(asset, path, fallback))])
+      .map(([name, asset, fallback]) => [name, [baseValue(asset, fallback), ...(asset.frames || []).map((path, frame) => cursorValue(asset, path, asset.sharp?.frames?.[frame], fallback))]])
       .filter(([, values]) => values.length > 1);
     if (!animated.length) return null;
 
@@ -71,12 +78,12 @@
     if (!pack?.cursor?.path || !pack?.pointer?.path) return;
     const targets = state => POINTER_TARGETS.map(target => `body ${target}${state}`).join(', ');
     const rules = [
-      `:root { --vcc-cursor: ${cursorValue(pack.cursor, pack.cursor.path, 'auto')}; --vcc-pointer: ${cursorValue(pack.pointer, pack.pointer.path, 'pointer')}; }`,
+      `:root { --vcc-cursor: ${baseValue(pack.cursor, 'auto')}; --vcc-pointer: ${baseValue(pack.pointer, 'pointer')}; }`,
       'html, body, body select { cursor: var(--vcc-cursor) !important; }',
       `${targets('')} { cursor: var(--vcc-pointer) !important; }`
     ];
-    if (effects && pack.cursor.pressed) rules.push(`html:active, html:active body { cursor: ${cursorValue(pack.cursor, pack.cursor.pressed, 'auto')} !important; }`);
-    if (effects && pack.pointer.pressed) rules.push(`${targets(':active')} { cursor: ${cursorValue(pack.pointer, pack.pointer.pressed, 'pointer')} !important; }`);
+    if (effects && pack.cursor.pressed) rules.push(`html:active, html:active body { cursor: ${pressedValue(pack.cursor, 'auto')} !important; }`);
+    if (effects && pack.pointer.pressed) rules.push(`${targets(':active')} { cursor: ${pressedValue(pack.pointer, 'pointer')} !important; }`);
 
     const style = document.createElement('style');
     style.id = STYLE_ID;

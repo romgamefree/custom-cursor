@@ -56,6 +56,13 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
     configureRotation().then(() => sendResponse({ ok: true }));
     return true;
   }
+  // The extension's own create page adds and removes cursors the same way the
+  // website does. Content scripts share this channel, so only the extension's
+  // own pages are listened to.
+  if ((message.action === 'install_pack' || message.action === 'remove_pack') && sender.url?.startsWith(chrome.runtime.getURL(''))) {
+    changePackMembership(message).then(sendResponse).catch(error => sendResponse({ error: error.message }));
+    return true;
+  }
   return false;
 });
 
@@ -67,6 +74,12 @@ async function changePackMembership(message) {
       (action === 'install_pack' && (!category?.name || !pack?.cursor?.path || !pack?.pointer?.path))) {
     throw new Error('Invalid cursor pack');
   }
+  const userMade = slug === USER_COLLECTION.slug;
+  if (action === 'install_pack' && userMade) validateUserPack(pack);
+  // `select` switches the new cursor on straight away; it is resized before the catalog is locked.
+  const selectNow = action === 'install_pack' && message.select
+    ? await scalePack(pack, Number((await chrome.storage.local.get('size')).size) || 32)
+    : null;
 
   return updateCursorCatalog(async () => {
     const { collection = {}, removedPacks = [], favorites = [], selected } =
@@ -77,14 +90,17 @@ async function changePackMembership(message) {
     const key = cursorPackKey(slug, id);
     const changes = { collection };
     if (action === 'remove_pack') {
-      removed.add(key);
+      // A catalog pack is remembered as removed so the next sync leaves it out; a user-made one never comes back.
+      if (!userMade) removed.add(key);
       if (items.length) collection[slug] = { ...group, items };
       else delete collection[slug];
       changes.favorites = favorites.filter(favorite => String(favorite) !== String(id));
       if (selected && String(selected.id) === String(id)) changes.selected = null;
     } else {
+      if (userMade && items.length >= MAX_USER_PACKS) throw new Error(`You can keep ${MAX_USER_PACKS} cursors of your own. Remove one to add another.`);
       removed.delete(key);
       collection[slug] = { id: category.id, name: category.name, slug, image: pack.image, ...group, items: [...items, pack] };
+      if (selectNow) changes.selected = selectNow;
     }
     changes.removedPacks = [...removed];
     await chrome.storage.local.set(changes);

@@ -8,13 +8,17 @@ Draws original cursor and pointer artwork (nothing scraped, no third-party image
 ## Usage
 
 ```bash
-cd generator
+cd stuff/generator
 npm install
 npm run generate          # render every pack, plus contact sheets in preview/
 npm run test:extension    # end-to-end test of the extension in Chromium
+npm run sync:creator      # copy the create-your-cursor page from the site into the extension
+npm run test:creator      # end-to-end test of the create-your-cursor page (extension and website)
 ```
 
-`test:extension` needs Playwright's Chromium (`npx playwright install chromium`), or point it at an existing binary with `CHROME_PATH=...`.
+`CREATOR_AI=1 npm run test:creator` also runs the website's AI background removal, which downloads its model.
+
+The tests need Playwright's Chromium (`npx playwright install chromium`), or point it at an existing binary with `CHROME_PATH=...`.
 
 After generating, open `chrome://extensions`, turn on Developer mode, click **Load unpacked** and choose the `new-extension` folder (or click reload if it is already loaded). The popup picks up the new bundled packs on its own; packs the user installed from a web page are kept.
 
@@ -47,3 +51,4 @@ The **Effects & animation** switch in the popup turns all four off. When the ope
 
 - `preview/<collection>.png` — each pack on a light and a dark background with the hotspot marked in magenta, then the real 32px size, the pressed images and the next animation frame.
 - `preview/effects.png` — effects captured mid-flight, written by `npm run test:extension`.
+- `preview/creator-*.png` — the create-your-cursor page in the extension and on the website, written by `npm run test:creator`.
