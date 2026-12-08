@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "A Cursor Trails játékos animált nyomokat ad az egérmutatódhoz - válassz stílust, finomítsd, és tedd szórakoztatóbbá a böngészést. Ha tetszik a bővítmény, egy rövid értékelés a Chrome Web Store-ban sokat segít a továbbfejlesztésben. Köszönjük a támogatást."
+   },
+   "about_cta_review": {
+      "message": "Értékelés írása"
+   },
+   "about_cta_website": {
+      "message": "Weboldal megnyitása"
+   },
+   "about_title": {
+      "message": "A Cursor Trails névjegye"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Szerkesztés"
+   },
+   "button_search": {
+      "message": "Keresés"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Nyomok váltása"
+   },
+   "clear_turned_off": {
+      "message": "A kurzor nyom ki van kapcsolva."
+   },
+   "clear_turned_on": {
+      "message": "A kurzor nyom be van kapcsolva."
+   },
+   "color_add_aria": {
+      "message": "Szín hozzáadása"
+   },
+   "color_add_title": {
+      "message": "Szín hozzáadása"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Egyéni"
+   },
+   "color_gradient": {
+      "message": "Színátmenet"
+   },
+   "color_remove": {
+      "message": "Eltávolítás"
+   },
+   "color_remove_aria": {
+      "message": "Szín eltávolítása"
+   },
+   "color_remove_title": {
+      "message": "Utolsó szín eltávolítása"
+   },
+   "color_trail_aria": {
+      "message": "Nyom színe"
+   },
+   "common_off": {
+      "message": "Ki"
+   },
+   "common_on": {
+      "message": "Be"
+   },
+   "cursors_badge": {
+      "message": "Fejlesztés alatt"
+   },
+   "cursors_body": {
+      "message": "Az egyedi kurzorok úton vannak. Ez a lap még fejlesztés alatt áll. Szeretnéd hamarabb? Hagyj egy rövid értékelést a Chrome Web Store-ban - ez sokat segít a priorizálásban és a gyorsabb kiadásban."
+   },
+   "cursors_cta_review": {
+      "message": "Értékelés a gyorsításért"
+   },
+   "cursors_title": {
+      "message": "Kurzorok"
+   },
+   "default_trail_text": {
+      "message": "Saját kurzor nyom"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Kurzor követése"
+   },
+   "direction_label": {
+      "message": "Irány"
+   },
+   "direction_reverse": {
+      "message": "Fordított"
+   },
+   "emoji_add": {
+      "message": "Hozzáadás"
+   },
+   "emoji_cat_fun": {
+      "message": "Móka"
+   },
+   "emoji_cat_hearts": {
+      "message": "Szívek"
+   },
+   "emoji_cat_nature": {
+      "message": "Természet"
+   },
+   "emoji_cat_smileys": {
+      "message": "Hangulatjelek"
+   },
+   "emoji_cat_symbols": {
+      "message": "Szimbólumok"
+   },
+   "emoji_choose": {
+      "message": "Szimbólumok választása"
+   },
+   "emoji_close_picker": {
+      "message": "Választó bezárása"
+   },
+   "emoji_remove": {
+      "message": "Eltávolítás"
+   },
+   "extras_animation": {
+      "message": "Animáció"
+   },
+   "extras_burst_on_click": {
+      "message": "Robbanás kattintáskor"
+   },
+   "extras_click_burst": {
+      "message": "Kattintási robbanás"
+   },
+   "extras_clock_colors": {
+      "message": "Óra színek"
+   },
+   "extras_date": {
+      "message": "Dátum"
+   },
+   "extras_easing": {
+      "message": "Simítás"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Arc"
+   },
+   "extras_font_placeholder": {
+      "message": "Betűcsalád"
+   },
+   "extras_hours": {
+      "message": "Óra"
+   },
+   "extras_minutes": {
+      "message": "Perc"
+   },
+   "extras_options": {
+      "message": "Opciók"
+   },
+   "extras_pattern": {
+      "message": "Minta"
+   },
+   "extras_seconds": {
+      "message": "Másodperc"
+   },
+   "extras_symbols": {
+      "message": "Szimbólumok"
+   },
+   "extras_text": {
+      "message": "Szöveg"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Nyom szövege"
+   },
+   "extras_website_custom_images": {
+      "message": "Egyéni képek a weboldalról"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>hozzáadva a kedvencekhez!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>eltávolítva a kedvencekből!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Névjegy"
+   },
+   "footer_button_more": {
+      "message": "További nyomok"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "GYIK"
+   },
+   "footer_rate_us_aria": {
+      "message": "Értékelés"
+   },
+   "hint_settings": {
+      "message": "Kezelés"
+   },
+   "hint_size": {
+      "message": "Méret"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "új"
+   },
+   "newPacks_title": {
+      "message": "Új nyomok"
+   },
+   "not_found_title": {
+      "message": "Hoppá, nem található semmi a bővítményben"
+   },
+   "not_found_visit": {
+      "message": "látogassa meg weboldalunkat"
+   },
+   "notification_fallback": {
+      "message": "Értesítés"
+   },
+   "notifications_closeBtn": {
+      "message": "Bezárás"
+   },
+   "pack_add_favorite": {
+      "message": "Hozzáadás a kedvencekhez"
+   },
+   "pack_applied": {
+      "message": "Kurzor nyom alkalmazva"
+   },
+   "pack_edit": {
+      "message": "Szerkesztés"
+   },
+   "pack_link": {
+      "message": "Link"
+   },
+   "pack_remove": {
+      "message": "Eltávolítás"
+   },
+   "pack_remove_favorite": {
+      "message": "Eltávolítás a kedvencekből"
+   },
+   "pack_selected": {
+      "message": "Nyom kiválasztva"
+   },
+   "pack_swap": {
+      "message": "Csere"
+   },
+   "preview_adjust": {
+      "message": "Beállítás"
+   },
+   "preview_color": {
+      "message": "Szín"
+   },
+   "preview_direction": {
+      "message": "Irány"
+   },
+   "preview_move_mouse": {
+      "message": "Mozgassa az egeret az előnézethez"
+   },
+   "preview_no_sliders": {
+      "message": "Ehhez a nyomhoz nincsenek csúszkák. Használja az alábbi opciókat."
+   },
+   "preview_open_full": {
+      "message": "Teljes oldal megnyitása"
+   },
+   "preview_reset_button": {
+      "message": "Visszaállítás"
+   },
+   "preview_reset_message": {
+      "message": "A nyom beállításai visszaállítva az alapértelmezettekre"
+   },
+   "preview_reset_title": {
+      "message": "Visszaállítás"
+   },
+   "preview_select_trail": {
+      "message": "Válasszon nyomot"
+   },
+   "preview_trail_fallback": {
+      "message": "Nyom előnézet"
+   },
+   "review_prompt_body": {
+      "message": "Egy rövid Chrome Web Store értékelés segít másoknak megtalálni a bővítményt - és nekünk, hogy gyorsabban kiadjuk a Cursors lapot és az új nyomvonalakat. Köszönjük!"
+   },
+   "review_prompt_cta": {
+      "message": "Értékelés írása"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Kis szívesség"
+   },
+   "review_prompt_later": {
+      "message": "Talán később"
+   },
+   "review_prompt_title": {
+      "message": "Tetszik a Cursor Trails?"
+   },
+   "search": {
+      "message": "Nyomok keresése..."
+   },
+   "settings_accordions": {
+      "message": "Gyűjtemény harmonikák"
+   },
+   "settings_accordions_desc": {
+      "message": "Nyitott/zárt gyűjtemények a Nyomok lapon"
+   },
+   "settings_active_allowed": {
+      "message": "Aktív az engedélyezett oldalakon"
+   },
+   "settings_add": {
+      "message": "Hozzáadás"
+   },
+   "settings_already_blocked": {
+      "message": "Már tiltva · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Jelenlegi tiltása · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Ezeken a domaineken a nyomok ki maradnak, még ha be is vannak kapcsolva."
+   },
+   "settings_blocked_sites": {
+      "message": "Tiltott oldalak"
+   },
+   "settings_collection_fallback": {
+      "message": "Gyűjtemény"
+   },
+   "settings_cursor_trails": {
+      "message": "Kurzor nyomok"
+   },
+   "settings_domain_aria": {
+      "message": "Tiltandó domain"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Általános"
+   },
+   "settings_general_desc": {
+      "message": "Kurzor nyomok kikapcsolása minden weboldalon egyszerre."
+   },
+   "settings_interface": {
+      "message": "Felület"
+   },
+   "settings_interface_desc": {
+      "message": "Felugró ablak elrendezésének visszaállítása a nyomok módosítása nélkül."
+   },
+   "settings_library": {
+      "message": "Könyvtár"
+   },
+   "settings_library_desc": {
+      "message": "Telepített nyomok keresése és eltávolítása ebből a bővítményből."
+   },
+   "settings_links": {
+      "message": "Hivatkozások"
+   },
+   "settings_links_desc": {
+      "message": "Gyorsbillentyűk a felugró ablakon kívül."
+   },
+   "settings_my_trails": {
+      "message": "Saját nyomok"
+   },
+   "settings_my_trails_hint": {
+      "message": "Kedvencek kezelése a weboldalon"
+   },
+   "settings_no_blocked": {
+      "message": "Még nincs tiltott oldal."
+   },
+   "settings_no_installed": {
+      "message": "Nincs telepített nyom."
+   },
+   "settings_no_matching": {
+      "message": "Nincs egyező nyom."
+   },
+   "settings_off": {
+      "message": "ki"
+   },
+   "settings_on": {
+      "message": "be"
+   },
+   "settings_paused": {
+      "message": "Mindenhol szünetel"
+   },
+   "settings_preview_panels": {
+      "message": "Előnézeti panelek"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Kibontás/összecsukás állapota az előnézeti oszlopban"
+   },
+   "settings_rate_extension": {
+      "message": "Bővítmény értékelése"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store értékelések"
+   },
+   "settings_remove": {
+      "message": "Eltávolítás"
+   },
+   "settings_reset": {
+      "message": "Visszaállítás"
+   },
+   "settings_search_library_aria": {
+      "message": "Keresés a könyvtárban"
+   },
+   "settings_search_trails": {
+      "message": "Nyomok keresése..."
+   },
+   "settings_subtitle": {
+      "message": "Globális nyomok, tiltott oldalak, könyvtár és elrendezés."
+   },
+   "settings_title": {
+      "message": "Beállítások"
+   },
+   "settings_trails_off": {
+      "message": "Nyomok kikapcsolása"
+   },
+   "settings_trails_on": {
+      "message": "Nyomok bekapcsolása"
+   },
+   "settings_website": {
+      "message": "Weboldal"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Kérjük, ossza meg:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Megosztás itt: $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Időtartam"
+   },
+   "slider_effect_size": {
+      "message": "Effekt mérete"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji mérete"
+   },
+   "slider_follow_lag": {
+      "message": "Követési késleltetés"
+   },
+   "slider_follow_rate": {
+      "message": "Követési ráta"
+   },
+   "slider_image_size": {
+      "message": "Kép mérete"
+   },
+   "slider_letter_gap": {
+      "message": "Betűköz"
+   },
+   "slider_opacity": {
+      "message": "Átlátszóság"
+   },
+   "slider_particles": {
+      "message": "Részecskék"
+   },
+   "slider_segments": {
+      "message": "Szegmensek"
+   },
+   "slider_shapes": {
+      "message": "Alakzatok"
+   },
+   "slider_speed": {
+      "message": "Sebesség"
+   },
+   "slider_step": {
+      "message": "Lépés"
+   },
+   "slider_text_size": {
+      "message": "Szöveg mérete"
+   },
+   "slider_trail_length": {
+      "message": "Nyom hossza"
+   },
+   "slider_trail_size": {
+      "message": "Nyom mérete"
+   },
+   "special_collection": {
+      "message": "Különleges"
+   },
+   "tabs_about": {
+      "message": "Névjegy"
+   },
+   "tabs_cursors": {
+      "message": "Kurzorok"
+   },
+   "tabs_settings": {
+      "message": "Beállítások"
+   },
+   "tabs_trails": {
+      "message": "Nyomok"
+   },
+   "unsupported_trail_options": {
+      "message": "Ehhez a nyomhoz nincsenek beállítható opciók"
+   }
+}

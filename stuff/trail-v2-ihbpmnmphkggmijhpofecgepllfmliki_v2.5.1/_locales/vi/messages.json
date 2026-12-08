@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails thêm các vệt chuột hoạt hình vui nhộn - chọn kiểu, chỉnh sửa và làm việc duyệt web thú vị hơn. Nếu bạn thích tiện ích, một đánh giá ngắn trên Chrome Web Store thực sự giúp chúng tôi tiếp tục cải thiện. Cảm ơn bạn đã ủng hộ."
+   },
+   "about_cta_review": {
+      "message": "Viết đánh giá"
+   },
+   "about_cta_website": {
+      "message": "Truy cập trang web"
+   },
+   "about_title": {
+      "message": "Giới thiệu Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Sửa"
+   },
+   "button_search": {
+      "message": "Tìm"
+   },
+   "clear_info_title": {
+      "message": "Thông tin"
+   },
+   "clear_toggle_aria": {
+      "message": "Bật/tắt hiệu ứng"
+   },
+   "clear_turned_off": {
+      "message": "Vệt chuột đã tắt."
+   },
+   "clear_turned_on": {
+      "message": "Vệt chuột đã bật."
+   },
+   "color_add_aria": {
+      "message": "Thêm màu"
+   },
+   "color_add_title": {
+      "message": "Thêm màu"
+   },
+   "color_auto": {
+      "message": "Tự động"
+   },
+   "color_custom": {
+      "message": "Tùy chỉnh"
+   },
+   "color_gradient": {
+      "message": "Gradient"
+   },
+   "color_remove": {
+      "message": "Xóa"
+   },
+   "color_remove_aria": {
+      "message": "Xóa màu"
+   },
+   "color_remove_title": {
+      "message": "Xóa màu cuối"
+   },
+   "color_trail_aria": {
+      "message": "Màu hiệu ứng"
+   },
+   "common_off": {
+      "message": "Tắt"
+   },
+   "common_on": {
+      "message": "Bật"
+   },
+   "cursors_badge": {
+      "message": "Đang phát triển"
+   },
+   "cursors_body": {
+      "message": "Con trỏ tùy chỉnh sắp ra mắt. Tab này vẫn đang phát triển. Muốn sớm hơn? Hãy để lại đánh giá ngắn trên Chrome Web Store - điều này giúp chúng tôi ưu tiên và phát hành nhanh hơn."
+   },
+   "cursors_cta_review": {
+      "message": "Để lại đánh giá để đẩy nhanh"
+   },
+   "cursors_title": {
+      "message": "Con trỏ"
+   },
+   "default_trail_text": {
+      "message": "Vệt chuột của bạn"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Theo con trỏ"
+   },
+   "direction_label": {
+      "message": "Hướng"
+   },
+   "direction_reverse": {
+      "message": "Ngược"
+   },
+   "emoji_add": {
+      "message": "Thêm"
+   },
+   "emoji_cat_fun": {
+      "message": "Vui"
+   },
+   "emoji_cat_hearts": {
+      "message": "Trái tim"
+   },
+   "emoji_cat_nature": {
+      "message": "Thiên nhiên"
+   },
+   "emoji_cat_smileys": {
+      "message": "Mặt cười"
+   },
+   "emoji_cat_symbols": {
+      "message": "Ký hiệu"
+   },
+   "emoji_choose": {
+      "message": "Chọn ký hiệu"
+   },
+   "emoji_close_picker": {
+      "message": "Đóng bộ chọn"
+   },
+   "emoji_remove": {
+      "message": "Xóa"
+   },
+   "extras_animation": {
+      "message": "Hoạt ảnh"
+   },
+   "extras_burst_on_click": {
+      "message": "Bùng nổ khi nhấp"
+   },
+   "extras_click_burst": {
+      "message": "Bùng nổ khi nhấp"
+   },
+   "extras_clock_colors": {
+      "message": "Màu đồng hồ"
+   },
+   "extras_date": {
+      "message": "Ngày"
+   },
+   "extras_easing": {
+      "message": "Làm mượt"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Mặt"
+   },
+   "extras_font_placeholder": {
+      "message": "Phông chữ"
+   },
+   "extras_hours": {
+      "message": "Giờ"
+   },
+   "extras_minutes": {
+      "message": "Phút"
+   },
+   "extras_options": {
+      "message": "Tùy chọn"
+   },
+   "extras_pattern": {
+      "message": "Mẫu"
+   },
+   "extras_seconds": {
+      "message": "Giây"
+   },
+   "extras_symbols": {
+      "message": "Ký hiệu"
+   },
+   "extras_text": {
+      "message": "Văn bản"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Văn bản hiệu ứng"
+   },
+   "extras_website_custom_images": {
+      "message": "Hình tùy chỉnh từ trang web"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>đã thêm vào yêu thích!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>đã xóa khỏi yêu thích!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Giới thiệu"
+   },
+   "footer_button_more": {
+      "message": "Thêm hiệu ứng"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "Câu hỏi thường gặp"
+   },
+   "footer_rate_us_aria": {
+      "message": "Đánh giá chúng tôi"
+   },
+   "hint_settings": {
+      "message": "Quản lý"
+   },
+   "hint_size": {
+      "message": "Kích thước"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "mới"
+   },
+   "newPacks_title": {
+      "message": "Hiệu ứng mới"
+   },
+   "not_found_title": {
+      "message": "Rất tiếc, không tìm thấy gì trong tiện ích"
+   },
+   "not_found_visit": {
+      "message": "truy cập trang web của chúng tôi"
+   },
+   "notification_fallback": {
+      "message": "Thông báo"
+   },
+   "notifications_closeBtn": {
+      "message": "Đóng"
+   },
+   "pack_add_favorite": {
+      "message": "Thêm vào yêu thích"
+   },
+   "pack_applied": {
+      "message": "Đã áp dụng vệt chuột"
+   },
+   "pack_edit": {
+      "message": "Sửa"
+   },
+   "pack_link": {
+      "message": "Liên kết"
+   },
+   "pack_remove": {
+      "message": "Xóa"
+   },
+   "pack_remove_favorite": {
+      "message": "Xóa khỏi yêu thích"
+   },
+   "pack_selected": {
+      "message": "Đã chọn hiệu ứng"
+   },
+   "pack_swap": {
+      "message": "Hoán đổi"
+   },
+   "preview_adjust": {
+      "message": "Chỉnh"
+   },
+   "preview_color": {
+      "message": "Màu"
+   },
+   "preview_direction": {
+      "message": "Hướng"
+   },
+   "preview_move_mouse": {
+      "message": "Di chuyển chuột để xem trước"
+   },
+   "preview_no_sliders": {
+      "message": "Hiệu ứng này không có thanh trượt. Dùng các tùy chọn bên dưới."
+   },
+   "preview_open_full": {
+      "message": "Mở trang đầy đủ"
+   },
+   "preview_reset_button": {
+      "message": "Đặt lại"
+   },
+   "preview_reset_message": {
+      "message": "Đã khôi phục cài đặt hiệu ứng về mặc định"
+   },
+   "preview_reset_title": {
+      "message": "Đặt lại"
+   },
+   "preview_select_trail": {
+      "message": "Chọn hiệu ứng"
+   },
+   "preview_trail_fallback": {
+      "message": "Xem trước hiệu ứng"
+   },
+   "review_prompt_body": {
+      "message": "Một đánh giá ngắn trên Chrome Web Store giúp người khác tìm thấy tiện ích - và giúp chúng tôi ra mắt tab Cursors cùng các trail mới nhanh hơn. Cảm ơn bạn!"
+   },
+   "review_prompt_cta": {
+      "message": "Để lại đánh giá"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Một nhờ nhỏ"
+   },
+   "review_prompt_later": {
+      "message": "Để sau"
+   },
+   "review_prompt_title": {
+      "message": "Bạn thích Cursor Trails?"
+   },
+   "search": {
+      "message": "Tìm hiệu ứng..."
+   },
+   "settings_accordions": {
+      "message": "Accordion bộ sưu tập"
+   },
+   "settings_accordions_desc": {
+      "message": "Bộ sưu tập mở/đóng trên tab Hiệu ứng"
+   },
+   "settings_active_allowed": {
+      "message": "Đang bật trên các trang được phép"
+   },
+   "settings_add": {
+      "message": "Thêm"
+   },
+   "settings_already_blocked": {
+      "message": "Đã chặn · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Chặn trang hiện tại · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Hiệu ứng vẫn tắt trên các tên miền này dù đã bật."
+   },
+   "settings_blocked_sites": {
+      "message": "Trang bị chặn"
+   },
+   "settings_collection_fallback": {
+      "message": "Bộ sưu tập"
+   },
+   "settings_cursor_trails": {
+      "message": "Vệt chuột"
+   },
+   "settings_domain_aria": {
+      "message": "Tên miền cần chặn"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Chung"
+   },
+   "settings_general_desc": {
+      "message": "Tắt vệt chuột cho mọi trang web cùng lúc."
+   },
+   "settings_interface": {
+      "message": "Giao diện"
+   },
+   "settings_interface_desc": {
+      "message": "Đặt lại bố cục cửa sổ bật lên mà không đổi hiệu ứng."
+   },
+   "settings_library": {
+      "message": "Thư viện"
+   },
+   "settings_library_desc": {
+      "message": "Tìm và gỡ các hiệu ứng đã cài trong tiện ích này."
+   },
+   "settings_links": {
+      "message": "Liên kết"
+   },
+   "settings_links_desc": {
+      "message": "Lối tắt bên ngoài cửa sổ bật lên."
+   },
+   "settings_my_trails": {
+      "message": "Hiệu ứng của tôi"
+   },
+   "settings_my_trails_hint": {
+      "message": "Quản lý yêu thích trên trang web"
+   },
+   "settings_no_blocked": {
+      "message": "Chưa có trang nào bị chặn."
+   },
+   "settings_no_installed": {
+      "message": "Chưa cài hiệu ứng nào."
+   },
+   "settings_no_matching": {
+      "message": "Không có hiệu ứng phù hợp."
+   },
+   "settings_off": {
+      "message": "tắt"
+   },
+   "settings_on": {
+      "message": "bật"
+   },
+   "settings_paused": {
+      "message": "Tạm dừng mọi nơi"
+   },
+   "settings_preview_panels": {
+      "message": "Bảng xem trước"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Trạng thái mở/đóng ở cột xem trước"
+   },
+   "settings_rate_extension": {
+      "message": "Đánh giá tiện ích"
+   },
+   "settings_rate_hint": {
+      "message": "Đánh giá trên Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Xóa"
+   },
+   "settings_reset": {
+      "message": "Đặt lại"
+   },
+   "settings_search_library_aria": {
+      "message": "Tìm trong thư viện"
+   },
+   "settings_search_trails": {
+      "message": "Tìm hiệu ứng..."
+   },
+   "settings_subtitle": {
+      "message": "Hiệu ứng toàn cục, trang bị chặn, thư viện và bố cục."
+   },
+   "settings_title": {
+      "message": "Cài đặt"
+   },
+   "settings_trails_off": {
+      "message": "Tắt hiệu ứng"
+   },
+   "settings_trails_on": {
+      "message": "Bật hiệu ứng"
+   },
+   "settings_website": {
+      "message": "Trang web"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Vui lòng chia sẻ:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Chia sẻ trên $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Thời lượng"
+   },
+   "slider_effect_size": {
+      "message": "Cỡ hiệu ứng"
+   },
+   "slider_emoji_size": {
+      "message": "Cỡ emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Độ trễ theo"
+   },
+   "slider_follow_rate": {
+      "message": "Tốc độ theo"
+   },
+   "slider_image_size": {
+      "message": "Cỡ ảnh"
+   },
+   "slider_letter_gap": {
+      "message": "Khoảng chữ"
+   },
+   "slider_opacity": {
+      "message": "Độ mờ"
+   },
+   "slider_particles": {
+      "message": "Hạt"
+   },
+   "slider_segments": {
+      "message": "Đoạn"
+   },
+   "slider_shapes": {
+      "message": "Hình dạng"
+   },
+   "slider_speed": {
+      "message": "Tốc độ"
+   },
+   "slider_step": {
+      "message": "Bước"
+   },
+   "slider_text_size": {
+      "message": "Cỡ chữ"
+   },
+   "slider_trail_length": {
+      "message": "Độ dài vệt"
+   },
+   "slider_trail_size": {
+      "message": "Kích thước vệt"
+   },
+   "special_collection": {
+      "message": "Đặc biệt"
+   },
+   "tabs_about": {
+      "message": "Giới thiệu"
+   },
+   "tabs_cursors": {
+      "message": "Con trỏ"
+   },
+   "tabs_settings": {
+      "message": "Cài đặt"
+   },
+   "tabs_trails": {
+      "message": "Hiệu ứng"
+   },
+   "unsupported_trail_options": {
+      "message": "Hiệu ứng này không có tùy chọn cấu hình"
+   }
+}

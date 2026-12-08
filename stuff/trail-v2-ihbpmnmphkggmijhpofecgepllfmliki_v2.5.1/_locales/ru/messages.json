@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails добавляет игривые анимированные трейлы к указателю - выберите стиль, настройте его и сделайте просмотр сайтов чуть веселее. Если вам нравится расширение, короткий отзыв в Chrome Web Store действительно помогает нам его улучшать. Спасибо за поддержку."
+   },
+   "about_cta_review": {
+      "message": "Оставить отзыв"
+   },
+   "about_cta_website": {
+      "message": "Перейти на сайт"
+   },
+   "about_title": {
+      "message": "О Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Редактировать"
+   },
+   "button_search": {
+      "message": "Поиск"
+   },
+   "clear_info_title": {
+      "message": "Информация"
+   },
+   "clear_toggle_aria": {
+      "message": "Переключить трейлы"
+   },
+   "clear_turned_off": {
+      "message": "Трейл курсора выключен."
+   },
+   "clear_turned_on": {
+      "message": "Трейл курсора включён."
+   },
+   "color_add_aria": {
+      "message": "Добавить цвет"
+   },
+   "color_add_title": {
+      "message": "Добавить цвет"
+   },
+   "color_auto": {
+      "message": "Авто"
+   },
+   "color_custom": {
+      "message": "Свой"
+   },
+   "color_gradient": {
+      "message": "Градиент"
+   },
+   "color_remove": {
+      "message": "Удалить"
+   },
+   "color_remove_aria": {
+      "message": "Удалить цвет"
+   },
+   "color_remove_title": {
+      "message": "Удалить последний цвет"
+   },
+   "color_trail_aria": {
+      "message": "Цвет трейла"
+   },
+   "common_off": {
+      "message": "Выкл."
+   },
+   "common_on": {
+      "message": "Вкл."
+   },
+   "cursors_badge": {
+      "message": "В разработке"
+   },
+   "cursors_body": {
+      "message": "Кастомные курсоры уже в пути. Эта вкладка ещё в разработке. Хотите быстрее? Оставьте короткий отзыв в Chrome Web Store - это очень помогает нам расставлять приоритеты и выпускать быстрее."
+   },
+   "cursors_cta_review": {
+      "message": "Оставить отзыв, чтобы ускорить"
+   },
+   "cursors_title": {
+      "message": "Курсоры"
+   },
+   "default_trail_text": {
+      "message": "Ваш трейл курсора"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Следовать за курсором"
+   },
+   "direction_label": {
+      "message": "Направление"
+   },
+   "direction_reverse": {
+      "message": "Обратно"
+   },
+   "emoji_add": {
+      "message": "Добавить"
+   },
+   "emoji_cat_fun": {
+      "message": "Развлечения"
+   },
+   "emoji_cat_hearts": {
+      "message": "Сердца"
+   },
+   "emoji_cat_nature": {
+      "message": "Природа"
+   },
+   "emoji_cat_smileys": {
+      "message": "Смайлы"
+   },
+   "emoji_cat_symbols": {
+      "message": "Символы"
+   },
+   "emoji_choose": {
+      "message": "Выберите символы"
+   },
+   "emoji_close_picker": {
+      "message": "Закрыть выбор"
+   },
+   "emoji_remove": {
+      "message": "Удалить"
+   },
+   "extras_animation": {
+      "message": "Анимация"
+   },
+   "extras_burst_on_click": {
+      "message": "Всплеск при клике"
+   },
+   "extras_click_burst": {
+      "message": "Всплеск при клике"
+   },
+   "extras_clock_colors": {
+      "message": "Цвета часов"
+   },
+   "extras_date": {
+      "message": "Дата"
+   },
+   "extras_easing": {
+      "message": "Плавность"
+   },
+   "extras_emoji": {
+      "message": "Эмодзи"
+   },
+   "extras_face": {
+      "message": "Лицо"
+   },
+   "extras_font_placeholder": {
+      "message": "Шрифт"
+   },
+   "extras_hours": {
+      "message": "Часы"
+   },
+   "extras_minutes": {
+      "message": "Минуты"
+   },
+   "extras_options": {
+      "message": "Опции"
+   },
+   "extras_pattern": {
+      "message": "Узор"
+   },
+   "extras_seconds": {
+      "message": "Секунды"
+   },
+   "extras_symbols": {
+      "message": "Символы"
+   },
+   "extras_text": {
+      "message": "Текст"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Текст трейла"
+   },
+   "extras_website_custom_images": {
+      "message": "Свои изображения с сайта"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>добавлен в избранное!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>удалён из избранного!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "О нас"
+   },
+   "footer_button_more": {
+      "message": "Ещё трейлы"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Оцените нас"
+   },
+   "hint_settings": {
+      "message": "Управление"
+   },
+   "hint_size": {
+      "message": "Размер"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "новый"
+   },
+   "newPacks_title": {
+      "message": "Новые трейлы"
+   },
+   "not_found_title": {
+      "message": "Упс, в расширении ничего не найдено"
+   },
+   "not_found_visit": {
+      "message": "посетите наш сайт"
+   },
+   "notification_fallback": {
+      "message": "Уведомление"
+   },
+   "notifications_closeBtn": {
+      "message": "Закрыть"
+   },
+   "pack_add_favorite": {
+      "message": "Добавить в избранное"
+   },
+   "pack_applied": {
+      "message": "Применён трейл курсора"
+   },
+   "pack_edit": {
+      "message": "Редактировать"
+   },
+   "pack_link": {
+      "message": "Ссылка"
+   },
+   "pack_remove": {
+      "message": "Удалить"
+   },
+   "pack_remove_favorite": {
+      "message": "Удалить из избранного"
+   },
+   "pack_selected": {
+      "message": "Трейл выбран"
+   },
+   "pack_swap": {
+      "message": "Заменить"
+   },
+   "preview_adjust": {
+      "message": "Настроить"
+   },
+   "preview_color": {
+      "message": "Цвет"
+   },
+   "preview_direction": {
+      "message": "Направление"
+   },
+   "preview_move_mouse": {
+      "message": "Двигайте мышью для предпросмотра"
+   },
+   "preview_no_sliders": {
+      "message": "Для этого трейла нет ползунков. Используйте опции ниже."
+   },
+   "preview_open_full": {
+      "message": "Открыть полную страницу"
+   },
+   "preview_reset_button": {
+      "message": "Сбросить"
+   },
+   "preview_reset_message": {
+      "message": "Настройки трейла восстановлены по умолчанию"
+   },
+   "preview_reset_title": {
+      "message": "Сбросить"
+   },
+   "preview_select_trail": {
+      "message": "Выберите трейл"
+   },
+   "preview_trail_fallback": {
+      "message": "Предпросмотр трейла"
+   },
+   "review_prompt_body": {
+      "message": "Короткий отзыв в Chrome Web Store помогает другим найти расширение - и нам быстрее сделать вкладку Cursors и новые следы. Спасибо!"
+   },
+   "review_prompt_cta": {
+      "message": "Оставить отзыв"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Небольшая просьба"
+   },
+   "review_prompt_later": {
+      "message": "Позже"
+   },
+   "review_prompt_title": {
+      "message": "Нравится Cursor Trails?"
+   },
+   "search": {
+      "message": "Поиск трейлов..."
+   },
+   "settings_accordions": {
+      "message": "Аккордеоны коллекций"
+   },
+   "settings_accordions_desc": {
+      "message": "Открытые/закрытые коллекции на вкладке Трейлы"
+   },
+   "settings_active_allowed": {
+      "message": "Активны на разрешённых сайтах"
+   },
+   "settings_add": {
+      "message": "Добавить"
+   },
+   "settings_already_blocked": {
+      "message": "Уже заблокировано · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Заблокировать текущий · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Трейлы остаются выключенными на этих доменах даже при включении."
+   },
+   "settings_blocked_sites": {
+      "message": "Заблокированные сайты"
+   },
+   "settings_collection_fallback": {
+      "message": "Коллекция"
+   },
+   "settings_cursor_trails": {
+      "message": "Трейлы курсора"
+   },
+   "settings_domain_aria": {
+      "message": "Домен для блокировки"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Общие"
+   },
+   "settings_general_desc": {
+      "message": "Отключить трейлы курсора на всех сайтах сразу."
+   },
+   "settings_interface": {
+      "message": "Интерфейс"
+   },
+   "settings_interface_desc": {
+      "message": "Сбросить макет всплывающего окна без изменения ваших трейлов."
+   },
+   "settings_library": {
+      "message": "Библиотека"
+   },
+   "settings_library_desc": {
+      "message": "Ищите и удаляйте установленные трейлы из этого расширения."
+   },
+   "settings_links": {
+      "message": "Ссылки"
+   },
+   "settings_links_desc": {
+      "message": "Ярлыки вне всплывающего окна."
+   },
+   "settings_my_trails": {
+      "message": "Мои трейлы"
+   },
+   "settings_my_trails_hint": {
+      "message": "Управляйте избранным на сайте"
+   },
+   "settings_no_blocked": {
+      "message": "Заблокированных сайтов пока нет."
+   },
+   "settings_no_installed": {
+      "message": "Установленных трейлов нет."
+   },
+   "settings_no_matching": {
+      "message": "Подходящих трейлов нет."
+   },
+   "settings_off": {
+      "message": "выкл."
+   },
+   "settings_on": {
+      "message": "вкл."
+   },
+   "settings_paused": {
+      "message": "Приостановлено везде"
+   },
+   "settings_preview_panels": {
+      "message": "Панели предпросмотра"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Состояние развёрнуто/свернуто в колонке предпросмотра"
+   },
+   "settings_rate_extension": {
+      "message": "Оценить расширение"
+   },
+   "settings_rate_hint": {
+      "message": "Отзывы в Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Удалить"
+   },
+   "settings_reset": {
+      "message": "Сбросить"
+   },
+   "settings_search_library_aria": {
+      "message": "Поиск в библиотеке"
+   },
+   "settings_search_trails": {
+      "message": "Поиск трейлов..."
+   },
+   "settings_subtitle": {
+      "message": "Глобальные трейлы, заблокированные сайты, библиотека и макет."
+   },
+   "settings_title": {
+      "message": "Настройки"
+   },
+   "settings_trails_off": {
+      "message": "Выключить трейлы"
+   },
+   "settings_trails_on": {
+      "message": "Включить трейлы"
+   },
+   "settings_website": {
+      "message": "Сайт"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Поделитесь, пожалуйста:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Поделиться в $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Длительность"
+   },
+   "slider_effect_size": {
+      "message": "Размер эффекта"
+   },
+   "slider_emoji_size": {
+      "message": "Размер эмодзи"
+   },
+   "slider_follow_lag": {
+      "message": "Задержка следования"
+   },
+   "slider_follow_rate": {
+      "message": "Скорость следования"
+   },
+   "slider_image_size": {
+      "message": "Размер изображения"
+   },
+   "slider_letter_gap": {
+      "message": "Интервал между буквами"
+   },
+   "slider_opacity": {
+      "message": "Непрозрачность"
+   },
+   "slider_particles": {
+      "message": "Частицы"
+   },
+   "slider_segments": {
+      "message": "Сегменты"
+   },
+   "slider_shapes": {
+      "message": "Фигуры"
+   },
+   "slider_speed": {
+      "message": "Скорость"
+   },
+   "slider_step": {
+      "message": "Шаг"
+   },
+   "slider_text_size": {
+      "message": "Размер текста"
+   },
+   "slider_trail_length": {
+      "message": "Длина трейла"
+   },
+   "slider_trail_size": {
+      "message": "Размер трейла"
+   },
+   "special_collection": {
+      "message": "Особые"
+   },
+   "tabs_about": {
+      "message": "О нас"
+   },
+   "tabs_cursors": {
+      "message": "Курсоры"
+   },
+   "tabs_settings": {
+      "message": "Настройки"
+   },
+   "tabs_trails": {
+      "message": "Трейлы"
+   },
+   "unsupported_trail_options": {
+      "message": "У этого трейла нет настраиваемых опций"
+   }
+}

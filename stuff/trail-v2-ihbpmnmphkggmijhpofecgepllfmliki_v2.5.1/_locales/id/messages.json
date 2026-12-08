@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails menambahkan jejak animasi yang menyenangkan pada pointer Anda - pilih gaya, sesuaikan, dan buat menjelajah lebih seru. Jika Anda suka ekstensi ini, ulasan singkat di Chrome Web Store sangat membantu kami terus meningkatkannya. Terima kasih atas dukungannya."
+   },
+   "about_cta_review": {
+      "message": "Tinggalkan ulasan"
+   },
+   "about_cta_website": {
+      "message": "Kunjungi situs web"
+   },
+   "about_title": {
+      "message": "Tentang Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Edit"
+   },
+   "button_search": {
+      "message": "Cari"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Alihkan jejak"
+   },
+   "clear_turned_off": {
+      "message": "Jejak kursor dimatikan."
+   },
+   "clear_turned_on": {
+      "message": "Jejak kursor dinyalakan."
+   },
+   "color_add_aria": {
+      "message": "Tambah warna"
+   },
+   "color_add_title": {
+      "message": "Tambah warna"
+   },
+   "color_auto": {
+      "message": "Otomatis"
+   },
+   "color_custom": {
+      "message": "Kustom"
+   },
+   "color_gradient": {
+      "message": "Gradien"
+   },
+   "color_remove": {
+      "message": "Hapus"
+   },
+   "color_remove_aria": {
+      "message": "Hapus warna"
+   },
+   "color_remove_title": {
+      "message": "Hapus warna terakhir"
+   },
+   "color_trail_aria": {
+      "message": "Warna jejak"
+   },
+   "common_off": {
+      "message": "Mati"
+   },
+   "common_on": {
+      "message": "Nyala"
+   },
+   "cursors_badge": {
+      "message": "Dalam pengembangan"
+   },
+   "cursors_body": {
+      "message": "Kursor kustom sedang dalam perjalanan. Tab ini masih dalam pengembangan. Ingin lebih cepat? Tinggalkan ulasan singkat di Chrome Web Store - ini sangat membantu kami memprioritaskan dan merilis lebih cepat."
+   },
+   "cursors_cta_review": {
+      "message": "Tinggalkan ulasan untuk mempercepat"
+   },
+   "cursors_title": {
+      "message": "Kursor"
+   },
+   "default_trail_text": {
+      "message": "Jejak Kursor Anda"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Ikuti kursor"
+   },
+   "direction_label": {
+      "message": "Arah"
+   },
+   "direction_reverse": {
+      "message": "Terbalik"
+   },
+   "emoji_add": {
+      "message": "Tambah"
+   },
+   "emoji_cat_fun": {
+      "message": "Seru"
+   },
+   "emoji_cat_hearts": {
+      "message": "Hati"
+   },
+   "emoji_cat_nature": {
+      "message": "Alam"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smiley"
+   },
+   "emoji_cat_symbols": {
+      "message": "Simbol"
+   },
+   "emoji_choose": {
+      "message": "Pilih simbol"
+   },
+   "emoji_close_picker": {
+      "message": "Tutup pemilih"
+   },
+   "emoji_remove": {
+      "message": "Hapus"
+   },
+   "extras_animation": {
+      "message": "Animasi"
+   },
+   "extras_burst_on_click": {
+      "message": "Ledakan saat klik"
+   },
+   "extras_click_burst": {
+      "message": "Ledakan Klik"
+   },
+   "extras_clock_colors": {
+      "message": "Warna Jam"
+   },
+   "extras_date": {
+      "message": "Tanggal"
+   },
+   "extras_easing": {
+      "message": "Easing"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Wajah"
+   },
+   "extras_font_placeholder": {
+      "message": "Keluarga font"
+   },
+   "extras_hours": {
+      "message": "Jam"
+   },
+   "extras_minutes": {
+      "message": "Menit"
+   },
+   "extras_options": {
+      "message": "Opsi"
+   },
+   "extras_pattern": {
+      "message": "Pola"
+   },
+   "extras_seconds": {
+      "message": "Detik"
+   },
+   "extras_symbols": {
+      "message": "Simbol"
+   },
+   "extras_text": {
+      "message": "Teks"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Teks jejak"
+   },
+   "extras_website_custom_images": {
+      "message": "Gambar kustom situs web"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>ditambahkan ke favorit!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>dihapus dari favorit!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Tentang"
+   },
+   "footer_button_more": {
+      "message": "Jejak Lainnya"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Beri rating"
+   },
+   "hint_settings": {
+      "message": "Kelola"
+   },
+   "hint_size": {
+      "message": "Ukuran"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "baru"
+   },
+   "newPacks_title": {
+      "message": "Jejak Baru"
+   },
+   "not_found_title": {
+      "message": "Ups, tidak ada yang ditemukan di ekstensi"
+   },
+   "not_found_visit": {
+      "message": "kunjungi situs web kami"
+   },
+   "notification_fallback": {
+      "message": "Notifikasi"
+   },
+   "notifications_closeBtn": {
+      "message": "Tutup"
+   },
+   "pack_add_favorite": {
+      "message": "Tambah ke favorit"
+   },
+   "pack_applied": {
+      "message": "Jejak kursor diterapkan"
+   },
+   "pack_edit": {
+      "message": "Edit"
+   },
+   "pack_link": {
+      "message": "Tautan"
+   },
+   "pack_remove": {
+      "message": "Hapus"
+   },
+   "pack_remove_favorite": {
+      "message": "Hapus dari favorit"
+   },
+   "pack_selected": {
+      "message": "Jejak dipilih"
+   },
+   "pack_swap": {
+      "message": "Tukar"
+   },
+   "preview_adjust": {
+      "message": "Sesuaikan"
+   },
+   "preview_color": {
+      "message": "Warna"
+   },
+   "preview_direction": {
+      "message": "Arah"
+   },
+   "preview_move_mouse": {
+      "message": "Gerakkan mouse untuk pratinjau"
+   },
+   "preview_no_sliders": {
+      "message": "Tidak ada penggeser untuk jejak ini. Gunakan opsi di bawah."
+   },
+   "preview_open_full": {
+      "message": "Buka halaman penuh"
+   },
+   "preview_reset_button": {
+      "message": "Reset"
+   },
+   "preview_reset_message": {
+      "message": "Pengaturan jejak dikembalikan ke default"
+   },
+   "preview_reset_title": {
+      "message": "Reset"
+   },
+   "preview_select_trail": {
+      "message": "Pilih jejak"
+   },
+   "preview_trail_fallback": {
+      "message": "Pratinjau jejak"
+   },
+   "review_prompt_body": {
+      "message": "Ulasan singkat di Chrome Web Store membantu orang lain menemukan ekstensi - dan membantu kami merilis tab Cursors serta trail baru lebih cepat. Terima kasih!"
+   },
+   "review_prompt_cta": {
+      "message": "Tinggalkan ulasan"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Permintaan singkat"
+   },
+   "review_prompt_later": {
+      "message": "Nanti saja"
+   },
+   "review_prompt_title": {
+      "message": "Suka Cursor Trails?"
+   },
+   "search": {
+      "message": "Cari jejak..."
+   },
+   "settings_accordions": {
+      "message": "Akor koleksi"
+   },
+   "settings_accordions_desc": {
+      "message": "Koleksi terbuka/tertutup di tab Jejak"
+   },
+   "settings_active_allowed": {
+      "message": "Aktif di situs yang diizinkan"
+   },
+   "settings_add": {
+      "message": "Tambah"
+   },
+   "settings_already_blocked": {
+      "message": "Sudah diblokir · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blokir saat ini · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Jejak tetap mati di domain ini meski fitur diaktifkan."
+   },
+   "settings_blocked_sites": {
+      "message": "Situs yang diblokir"
+   },
+   "settings_collection_fallback": {
+      "message": "Koleksi"
+   },
+   "settings_cursor_trails": {
+      "message": "Jejak kursor"
+   },
+   "settings_domain_aria": {
+      "message": "Domain untuk diblokir"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Umum"
+   },
+   "settings_general_desc": {
+      "message": "Matikan jejak kursor untuk semua situs web sekaligus."
+   },
+   "settings_interface": {
+      "message": "Antarmuka"
+   },
+   "settings_interface_desc": {
+      "message": "Reset tata letak popup tanpa mengubah jejak Anda."
+   },
+   "settings_library": {
+      "message": "Perpustakaan"
+   },
+   "settings_library_desc": {
+      "message": "Cari dan hapus jejak terpasang dari ekstensi ini."
+   },
+   "settings_links": {
+      "message": "Tautan"
+   },
+   "settings_links_desc": {
+      "message": "Pintasan di luar popup."
+   },
+   "settings_my_trails": {
+      "message": "Jejak Saya"
+   },
+   "settings_my_trails_hint": {
+      "message": "Kelola favorit di situs web"
+   },
+   "settings_no_blocked": {
+      "message": "Belum ada situs yang diblokir."
+   },
+   "settings_no_installed": {
+      "message": "Tidak ada jejak terpasang."
+   },
+   "settings_no_matching": {
+      "message": "Tidak ada jejak yang cocok."
+   },
+   "settings_off": {
+      "message": "mati"
+   },
+   "settings_on": {
+      "message": "nyala"
+   },
+   "settings_paused": {
+      "message": "Dijeda di semua tempat"
+   },
+   "settings_preview_panels": {
+      "message": "Panel pratinjau"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Status buka/tutup di kolom pratinjau"
+   },
+   "settings_rate_extension": {
+      "message": "Beri rating ekstensi"
+   },
+   "settings_rate_hint": {
+      "message": "Ulasan Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Hapus"
+   },
+   "settings_reset": {
+      "message": "Reset"
+   },
+   "settings_search_library_aria": {
+      "message": "Cari perpustakaan"
+   },
+   "settings_search_trails": {
+      "message": "Cari jejak..."
+   },
+   "settings_subtitle": {
+      "message": "Jejak global, situs yang diblokir, perpustakaan, dan tata letak."
+   },
+   "settings_title": {
+      "message": "Pengaturan"
+   },
+   "settings_trails_off": {
+      "message": "Matikan jejak"
+   },
+   "settings_trails_on": {
+      "message": "Nyalakan jejak"
+   },
+   "settings_website": {
+      "message": "Situs web"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Bagikan ya:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Bagikan di $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Durasi"
+   },
+   "slider_effect_size": {
+      "message": "Ukuran Efek"
+   },
+   "slider_emoji_size": {
+      "message": "Ukuran Emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Jeda Ikuti"
+   },
+   "slider_follow_rate": {
+      "message": "Tingkat Ikuti"
+   },
+   "slider_image_size": {
+      "message": "Ukuran Gambar"
+   },
+   "slider_letter_gap": {
+      "message": "Jarak Huruf"
+   },
+   "slider_opacity": {
+      "message": "Opasitas"
+   },
+   "slider_particles": {
+      "message": "Partikel"
+   },
+   "slider_segments": {
+      "message": "Segmen"
+   },
+   "slider_shapes": {
+      "message": "Bentuk"
+   },
+   "slider_speed": {
+      "message": "Kecepatan"
+   },
+   "slider_step": {
+      "message": "Langkah"
+   },
+   "slider_text_size": {
+      "message": "Ukuran Teks"
+   },
+   "slider_trail_length": {
+      "message": "Panjang Jejak"
+   },
+   "slider_trail_size": {
+      "message": "Ukuran Jejak"
+   },
+   "special_collection": {
+      "message": "Khusus"
+   },
+   "tabs_about": {
+      "message": "Tentang"
+   },
+   "tabs_cursors": {
+      "message": "Kursor"
+   },
+   "tabs_settings": {
+      "message": "Pengaturan"
+   },
+   "tabs_trails": {
+      "message": "Jejak"
+   },
+   "unsupported_trail_options": {
+      "message": "Jejak ini tidak punya opsi yang bisa dikonfigurasi"
+   }
+}

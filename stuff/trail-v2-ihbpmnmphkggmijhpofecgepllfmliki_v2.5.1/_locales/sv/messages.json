@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails lägger till lekfulla animerade spår vid pekaren - välj en stil, finjustera och gör surfandet lite roligare. Om du gillar tillägget hjälper en kort recension i Chrome Web Store oss att fortsätta förbättra det. Tack för ditt stöd."
+   },
+   "about_cta_review": {
+      "message": "Lämna en recension"
+   },
+   "about_cta_website": {
+      "message": "Besök webbplatsen"
+   },
+   "about_title": {
+      "message": "Om Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Redigera"
+   },
+   "button_search": {
+      "message": "Sök"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Växla spår"
+   },
+   "clear_turned_off": {
+      "message": "Markörspåret är avstängt."
+   },
+   "clear_turned_on": {
+      "message": "Markörspåret är påslaget."
+   },
+   "color_add_aria": {
+      "message": "Lägg till färg"
+   },
+   "color_add_title": {
+      "message": "Lägg till färg"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Anpassad"
+   },
+   "color_gradient": {
+      "message": "Gradient"
+   },
+   "color_remove": {
+      "message": "Ta bort"
+   },
+   "color_remove_aria": {
+      "message": "Ta bort färg"
+   },
+   "color_remove_title": {
+      "message": "Ta bort senaste färgen"
+   },
+   "color_trail_aria": {
+      "message": "Spårfärg"
+   },
+   "common_off": {
+      "message": "Av"
+   },
+   "common_on": {
+      "message": "På"
+   },
+   "cursors_badge": {
+      "message": "Under utveckling"
+   },
+   "cursors_body": {
+      "message": "Anpassade pekare är på väg. Den här fliken är fortfarande under utveckling. Vill du ha den tidigare? Lämna en kort recension i Chrome Web Store - det hjälper oss verkligen att prioritera och leverera snabbare."
+   },
+   "cursors_cta_review": {
+      "message": "Lämna recension för att skynda på"
+   },
+   "cursors_title": {
+      "message": "Pekare"
+   },
+   "default_trail_text": {
+      "message": "Ditt markörspår"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Följ markören"
+   },
+   "direction_label": {
+      "message": "Riktning"
+   },
+   "direction_reverse": {
+      "message": "Omvänd"
+   },
+   "emoji_add": {
+      "message": "Lägg till"
+   },
+   "emoji_cat_fun": {
+      "message": "Kul"
+   },
+   "emoji_cat_hearts": {
+      "message": "Hjärtan"
+   },
+   "emoji_cat_nature": {
+      "message": "Natur"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smileys"
+   },
+   "emoji_cat_symbols": {
+      "message": "Symboler"
+   },
+   "emoji_choose": {
+      "message": "Välj symboler"
+   },
+   "emoji_close_picker": {
+      "message": "Stäng väljaren"
+   },
+   "emoji_remove": {
+      "message": "Ta bort"
+   },
+   "extras_animation": {
+      "message": "Animation"
+   },
+   "extras_burst_on_click": {
+      "message": "Burst vid klick"
+   },
+   "extras_click_burst": {
+      "message": "Klick-burst"
+   },
+   "extras_clock_colors": {
+      "message": "Klockfärger"
+   },
+   "extras_date": {
+      "message": "Datum"
+   },
+   "extras_easing": {
+      "message": "Easing"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Ansikte"
+   },
+   "extras_font_placeholder": {
+      "message": "Typsnittsfamilj"
+   },
+   "extras_hours": {
+      "message": "Timmar"
+   },
+   "extras_minutes": {
+      "message": "Minuter"
+   },
+   "extras_options": {
+      "message": "Alternativ"
+   },
+   "extras_pattern": {
+      "message": "Mönster"
+   },
+   "extras_seconds": {
+      "message": "Sekunder"
+   },
+   "extras_symbols": {
+      "message": "Symboler"
+   },
+   "extras_text": {
+      "message": "Text"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Spårtext"
+   },
+   "extras_website_custom_images": {
+      "message": "Anpassade bilder från webbplatsen"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>tillagt i favoriter!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>borttaget från favoriter!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Om"
+   },
+   "footer_button_more": {
+      "message": "Fler spår"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Betygsätt oss"
+   },
+   "hint_settings": {
+      "message": "Hantera"
+   },
+   "hint_size": {
+      "message": "Storlek"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "ny"
+   },
+   "newPacks_title": {
+      "message": "Nya spår"
+   },
+   "not_found_title": {
+      "message": "Hoppsan, inget hittades i tillägget"
+   },
+   "not_found_visit": {
+      "message": "besök vår webbplats"
+   },
+   "notification_fallback": {
+      "message": "Avisering"
+   },
+   "notifications_closeBtn": {
+      "message": "Stäng"
+   },
+   "pack_add_favorite": {
+      "message": "Lägg till i favoriter"
+   },
+   "pack_applied": {
+      "message": "Ett markörspår tillämpades"
+   },
+   "pack_edit": {
+      "message": "Redigera"
+   },
+   "pack_link": {
+      "message": "Länk"
+   },
+   "pack_remove": {
+      "message": "Ta bort"
+   },
+   "pack_remove_favorite": {
+      "message": "Ta bort från favoriter"
+   },
+   "pack_selected": {
+      "message": "Spår valt"
+   },
+   "pack_swap": {
+      "message": "Byt"
+   },
+   "preview_adjust": {
+      "message": "Justera"
+   },
+   "preview_color": {
+      "message": "Färg"
+   },
+   "preview_direction": {
+      "message": "Riktning"
+   },
+   "preview_move_mouse": {
+      "message": "Flytta musen för förhandsgranskning"
+   },
+   "preview_no_sliders": {
+      "message": "Inga reglage för detta spår. Använd alternativen nedan."
+   },
+   "preview_open_full": {
+      "message": "Öppna helsida"
+   },
+   "preview_reset_button": {
+      "message": "Återställ"
+   },
+   "preview_reset_message": {
+      "message": "Spårinställningar återställda till standard"
+   },
+   "preview_reset_title": {
+      "message": "Återställ"
+   },
+   "preview_select_trail": {
+      "message": "Välj ett spår"
+   },
+   "preview_trail_fallback": {
+      "message": "Förhandsgranskning av spår"
+   },
+   "review_prompt_body": {
+      "message": "En kort recension i Chrome Web Store hjälper andra att hitta tillägget - och hjälper oss att snabbare leverera fliken Cursors och nya spår. Tack!"
+   },
+   "review_prompt_cta": {
+      "message": "Lämna recension"
+   },
+   "review_prompt_eyebrow": {
+      "message": "En snabb tjänst"
+   },
+   "review_prompt_later": {
+      "message": "Kanske senare"
+   },
+   "review_prompt_title": {
+      "message": "Gillar du Cursor Trails?"
+   },
+   "search": {
+      "message": "Sök spår..."
+   },
+   "settings_accordions": {
+      "message": "Samlingsaccordeoner"
+   },
+   "settings_accordions_desc": {
+      "message": "Öppna/stängda samlingar på fliken Spår"
+   },
+   "settings_active_allowed": {
+      "message": "Aktivt på tillåtna webbplatser"
+   },
+   "settings_add": {
+      "message": "Lägg till"
+   },
+   "settings_already_blocked": {
+      "message": "Redan blockerad · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blockera aktuell · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Spår förblir av på dessa domäner även när de är aktiverade."
+   },
+   "settings_blocked_sites": {
+      "message": "Blockerade webbplatser"
+   },
+   "settings_collection_fallback": {
+      "message": "Samling"
+   },
+   "settings_cursor_trails": {
+      "message": "Markörspår"
+   },
+   "settings_domain_aria": {
+      "message": "Domän att blockera"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Allmänt"
+   },
+   "settings_general_desc": {
+      "message": "Stäng av markörspår på alla webbplatser på en gång."
+   },
+   "settings_interface": {
+      "message": "Gränssnitt"
+   },
+   "settings_interface_desc": {
+      "message": "Återställ popup-layout utan att ändra dina spår."
+   },
+   "settings_library": {
+      "message": "Bibliotek"
+   },
+   "settings_library_desc": {
+      "message": "Sök och ta bort installerade spår från detta tillägg."
+   },
+   "settings_links": {
+      "message": "Länkar"
+   },
+   "settings_links_desc": {
+      "message": "Genvägar utanför popup-fönstret."
+   },
+   "settings_my_trails": {
+      "message": "Mina spår"
+   },
+   "settings_my_trails_hint": {
+      "message": "Hantera favoriter på webbplatsen"
+   },
+   "settings_no_blocked": {
+      "message": "Inga blockerade webbplatser än."
+   },
+   "settings_no_installed": {
+      "message": "Inga installerade spår."
+   },
+   "settings_no_matching": {
+      "message": "Inga matchande spår."
+   },
+   "settings_off": {
+      "message": "av"
+   },
+   "settings_on": {
+      "message": "på"
+   },
+   "settings_paused": {
+      "message": "Pausat överallt"
+   },
+   "settings_preview_panels": {
+      "message": "Förhandsgranskningspaneler"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Expanderat/kollapserat läge i förhandsgranskningskolumnen"
+   },
+   "settings_rate_extension": {
+      "message": "Betygsätt tillägget"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store-recensioner"
+   },
+   "settings_remove": {
+      "message": "Ta bort"
+   },
+   "settings_reset": {
+      "message": "Återställ"
+   },
+   "settings_search_library_aria": {
+      "message": "Sök i biblioteket"
+   },
+   "settings_search_trails": {
+      "message": "Sök spår..."
+   },
+   "settings_subtitle": {
+      "message": "Globala spår, blockerade webbplatser, bibliotek och layout."
+   },
+   "settings_title": {
+      "message": "Inställningar"
+   },
+   "settings_trails_off": {
+      "message": "Stäng av spår"
+   },
+   "settings_trails_on": {
+      "message": "Slå på spår"
+   },
+   "settings_website": {
+      "message": "Webbplats"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Dela gärna:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Dela på $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Varaktighet"
+   },
+   "slider_effect_size": {
+      "message": "Effektstorlek"
+   },
+   "slider_emoji_size": {
+      "message": "Emojistorlek"
+   },
+   "slider_follow_lag": {
+      "message": "Följfördröjning"
+   },
+   "slider_follow_rate": {
+      "message": "Följhastighet"
+   },
+   "slider_image_size": {
+      "message": "Bildstorlek"
+   },
+   "slider_letter_gap": {
+      "message": "Teckenavstånd"
+   },
+   "slider_opacity": {
+      "message": "Opacitet"
+   },
+   "slider_particles": {
+      "message": "Partiklar"
+   },
+   "slider_segments": {
+      "message": "Segment"
+   },
+   "slider_shapes": {
+      "message": "Former"
+   },
+   "slider_speed": {
+      "message": "Hastighet"
+   },
+   "slider_step": {
+      "message": "Steg"
+   },
+   "slider_text_size": {
+      "message": "Textstorlek"
+   },
+   "slider_trail_length": {
+      "message": "Spårlängd"
+   },
+   "slider_trail_size": {
+      "message": "Spårstorlek"
+   },
+   "special_collection": {
+      "message": "Special"
+   },
+   "tabs_about": {
+      "message": "Om"
+   },
+   "tabs_cursors": {
+      "message": "Pekare"
+   },
+   "tabs_settings": {
+      "message": "Inställningar"
+   },
+   "tabs_trails": {
+      "message": "Spår"
+   },
+   "unsupported_trail_options": {
+      "message": "Detta spår har inga konfigurerbara alternativ"
+   }
+}

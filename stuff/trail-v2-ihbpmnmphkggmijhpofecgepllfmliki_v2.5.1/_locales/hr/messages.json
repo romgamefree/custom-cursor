@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails dodaje razigrane animirane tragove vašem pokazivaču - odaberite stil, prilagodite ga i učinite pregledavanje malo zabavnijim. Ako vam se proširenje sviđa, kratka recenzija u Chrome Web Storeu stvarno nam pomaže da ga poboljšavamo. Hvala na podršci."
+   },
+   "about_cta_review": {
+      "message": "Ostavite recenziju"
+   },
+   "about_cta_website": {
+      "message": "Posjetite web-stranicu"
+   },
+   "about_title": {
+      "message": "O Cursor Trailsu"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Uredi"
+   },
+   "button_search": {
+      "message": "Pretraži"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Prebaci tragove"
+   },
+   "clear_turned_off": {
+      "message": "Trag pokazivača je isključen."
+   },
+   "clear_turned_on": {
+      "message": "Trag pokazivača je uključen."
+   },
+   "color_add_aria": {
+      "message": "Dodaj boju"
+   },
+   "color_add_title": {
+      "message": "Dodaj boju"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Prilagođeno"
+   },
+   "color_gradient": {
+      "message": "Gradijent"
+   },
+   "color_remove": {
+      "message": "Ukloni"
+   },
+   "color_remove_aria": {
+      "message": "Ukloni boju"
+   },
+   "color_remove_title": {
+      "message": "Ukloni zadnju boju"
+   },
+   "color_trail_aria": {
+      "message": "Boja traga"
+   },
+   "common_off": {
+      "message": "Isključeno"
+   },
+   "common_on": {
+      "message": "Uključeno"
+   },
+   "cursors_badge": {
+      "message": "U razvoju"
+   },
+   "cursors_body": {
+      "message": "Prilagođeni pokazivači su na putu. Ova kartica je još u razvoju. Želite je ranije? Ostavite kratku recenziju na Chrome Web Storeu - stvarno nam pomaže da prioritetiziramo i brže objavljujemo."
+   },
+   "cursors_cta_review": {
+      "message": "Ostavi recenziju da ubrzamo"
+   },
+   "cursors_title": {
+      "message": "Pokazivači"
+   },
+   "default_trail_text": {
+      "message": "Vaš trag pokazivača"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Prati pokazivač"
+   },
+   "direction_label": {
+      "message": "Smjer"
+   },
+   "direction_reverse": {
+      "message": "Obrnuto"
+   },
+   "emoji_add": {
+      "message": "Dodaj"
+   },
+   "emoji_cat_fun": {
+      "message": "Zabava"
+   },
+   "emoji_cat_hearts": {
+      "message": "Srca"
+   },
+   "emoji_cat_nature": {
+      "message": "Priroda"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smajlići"
+   },
+   "emoji_cat_symbols": {
+      "message": "Simboli"
+   },
+   "emoji_choose": {
+      "message": "Odaberite simbole"
+   },
+   "emoji_close_picker": {
+      "message": "Zatvori birač"
+   },
+   "emoji_remove": {
+      "message": "Ukloni"
+   },
+   "extras_animation": {
+      "message": "Animacija"
+   },
+   "extras_burst_on_click": {
+      "message": "Prasak pri kliku"
+   },
+   "extras_click_burst": {
+      "message": "Prasak pri kliku"
+   },
+   "extras_clock_colors": {
+      "message": "Boje sata"
+   },
+   "extras_date": {
+      "message": "Datum"
+   },
+   "extras_easing": {
+      "message": "Ublažavanje"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Lice"
+   },
+   "extras_font_placeholder": {
+      "message": "Obitelj fontova"
+   },
+   "extras_hours": {
+      "message": "Sati"
+   },
+   "extras_minutes": {
+      "message": "Minute"
+   },
+   "extras_options": {
+      "message": "Opcije"
+   },
+   "extras_pattern": {
+      "message": "Uzorak"
+   },
+   "extras_seconds": {
+      "message": "Sekunde"
+   },
+   "extras_symbols": {
+      "message": "Simboli"
+   },
+   "extras_text": {
+      "message": "Tekst"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Tekst traga"
+   },
+   "extras_website_custom_images": {
+      "message": "Prilagođene slike na web-stranici"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>dodano u favorite!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>uklonjeno iz favorita!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "O nama"
+   },
+   "footer_button_more": {
+      "message": "Više tragova"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "ČPP"
+   },
+   "footer_rate_us_aria": {
+      "message": "Ocijenite nas"
+   },
+   "hint_settings": {
+      "message": "Upravljaj"
+   },
+   "hint_size": {
+      "message": "Veličina"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "novo"
+   },
+   "newPacks_title": {
+      "message": "Novi tragovi"
+   },
+   "not_found_title": {
+      "message": "Ups, u proširenju ništa nije pronađeno"
+   },
+   "not_found_visit": {
+      "message": "posjetite našu web-stranicu"
+   },
+   "notification_fallback": {
+      "message": "Obavijest"
+   },
+   "notifications_closeBtn": {
+      "message": "Zatvori"
+   },
+   "pack_add_favorite": {
+      "message": "Dodaj u favorite"
+   },
+   "pack_applied": {
+      "message": "Primijenjen trag pokazivača"
+   },
+   "pack_edit": {
+      "message": "Uredi"
+   },
+   "pack_link": {
+      "message": "Veza"
+   },
+   "pack_remove": {
+      "message": "Ukloni"
+   },
+   "pack_remove_favorite": {
+      "message": "Ukloni iz favorita"
+   },
+   "pack_selected": {
+      "message": "Trag odabran"
+   },
+   "pack_swap": {
+      "message": "Zamijeni"
+   },
+   "preview_adjust": {
+      "message": "Prilagodi"
+   },
+   "preview_color": {
+      "message": "Boja"
+   },
+   "preview_direction": {
+      "message": "Smjer"
+   },
+   "preview_move_mouse": {
+      "message": "Pomaknite miš za pregled"
+   },
+   "preview_no_sliders": {
+      "message": "Nema klizača za ovaj trag. Upotrijebite opcije ispod."
+   },
+   "preview_open_full": {
+      "message": "Otvori cijelu stranicu"
+   },
+   "preview_reset_button": {
+      "message": "Poništi"
+   },
+   "preview_reset_message": {
+      "message": "Postavke traga vraćene na zadano"
+   },
+   "preview_reset_title": {
+      "message": "Poništi"
+   },
+   "preview_select_trail": {
+      "message": "Odaberite trag"
+   },
+   "preview_trail_fallback": {
+      "message": "Pregled traga"
+   },
+   "review_prompt_body": {
+      "message": "Kratka recenzija na Chrome Web Storeu pomaže drugima da pronađu proširenje - i nama da brže objavimo karticu Cursors i nove tragove. Hvala!"
+   },
+   "review_prompt_cta": {
+      "message": "Ostavi recenziju"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Mala usluga"
+   },
+   "review_prompt_later": {
+      "message": "Možda kasnije"
+   },
+   "review_prompt_title": {
+      "message": "Sviđa li vam se Cursor Trails?"
+   },
+   "search": {
+      "message": "Pretraži tragove..."
+   },
+   "settings_accordions": {
+      "message": "Harmonike zbirke"
+   },
+   "settings_accordions_desc": {
+      "message": "Otvorene/zatvorene zbirke na kartici Tragovi"
+   },
+   "settings_active_allowed": {
+      "message": "Aktivno na dopuštenim stranicama"
+   },
+   "settings_add": {
+      "message": "Dodaj"
+   },
+   "settings_already_blocked": {
+      "message": "Već blokirano · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blokiraj trenutačnu · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Tragovi ostaju isključeni na tim domenama čak i kad su uključeni."
+   },
+   "settings_blocked_sites": {
+      "message": "Blokirane stranice"
+   },
+   "settings_collection_fallback": {
+      "message": "Zbirka"
+   },
+   "settings_cursor_trails": {
+      "message": "Tragovi pokazivača"
+   },
+   "settings_domain_aria": {
+      "message": "Domena za blokiranje"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Opće"
+   },
+   "settings_general_desc": {
+      "message": "Isključite tragove pokazivača na svim web-stranicama odjednom."
+   },
+   "settings_interface": {
+      "message": "Sučelje"
+   },
+   "settings_interface_desc": {
+      "message": "Poništite raspored skočnog prozora bez promjene tragova."
+   },
+   "settings_library": {
+      "message": "Biblioteka"
+   },
+   "settings_library_desc": {
+      "message": "Pretražujte i uklanjajte instalirane tragove iz ovog proširenja."
+   },
+   "settings_links": {
+      "message": "Veze"
+   },
+   "settings_links_desc": {
+      "message": "Prečaci izvan skočnog prozora."
+   },
+   "settings_my_trails": {
+      "message": "Moji tragovi"
+   },
+   "settings_my_trails_hint": {
+      "message": "Upravljajte favoritima na web-stranici"
+   },
+   "settings_no_blocked": {
+      "message": "Još nema blokiranih stranica."
+   },
+   "settings_no_installed": {
+      "message": "Nema instaliranih tragova."
+   },
+   "settings_no_matching": {
+      "message": "Nema odgovarajućih tragova."
+   },
+   "settings_off": {
+      "message": "isključeno"
+   },
+   "settings_on": {
+      "message": "uključeno"
+   },
+   "settings_paused": {
+      "message": "Pauzirano posvuda"
+   },
+   "settings_preview_panels": {
+      "message": "Paneli za pregled"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Stanje proširenja/sažimanja u stupcu za pregled"
+   },
+   "settings_rate_extension": {
+      "message": "Ocijenite proširenje"
+   },
+   "settings_rate_hint": {
+      "message": "Recenzije u Chrome Web Storeu"
+   },
+   "settings_remove": {
+      "message": "Ukloni"
+   },
+   "settings_reset": {
+      "message": "Poništi"
+   },
+   "settings_search_library_aria": {
+      "message": "Pretraži biblioteku"
+   },
+   "settings_search_trails": {
+      "message": "Pretraži tragove..."
+   },
+   "settings_subtitle": {
+      "message": "Globalni tragovi, blokirane stranice, biblioteka i raspored."
+   },
+   "settings_title": {
+      "message": "Postavke"
+   },
+   "settings_trails_off": {
+      "message": "Isključi tragove"
+   },
+   "settings_trails_on": {
+      "message": "Uključi tragove"
+   },
+   "settings_website": {
+      "message": "Web-stranica"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Podijelite molim:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Podijeli na $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Trajanje"
+   },
+   "slider_effect_size": {
+      "message": "Veličina efekta"
+   },
+   "slider_emoji_size": {
+      "message": "Veličina emojija"
+   },
+   "slider_follow_lag": {
+      "message": "Kašnjenje praćenja"
+   },
+   "slider_follow_rate": {
+      "message": "Brzina praćenja"
+   },
+   "slider_image_size": {
+      "message": "Veličina slike"
+   },
+   "slider_letter_gap": {
+      "message": "Razmak slova"
+   },
+   "slider_opacity": {
+      "message": "Prozirnost"
+   },
+   "slider_particles": {
+      "message": "Čestice"
+   },
+   "slider_segments": {
+      "message": "Segmenti"
+   },
+   "slider_shapes": {
+      "message": "Oblici"
+   },
+   "slider_speed": {
+      "message": "Brzina"
+   },
+   "slider_step": {
+      "message": "Korak"
+   },
+   "slider_text_size": {
+      "message": "Veličina teksta"
+   },
+   "slider_trail_length": {
+      "message": "Duljina traga"
+   },
+   "slider_trail_size": {
+      "message": "Veličina traga"
+   },
+   "special_collection": {
+      "message": "Posebno"
+   },
+   "tabs_about": {
+      "message": "O nama"
+   },
+   "tabs_cursors": {
+      "message": "Pokazivači"
+   },
+   "tabs_settings": {
+      "message": "Postavke"
+   },
+   "tabs_trails": {
+      "message": "Tragovi"
+   },
+   "unsupported_trail_options": {
+      "message": "Ovaj trag nema konfigurabilne opcije"
+   }
+}

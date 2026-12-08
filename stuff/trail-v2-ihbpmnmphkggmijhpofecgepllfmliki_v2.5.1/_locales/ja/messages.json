@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails は、ポインターに楽しいアニメーションのトレイルを追加します - スタイルを選び、調整して、ブラウジングをもう少し楽しくしましょう。拡張機能を気に入っていただけたら、Chrome Web Store での短いレビューが改善の大きな助けになります。ご支援ありがとうございます。"
+   },
+   "about_cta_review": {
+      "message": "レビューを書く"
+   },
+   "about_cta_website": {
+      "message": "ウェブサイトを開く"
+   },
+   "about_title": {
+      "message": "Cursor Trails について"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "編集"
+   },
+   "button_search": {
+      "message": "検索"
+   },
+   "clear_info_title": {
+      "message": "情報"
+   },
+   "clear_toggle_aria": {
+      "message": "トレイルの切り替え"
+   },
+   "clear_turned_off": {
+      "message": "カーソルトレイルはオフです。"
+   },
+   "clear_turned_on": {
+      "message": "カーソルトレイルはオンです。"
+   },
+   "color_add_aria": {
+      "message": "色を追加"
+   },
+   "color_add_title": {
+      "message": "色を追加"
+   },
+   "color_auto": {
+      "message": "自動"
+   },
+   "color_custom": {
+      "message": "カスタム"
+   },
+   "color_gradient": {
+      "message": "グラデーション"
+   },
+   "color_remove": {
+      "message": "削除"
+   },
+   "color_remove_aria": {
+      "message": "色を削除"
+   },
+   "color_remove_title": {
+      "message": "最後の色を削除"
+   },
+   "color_trail_aria": {
+      "message": "トレイルの色"
+   },
+   "common_off": {
+      "message": "オフ"
+   },
+   "common_on": {
+      "message": "オン"
+   },
+   "cursors_badge": {
+      "message": "開発中"
+   },
+   "cursors_body": {
+      "message": "カスタムカーソルを準備中です。このタブはまだ開発中です。早く欲しいですか？ Chrome Web Store で短いレビューを残してください。優先順位付けと公開の加速にとても役立ちます。"
+   },
+   "cursors_cta_review": {
+      "message": "レビューして開発を加速"
+   },
+   "cursors_title": {
+      "message": "カーソル"
+   },
+   "default_trail_text": {
+      "message": "あなたのカーソルトレイル"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "カーソルに追従"
+   },
+   "direction_label": {
+      "message": "方向"
+   },
+   "direction_reverse": {
+      "message": "反転"
+   },
+   "emoji_add": {
+      "message": "追加"
+   },
+   "emoji_cat_fun": {
+      "message": "楽しい"
+   },
+   "emoji_cat_hearts": {
+      "message": "ハート"
+   },
+   "emoji_cat_nature": {
+      "message": "自然"
+   },
+   "emoji_cat_smileys": {
+      "message": "スマイリー"
+   },
+   "emoji_cat_symbols": {
+      "message": "記号"
+   },
+   "emoji_choose": {
+      "message": "記号を選択"
+   },
+   "emoji_close_picker": {
+      "message": "ピッカーを閉じる"
+   },
+   "emoji_remove": {
+      "message": "削除"
+   },
+   "extras_animation": {
+      "message": "アニメーション"
+   },
+   "extras_burst_on_click": {
+      "message": "クリックでバースト"
+   },
+   "extras_click_burst": {
+      "message": "クリックバースト"
+   },
+   "extras_clock_colors": {
+      "message": "時計の色"
+   },
+   "extras_date": {
+      "message": "日付"
+   },
+   "extras_easing": {
+      "message": "イージング"
+   },
+   "extras_emoji": {
+      "message": "絵文字"
+   },
+   "extras_face": {
+      "message": "顔"
+   },
+   "extras_font_placeholder": {
+      "message": "フォントファミリー"
+   },
+   "extras_hours": {
+      "message": "時"
+   },
+   "extras_minutes": {
+      "message": "分"
+   },
+   "extras_options": {
+      "message": "オプション"
+   },
+   "extras_pattern": {
+      "message": "パターン"
+   },
+   "extras_seconds": {
+      "message": "秒"
+   },
+   "extras_symbols": {
+      "message": "記号"
+   },
+   "extras_text": {
+      "message": "テキスト"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "トレイルのテキスト"
+   },
+   "extras_website_custom_images": {
+      "message": "ウェブサイトのカスタム画像"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>お気に入りに追加しました!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>お気に入りから削除しました!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "概要"
+   },
+   "footer_button_more": {
+      "message": "その他のトレイル"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "よくある質問"
+   },
+   "footer_rate_us_aria": {
+      "message": "評価する"
+   },
+   "hint_settings": {
+      "message": "管理"
+   },
+   "hint_size": {
+      "message": "サイズ"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "新着"
+   },
+   "newPacks_title": {
+      "message": "新しいトレイル"
+   },
+   "not_found_title": {
+      "message": "拡張機能内に何も見つかりませんでした"
+   },
+   "not_found_visit": {
+      "message": "ウェブサイトをご覧ください"
+   },
+   "notification_fallback": {
+      "message": "通知"
+   },
+   "notifications_closeBtn": {
+      "message": "閉じる"
+   },
+   "pack_add_favorite": {
+      "message": "お気に入りに追加"
+   },
+   "pack_applied": {
+      "message": "カーソルトレイルを適用しました"
+   },
+   "pack_edit": {
+      "message": "編集"
+   },
+   "pack_link": {
+      "message": "リンク"
+   },
+   "pack_remove": {
+      "message": "削除"
+   },
+   "pack_remove_favorite": {
+      "message": "お気に入りから削除"
+   },
+   "pack_selected": {
+      "message": "トレイルを選択しました"
+   },
+   "pack_swap": {
+      "message": "入れ替え"
+   },
+   "preview_adjust": {
+      "message": "調整"
+   },
+   "preview_color": {
+      "message": "色"
+   },
+   "preview_direction": {
+      "message": "方向"
+   },
+   "preview_move_mouse": {
+      "message": "マウスを動かしてプレビュー"
+   },
+   "preview_no_sliders": {
+      "message": "このトレイルにはスライダーがありません。下のオプションを使ってください。"
+   },
+   "preview_open_full": {
+      "message": "全ページを開く"
+   },
+   "preview_reset_button": {
+      "message": "リセット"
+   },
+   "preview_reset_message": {
+      "message": "トレイル設定を既定値に戻しました"
+   },
+   "preview_reset_title": {
+      "message": "リセット"
+   },
+   "preview_select_trail": {
+      "message": "トレイルを選択"
+   },
+   "preview_trail_fallback": {
+      "message": "トレイルのプレビュー"
+   },
+   "review_prompt_body": {
+      "message": "Chrome Web Store での短いレビューは、他の人が拡張機能を見つける助けになり、Cursors タブや新しいトレイルの公開を加速します。ありがとうございます！"
+   },
+   "review_prompt_cta": {
+      "message": "レビューを書く"
+   },
+   "review_prompt_eyebrow": {
+      "message": "お願いがあります"
+   },
+   "review_prompt_later": {
+      "message": "あとで"
+   },
+   "review_prompt_title": {
+      "message": "Cursor Trails を楽しんでいますか？"
+   },
+   "search": {
+      "message": "トレイルを検索..."
+   },
+   "settings_accordions": {
+      "message": "コレクションのアコーディオン"
+   },
+   "settings_accordions_desc": {
+      "message": "トレイルタブのコレクションの開閉"
+   },
+   "settings_active_allowed": {
+      "message": "許可されたサイトで有効"
+   },
+   "settings_add": {
+      "message": "追加"
+   },
+   "settings_already_blocked": {
+      "message": "すでにブロック済み · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "現在のサイトをブロック · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "有効でも、これらのドメインではトレイルはオフのままです。"
+   },
+   "settings_blocked_sites": {
+      "message": "ブロックしたサイト"
+   },
+   "settings_collection_fallback": {
+      "message": "コレクション"
+   },
+   "settings_cursor_trails": {
+      "message": "カーソルトレイル"
+   },
+   "settings_domain_aria": {
+      "message": "ブロックするドメイン"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "一般"
+   },
+   "settings_general_desc": {
+      "message": "すべてのサイトでカーソルトレイルを一度にオフにします。"
+   },
+   "settings_interface": {
+      "message": "インターフェース"
+   },
+   "settings_interface_desc": {
+      "message": "トレイルを変えずにポップアップのレイアウトをリセットします。"
+   },
+   "settings_library": {
+      "message": "ライブラリ"
+   },
+   "settings_library_desc": {
+      "message": "この拡張機能にインストールしたトレイルを検索して削除します。"
+   },
+   "settings_links": {
+      "message": "リンク"
+   },
+   "settings_links_desc": {
+      "message": "ポップアップ外のショートカット。"
+   },
+   "settings_my_trails": {
+      "message": "マイトレイル"
+   },
+   "settings_my_trails_hint": {
+      "message": "ウェブサイトでお気に入りを管理"
+   },
+   "settings_no_blocked": {
+      "message": "ブロックしたサイトはまだありません。"
+   },
+   "settings_no_installed": {
+      "message": "インストールされたトレイルはありません。"
+   },
+   "settings_no_matching": {
+      "message": "一致するトレイルがありません。"
+   },
+   "settings_off": {
+      "message": "オフ"
+   },
+   "settings_on": {
+      "message": "オン"
+   },
+   "settings_paused": {
+      "message": "すべてのサイトで一時停止"
+   },
+   "settings_preview_panels": {
+      "message": "プレビューパネル"
+   },
+   "settings_preview_panels_desc": {
+      "message": "プレビュー列の展開/折りたたみ状態"
+   },
+   "settings_rate_extension": {
+      "message": "拡張機能を評価"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store のレビュー"
+   },
+   "settings_remove": {
+      "message": "削除"
+   },
+   "settings_reset": {
+      "message": "リセット"
+   },
+   "settings_search_library_aria": {
+      "message": "ライブラリを検索"
+   },
+   "settings_search_trails": {
+      "message": "トレイルを検索..."
+   },
+   "settings_subtitle": {
+      "message": "グローバルなトレイル、ブロックサイト、ライブラリ、レイアウト。"
+   },
+   "settings_title": {
+      "message": "設定"
+   },
+   "settings_trails_off": {
+      "message": "トレイルをオフ"
+   },
+   "settings_trails_on": {
+      "message": "トレイルをオン"
+   },
+   "settings_website": {
+      "message": "ウェブサイト"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "共有をお願いします:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "$1$ で共有",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "持続時間"
+   },
+   "slider_effect_size": {
+      "message": "エフェクトサイズ"
+   },
+   "slider_emoji_size": {
+      "message": "絵文字のサイズ"
+   },
+   "slider_follow_lag": {
+      "message": "追従の遅れ"
+   },
+   "slider_follow_rate": {
+      "message": "追従速度"
+   },
+   "slider_image_size": {
+      "message": "画像サイズ"
+   },
+   "slider_letter_gap": {
+      "message": "文字間隔"
+   },
+   "slider_opacity": {
+      "message": "不透明度"
+   },
+   "slider_particles": {
+      "message": "パーティクル"
+   },
+   "slider_segments": {
+      "message": "セグメント"
+   },
+   "slider_shapes": {
+      "message": "形状"
+   },
+   "slider_speed": {
+      "message": "速度"
+   },
+   "slider_step": {
+      "message": "ステップ"
+   },
+   "slider_text_size": {
+      "message": "文字サイズ"
+   },
+   "slider_trail_length": {
+      "message": "トレイルの長さ"
+   },
+   "slider_trail_size": {
+      "message": "トレイルのサイズ"
+   },
+   "special_collection": {
+      "message": "スペシャル"
+   },
+   "tabs_about": {
+      "message": "概要"
+   },
+   "tabs_cursors": {
+      "message": "カーソル"
+   },
+   "tabs_settings": {
+      "message": "設定"
+   },
+   "tabs_trails": {
+      "message": "トレイル"
+   },
+   "unsupported_trail_options": {
+      "message": "このトレイルには設定可能なオプションがありません"
+   }
+}

@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Το Cursor Trails προσθέτει παιχνιδιάρικα κινούμενα μονοπάτια στον δείκτη σας - διαλέξτε στυλ, ρυθμίστε το και κάντε την περιήγηση λίγο πιο διασκεδαστική. Αν σας αρέσει η επέκταση, μια σύντομη κριτική στο Chrome Web Store μας βοηθά να τη βελτιώνουμε. Ευχαριστούμε για την υποστήριξή σας."
+   },
+   "about_cta_review": {
+      "message": "Αφήστε κριτική"
+   },
+   "about_cta_website": {
+      "message": "Επισκεφτείτε τον ιστότοπο"
+   },
+   "about_title": {
+      "message": "Σχετικά με το Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Επεξεργασία"
+   },
+   "button_search": {
+      "message": "Αναζήτηση"
+   },
+   "clear_info_title": {
+      "message": "Πληροφορίες"
+   },
+   "clear_toggle_aria": {
+      "message": "Εναλλαγή μονοπατιών"
+   },
+   "clear_turned_off": {
+      "message": "Το μονοπάτι δείκτη είναι απενεργοποιημένο."
+   },
+   "clear_turned_on": {
+      "message": "Το μονοπάτι δείκτη είναι ενεργοποιημένο."
+   },
+   "color_add_aria": {
+      "message": "Προσθήκη χρώματος"
+   },
+   "color_add_title": {
+      "message": "Προσθήκη χρώματος"
+   },
+   "color_auto": {
+      "message": "Αυτόματο"
+   },
+   "color_custom": {
+      "message": "Προσαρμοσμένο"
+   },
+   "color_gradient": {
+      "message": "Διαβάθμιση"
+   },
+   "color_remove": {
+      "message": "Αφαίρεση"
+   },
+   "color_remove_aria": {
+      "message": "Αφαίρεση χρώματος"
+   },
+   "color_remove_title": {
+      "message": "Αφαίρεση τελευταίου χρώματος"
+   },
+   "color_trail_aria": {
+      "message": "Χρώμα μονοπατιού"
+   },
+   "common_off": {
+      "message": "Ανενεργό"
+   },
+   "common_on": {
+      "message": "Ενεργό"
+   },
+   "cursors_badge": {
+      "message": "Υπό ανάπτυξη"
+   },
+   "cursors_body": {
+      "message": "Προσαρμοσμένοι δρομείς έρχονται. Αυτή η καρτέλα είναι ακόμη υπό ανάπτυξη. Τη θέλετε νωρίτερα; Αφήστε μια σύντομη κριτική στο Chrome Web Store - μας βοηθά πραγματικά να ιεραρχούμε και να κυκλοφορούμε πιο γρήγορα."
+   },
+   "cursors_cta_review": {
+      "message": "Αφήστε κριτική για να επιταχυνθεί"
+   },
+   "cursors_title": {
+      "message": "Δρομείς"
+   },
+   "default_trail_text": {
+      "message": "Το μονοπάτι του δείκτη σας"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Ακολούθηση δείκτη"
+   },
+   "direction_label": {
+      "message": "Κατεύθυνση"
+   },
+   "direction_reverse": {
+      "message": "Αντίστροφη"
+   },
+   "emoji_add": {
+      "message": "Προσθήκη"
+   },
+   "emoji_cat_fun": {
+      "message": "Διασκέδαση"
+   },
+   "emoji_cat_hearts": {
+      "message": "Καρδιές"
+   },
+   "emoji_cat_nature": {
+      "message": "Φύση"
+   },
+   "emoji_cat_smileys": {
+      "message": "Χαμόγελα"
+   },
+   "emoji_cat_symbols": {
+      "message": "Σύμβολα"
+   },
+   "emoji_choose": {
+      "message": "Επιλέξτε σύμβολα"
+   },
+   "emoji_close_picker": {
+      "message": "Κλείσιμο επιλογέα"
+   },
+   "emoji_remove": {
+      "message": "Αφαίρεση"
+   },
+   "extras_animation": {
+      "message": "Κινούμενο σχέδιο"
+   },
+   "extras_burst_on_click": {
+      "message": "Έκρηξη στο κλικ"
+   },
+   "extras_click_burst": {
+      "message": "Έκρηξη στο κλικ"
+   },
+   "extras_clock_colors": {
+      "message": "Χρώματα ρολογιού"
+   },
+   "extras_date": {
+      "message": "Ημερομηνία"
+   },
+   "extras_easing": {
+      "message": "Εξομάλυνση"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Πρόσωπο"
+   },
+   "extras_font_placeholder": {
+      "message": "Οικογένεια γραμματοσειράς"
+   },
+   "extras_hours": {
+      "message": "Ώρες"
+   },
+   "extras_minutes": {
+      "message": "Λεπτά"
+   },
+   "extras_options": {
+      "message": "Επιλογές"
+   },
+   "extras_pattern": {
+      "message": "Μοτίβο"
+   },
+   "extras_seconds": {
+      "message": "Δευτερόλεπτα"
+   },
+   "extras_symbols": {
+      "message": "Σύμβολα"
+   },
+   "extras_text": {
+      "message": "Κείμενο"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Κείμενο μονοπατιού"
+   },
+   "extras_website_custom_images": {
+      "message": "Προσαρμοσμένες εικόνες ιστότοπου"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>προστέθηκε στα αγαπημένα!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>αφαιρέθηκε από τα αγαπημένα!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Σχετικά"
+   },
+   "footer_button_more": {
+      "message": "Περισσότερα μονοπάτια"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "Συχνές ερωτήσεις"
+   },
+   "footer_rate_us_aria": {
+      "message": "Αξιολογήστε μας"
+   },
+   "hint_settings": {
+      "message": "Διαχείριση"
+   },
+   "hint_size": {
+      "message": "Μέγεθος"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "νέο"
+   },
+   "newPacks_title": {
+      "message": "Νέα μονοπάτια"
+   },
+   "not_found_title": {
+      "message": "Ωχ, δεν βρέθηκε τίποτα στην επέκταση"
+   },
+   "not_found_visit": {
+      "message": "επισκεφτείτε τον ιστότοπό μας"
+   },
+   "notification_fallback": {
+      "message": "Ειδοποίηση"
+   },
+   "notifications_closeBtn": {
+      "message": "Κλείσιμο"
+   },
+   "pack_add_favorite": {
+      "message": "Προσθήκη στα αγαπημένα"
+   },
+   "pack_applied": {
+      "message": "Εφαρμόστηκε μονοπάτι δείκτη"
+   },
+   "pack_edit": {
+      "message": "Επεξεργασία"
+   },
+   "pack_link": {
+      "message": "Σύνδεσμος"
+   },
+   "pack_remove": {
+      "message": "Αφαίρεση"
+   },
+   "pack_remove_favorite": {
+      "message": "Αφαίρεση από αγαπημένα"
+   },
+   "pack_selected": {
+      "message": "Επιλέχθηκε μονοπάτι"
+   },
+   "pack_swap": {
+      "message": "Ανταλλαγή"
+   },
+   "preview_adjust": {
+      "message": "Ρύθμιση"
+   },
+   "preview_color": {
+      "message": "Χρώμα"
+   },
+   "preview_direction": {
+      "message": "Κατεύθυνση"
+   },
+   "preview_move_mouse": {
+      "message": "Κινήστε το ποντίκι για προεπισκόπηση"
+   },
+   "preview_no_sliders": {
+      "message": "Δεν υπάρχουν ρυθμιστικά για αυτό το μονοπάτι. Χρησιμοποιήστε τις επιλογές παρακάτω."
+   },
+   "preview_open_full": {
+      "message": "Άνοιγμα πλήρους σελίδας"
+   },
+   "preview_reset_button": {
+      "message": "Επαναφορά"
+   },
+   "preview_reset_message": {
+      "message": "Οι ρυθμίσεις μονοπατιού επανήλθαν στις προεπιλογές"
+   },
+   "preview_reset_title": {
+      "message": "Επαναφορά"
+   },
+   "preview_select_trail": {
+      "message": "Επιλέξτε μονοπάτι"
+   },
+   "preview_trail_fallback": {
+      "message": "Προεπισκόπηση μονοπατιού"
+   },
+   "review_prompt_body": {
+      "message": "Μια σύντομη κριτική στο Chrome Web Store βοηθά άλλους να βρουν την επέκταση - και εμάς να κυκλοφορήσουμε πιο γρήγορα την καρτέλα Cursors και νέα ίχνη. Ευχαριστούμε!"
+   },
+   "review_prompt_cta": {
+      "message": "Αφήστε κριτική"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Μια μικρή χάρη"
+   },
+   "review_prompt_later": {
+      "message": "Ίσως αργότερα"
+   },
+   "review_prompt_title": {
+      "message": "Σας αρέσει το Cursor Trails;"
+   },
+   "search": {
+      "message": "Αναζήτηση μονοπατιών..."
+   },
+   "settings_accordions": {
+      "message": "Ακορντεόν συλλογής"
+   },
+   "settings_accordions_desc": {
+      "message": "Ανοιχτές/κλειστές συλλογές στην καρτέλα Μονοπάτια"
+   },
+   "settings_active_allowed": {
+      "message": "Ενεργό σε επιτρεπόμενους ιστότοπους"
+   },
+   "settings_add": {
+      "message": "Προσθήκη"
+   },
+   "settings_already_blocked": {
+      "message": "Ήδη αποκλεισμένο · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Αποκλεισμός τρέχοντος · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Τα μονοπάτια παραμένουν απενεργοποιημένα σε αυτούς τους τομείς ακόμα κι όταν είναι ενεργά."
+   },
+   "settings_blocked_sites": {
+      "message": "Αποκλεισμένοι ιστότοποι"
+   },
+   "settings_collection_fallback": {
+      "message": "Συλλογή"
+   },
+   "settings_cursor_trails": {
+      "message": "Μονοπάτια δείκτη"
+   },
+   "settings_domain_aria": {
+      "message": "Τομέας προς αποκλεισμό"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Γενικά"
+   },
+   "settings_general_desc": {
+      "message": "Απενεργοποιήστε τα μονοπάτια δείκτη σε όλους τους ιστότοπους με μία κίνηση."
+   },
+   "settings_interface": {
+      "message": "Διεπαφή"
+   },
+   "settings_interface_desc": {
+      "message": "Επαναφορά διάταξης αναδυόμενου χωρίς αλλαγή των μονοπατιών σας."
+   },
+   "settings_library": {
+      "message": "Βιβλιοθήκη"
+   },
+   "settings_library_desc": {
+      "message": "Αναζητήστε και αφαιρέστε εγκατεστημένα μονοπάτια από αυτή την επέκταση."
+   },
+   "settings_links": {
+      "message": "Σύνδεσμοι"
+   },
+   "settings_links_desc": {
+      "message": "Συντομεύσεις εκτός του αναδυόμενου παραθύρου."
+   },
+   "settings_my_trails": {
+      "message": "Τα μονοπάτιά μου"
+   },
+   "settings_my_trails_hint": {
+      "message": "Διαχείριση αγαπημένων στον ιστότοπο"
+   },
+   "settings_no_blocked": {
+      "message": "Δεν υπάρχουν αποκλεισμένοι ιστότοποι ακόμα."
+   },
+   "settings_no_installed": {
+      "message": "Δεν υπάρχουν εγκατεστημένα μονοπάτια."
+   },
+   "settings_no_matching": {
+      "message": "Δεν βρέθηκαν αντιστοιχούντα μονοπάτια."
+   },
+   "settings_off": {
+      "message": "ανενεργό"
+   },
+   "settings_on": {
+      "message": "ενεργό"
+   },
+   "settings_paused": {
+      "message": "Σε παύση παντού"
+   },
+   "settings_preview_panels": {
+      "message": "Πάνελ προεπισκόπησης"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Κατάσταση επέκτασης/σύμπτυξης στη στήλη προεπισκόπησης"
+   },
+   "settings_rate_extension": {
+      "message": "Αξιολόγηση επέκτασης"
+   },
+   "settings_rate_hint": {
+      "message": "Κριτικές Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Αφαίρεση"
+   },
+   "settings_reset": {
+      "message": "Επαναφορά"
+   },
+   "settings_search_library_aria": {
+      "message": "Αναζήτηση στη βιβλιοθήκη"
+   },
+   "settings_search_trails": {
+      "message": "Αναζήτηση μονοπατιών..."
+   },
+   "settings_subtitle": {
+      "message": "Καθολικά μονοπάτια, αποκλεισμένοι ιστότοποι, βιβλιοθήκη και διάταξη."
+   },
+   "settings_title": {
+      "message": "Ρυθμίσεις"
+   },
+   "settings_trails_off": {
+      "message": "Απενεργοποίηση μονοπατιών"
+   },
+   "settings_trails_on": {
+      "message": "Ενεργοποίηση μονοπατιών"
+   },
+   "settings_website": {
+      "message": "Ιστότοπος"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Κοινοποιήστε:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Κοινοποίηση στο $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Διάρκεια"
+   },
+   "slider_effect_size": {
+      "message": "Μέγεθος εφέ"
+   },
+   "slider_emoji_size": {
+      "message": "Μέγεθος emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Καθυστέρηση ακολούθησης"
+   },
+   "slider_follow_rate": {
+      "message": "Ρυθμός ακολούθησης"
+   },
+   "slider_image_size": {
+      "message": "Μέγεθος εικόνας"
+   },
+   "slider_letter_gap": {
+      "message": "Απόσταση γραμμάτων"
+   },
+   "slider_opacity": {
+      "message": "Αδιαφάνεια"
+   },
+   "slider_particles": {
+      "message": "Σωματίδια"
+   },
+   "slider_segments": {
+      "message": "Τμήματα"
+   },
+   "slider_shapes": {
+      "message": "Σχήματα"
+   },
+   "slider_speed": {
+      "message": "Ταχύτητα"
+   },
+   "slider_step": {
+      "message": "Βήμα"
+   },
+   "slider_text_size": {
+      "message": "Μέγεθος κειμένου"
+   },
+   "slider_trail_length": {
+      "message": "Μήκος μονοπατιού"
+   },
+   "slider_trail_size": {
+      "message": "Μέγεθος μονοπατιού"
+   },
+   "special_collection": {
+      "message": "Ειδική"
+   },
+   "tabs_about": {
+      "message": "Σχετικά"
+   },
+   "tabs_cursors": {
+      "message": "Δρομείς"
+   },
+   "tabs_settings": {
+      "message": "Ρυθμίσεις"
+   },
+   "tabs_trails": {
+      "message": "Μονοπάτια"
+   },
+   "unsupported_trail_options": {
+      "message": "Αυτό το μονοπάτι δεν έχει ρυθμιζόμενες επιλογές"
+   }
+}

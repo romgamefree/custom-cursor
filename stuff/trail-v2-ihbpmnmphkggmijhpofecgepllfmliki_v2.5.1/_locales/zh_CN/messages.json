@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails 为鼠标指针添加有趣的动画轨迹 - 选择样式、微调设置，让浏览更轻松有趣。如果你喜欢这款扩展，在 Chrome Web Store 上留下简短评价能帮助我们持续改进。感谢你的支持。"
+   },
+   "about_cta_review": {
+      "message": "撰写评价"
+   },
+   "about_cta_website": {
+      "message": "访问网站"
+   },
+   "about_title": {
+      "message": "关于 Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "编辑"
+   },
+   "button_search": {
+      "message": "搜索"
+   },
+   "clear_info_title": {
+      "message": "信息"
+   },
+   "clear_toggle_aria": {
+      "message": "切换轨迹"
+   },
+   "clear_turned_off": {
+      "message": "光标轨迹已关闭。"
+   },
+   "clear_turned_on": {
+      "message": "光标轨迹已开启。"
+   },
+   "color_add_aria": {
+      "message": "添加颜色"
+   },
+   "color_add_title": {
+      "message": "添加颜色"
+   },
+   "color_auto": {
+      "message": "自动"
+   },
+   "color_custom": {
+      "message": "自定义"
+   },
+   "color_gradient": {
+      "message": "渐变"
+   },
+   "color_remove": {
+      "message": "移除"
+   },
+   "color_remove_aria": {
+      "message": "移除颜色"
+   },
+   "color_remove_title": {
+      "message": "移除最后一个颜色"
+   },
+   "color_trail_aria": {
+      "message": "轨迹颜色"
+   },
+   "common_off": {
+      "message": "关"
+   },
+   "common_on": {
+      "message": "开"
+   },
+   "cursors_badge": {
+      "message": "开发中"
+   },
+   "cursors_body": {
+      "message": "自定义光标即将推出。此标签页仍在开发中。想更快上线？请在 Chrome 应用商店留下简短评价 - 这能帮助我们更好地排期并更快发布。"
+   },
+   "cursors_cta_review": {
+      "message": "留下评价以加快开发"
+   },
+   "cursors_title": {
+      "message": "光标"
+   },
+   "default_trail_text": {
+      "message": "你的光标轨迹"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "跟随光标"
+   },
+   "direction_label": {
+      "message": "方向"
+   },
+   "direction_reverse": {
+      "message": "反向"
+   },
+   "emoji_add": {
+      "message": "添加"
+   },
+   "emoji_cat_fun": {
+      "message": "趣味"
+   },
+   "emoji_cat_hearts": {
+      "message": "爱心"
+   },
+   "emoji_cat_nature": {
+      "message": "自然"
+   },
+   "emoji_cat_smileys": {
+      "message": "笑脸"
+   },
+   "emoji_cat_symbols": {
+      "message": "符号"
+   },
+   "emoji_choose": {
+      "message": "选择符号"
+   },
+   "emoji_close_picker": {
+      "message": "关闭选择器"
+   },
+   "emoji_remove": {
+      "message": "移除"
+   },
+   "extras_animation": {
+      "message": "动画"
+   },
+   "extras_burst_on_click": {
+      "message": "点击时爆发"
+   },
+   "extras_click_burst": {
+      "message": "点击爆发"
+   },
+   "extras_clock_colors": {
+      "message": "时钟颜色"
+   },
+   "extras_date": {
+      "message": "日期"
+   },
+   "extras_easing": {
+      "message": "缓动"
+   },
+   "extras_emoji": {
+      "message": "表情"
+   },
+   "extras_face": {
+      "message": "表情"
+   },
+   "extras_font_placeholder": {
+      "message": "字体"
+   },
+   "extras_hours": {
+      "message": "时"
+   },
+   "extras_minutes": {
+      "message": "分"
+   },
+   "extras_options": {
+      "message": "选项"
+   },
+   "extras_pattern": {
+      "message": "图案"
+   },
+   "extras_seconds": {
+      "message": "秒"
+   },
+   "extras_symbols": {
+      "message": "符号"
+   },
+   "extras_text": {
+      "message": "文本"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "轨迹文字"
+   },
+   "extras_website_custom_images": {
+      "message": "网站自定义图片"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>已添加到收藏!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>已从收藏移除!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "关于"
+   },
+   "footer_button_more": {
+      "message": "更多轨迹"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "常见问题"
+   },
+   "footer_rate_us_aria": {
+      "message": "为我们评分"
+   },
+   "hint_settings": {
+      "message": "管理"
+   },
+   "hint_size": {
+      "message": "大小"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "新"
+   },
+   "newPacks_title": {
+      "message": "新轨迹"
+   },
+   "not_found_title": {
+      "message": "扩展中未找到任何内容"
+   },
+   "not_found_visit": {
+      "message": "访问我们的网站"
+   },
+   "notification_fallback": {
+      "message": "通知"
+   },
+   "notifications_closeBtn": {
+      "message": "关闭"
+   },
+   "pack_add_favorite": {
+      "message": "添加到收藏"
+   },
+   "pack_applied": {
+      "message": "已应用光标轨迹"
+   },
+   "pack_edit": {
+      "message": "编辑"
+   },
+   "pack_link": {
+      "message": "链接"
+   },
+   "pack_remove": {
+      "message": "移除"
+   },
+   "pack_remove_favorite": {
+      "message": "从收藏移除"
+   },
+   "pack_selected": {
+      "message": "已选择轨迹"
+   },
+   "pack_swap": {
+      "message": "替换"
+   },
+   "preview_adjust": {
+      "message": "调整"
+   },
+   "preview_color": {
+      "message": "颜色"
+   },
+   "preview_direction": {
+      "message": "方向"
+   },
+   "preview_move_mouse": {
+      "message": "移动鼠标以预览"
+   },
+   "preview_no_sliders": {
+      "message": "此轨迹没有滑块。请使用下方选项。"
+   },
+   "preview_open_full": {
+      "message": "打开完整页面"
+   },
+   "preview_reset_button": {
+      "message": "重置"
+   },
+   "preview_reset_message": {
+      "message": "轨迹设置已恢复为默认值"
+   },
+   "preview_reset_title": {
+      "message": "重置"
+   },
+   "preview_select_trail": {
+      "message": "选择轨迹"
+   },
+   "preview_trail_fallback": {
+      "message": "轨迹预览"
+   },
+   "review_prompt_body": {
+      "message": "在 Chrome 应用商店留下简短评价，能帮助更多人发现本扩展，也有助于我们更快推出 Cursors 标签页和新轨迹。谢谢！"
+   },
+   "review_prompt_cta": {
+      "message": "留下评价"
+   },
+   "review_prompt_eyebrow": {
+      "message": "小小请求"
+   },
+   "review_prompt_later": {
+      "message": "稍后再说"
+   },
+   "review_prompt_title": {
+      "message": "喜欢 Cursor Trails 吗？"
+   },
+   "search": {
+      "message": "搜索轨迹..."
+   },
+   "settings_accordions": {
+      "message": "合集手风琴"
+   },
+   "settings_accordions_desc": {
+      "message": "轨迹标签页上合集的打开/关闭"
+   },
+   "settings_active_allowed": {
+      "message": "在允许的站点上启用"
+   },
+   "settings_add": {
+      "message": "添加"
+   },
+   "settings_already_blocked": {
+      "message": "已屏蔽 · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "屏蔽当前站点 · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "即使已启用，这些域名上轨迹仍保持关闭。"
+   },
+   "settings_blocked_sites": {
+      "message": "屏蔽的站点"
+   },
+   "settings_collection_fallback": {
+      "message": "合集"
+   },
+   "settings_cursor_trails": {
+      "message": "光标轨迹"
+   },
+   "settings_domain_aria": {
+      "message": "要屏蔽的域名"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "常规"
+   },
+   "settings_general_desc": {
+      "message": "一次在所有网站上关闭光标轨迹。"
+   },
+   "settings_interface": {
+      "message": "界面"
+   },
+   "settings_interface_desc": {
+      "message": "在不改变轨迹的情况下重置弹出窗口布局。"
+   },
+   "settings_library": {
+      "message": "库"
+   },
+   "settings_library_desc": {
+      "message": "搜索并移除此扩展中已安装的轨迹。"
+   },
+   "settings_links": {
+      "message": "链接"
+   },
+   "settings_links_desc": {
+      "message": "弹出窗口外的快捷方式。"
+   },
+   "settings_my_trails": {
+      "message": "我的轨迹"
+   },
+   "settings_my_trails_hint": {
+      "message": "在网站上管理收藏"
+   },
+   "settings_no_blocked": {
+      "message": "暂无屏蔽的站点。"
+   },
+   "settings_no_installed": {
+      "message": "没有已安装的轨迹。"
+   },
+   "settings_no_matching": {
+      "message": "没有匹配的轨迹。"
+   },
+   "settings_off": {
+      "message": "关"
+   },
+   "settings_on": {
+      "message": "开"
+   },
+   "settings_paused": {
+      "message": "在所有站点暂停"
+   },
+   "settings_preview_panels": {
+      "message": "预览面板"
+   },
+   "settings_preview_panels_desc": {
+      "message": "预览列中的展开/折叠状态"
+   },
+   "settings_rate_extension": {
+      "message": "评价扩展"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store 评价"
+   },
+   "settings_remove": {
+      "message": "移除"
+   },
+   "settings_reset": {
+      "message": "重置"
+   },
+   "settings_search_library_aria": {
+      "message": "搜索库"
+   },
+   "settings_search_trails": {
+      "message": "搜索轨迹..."
+   },
+   "settings_subtitle": {
+      "message": "全局轨迹、屏蔽站点、库和布局。"
+   },
+   "settings_title": {
+      "message": "设置"
+   },
+   "settings_trails_off": {
+      "message": "关闭轨迹"
+   },
+   "settings_trails_on": {
+      "message": "开启轨迹"
+   },
+   "settings_website": {
+      "message": "网站"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "请分享:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "在 $1$ 上分享",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "持续时间"
+   },
+   "slider_effect_size": {
+      "message": "效果大小"
+   },
+   "slider_emoji_size": {
+      "message": "表情大小"
+   },
+   "slider_follow_lag": {
+      "message": "跟随延迟"
+   },
+   "slider_follow_rate": {
+      "message": "跟随速率"
+   },
+   "slider_image_size": {
+      "message": "图片大小"
+   },
+   "slider_letter_gap": {
+      "message": "字间距"
+   },
+   "slider_opacity": {
+      "message": "不透明度"
+   },
+   "slider_particles": {
+      "message": "粒子"
+   },
+   "slider_segments": {
+      "message": "分段"
+   },
+   "slider_shapes": {
+      "message": "形状"
+   },
+   "slider_speed": {
+      "message": "速度"
+   },
+   "slider_step": {
+      "message": "步长"
+   },
+   "slider_text_size": {
+      "message": "文字大小"
+   },
+   "slider_trail_length": {
+      "message": "轨迹长度"
+   },
+   "slider_trail_size": {
+      "message": "轨迹大小"
+   },
+   "special_collection": {
+      "message": "特别"
+   },
+   "tabs_about": {
+      "message": "关于"
+   },
+   "tabs_cursors": {
+      "message": "光标"
+   },
+   "tabs_settings": {
+      "message": "设置"
+   },
+   "tabs_trails": {
+      "message": "轨迹"
+   },
+   "unsupported_trail_options": {
+      "message": "此轨迹没有可配置的选项"
+   }
+}

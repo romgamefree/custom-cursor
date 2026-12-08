@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails gir pekeren din lekne animerte spor - velg en stil, juster den, og gjør surfing litt morsommere. Hvis du liker utvidelsen, hjelper en kort anmeldelse i Chrome Web Store oss med å fortsette å forbedre den. Takk for støtten."
+   },
+   "about_cta_review": {
+      "message": "Skriv en anmeldelse"
+   },
+   "about_cta_website": {
+      "message": "Besøk nettstedet"
+   },
+   "about_title": {
+      "message": "Om Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Rediger"
+   },
+   "button_search": {
+      "message": "Søk"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Veksle spor"
+   },
+   "clear_turned_off": {
+      "message": "Markørsporet er slått av."
+   },
+   "clear_turned_on": {
+      "message": "Markørsporet er slått på."
+   },
+   "color_add_aria": {
+      "message": "Legg til farge"
+   },
+   "color_add_title": {
+      "message": "Legg til farge"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Egendefinert"
+   },
+   "color_gradient": {
+      "message": "Gradient"
+   },
+   "color_remove": {
+      "message": "Fjern"
+   },
+   "color_remove_aria": {
+      "message": "Fjern farge"
+   },
+   "color_remove_title": {
+      "message": "Fjern siste farge"
+   },
+   "color_trail_aria": {
+      "message": "Sporfarge"
+   },
+   "common_off": {
+      "message": "Av"
+   },
+   "common_on": {
+      "message": "På"
+   },
+   "cursors_badge": {
+      "message": "Under utvikling"
+   },
+   "cursors_body": {
+      "message": "Tilpassede markører er på vei. Denne fanen er fortsatt under utvikling. Vil du ha den tidligere? Legg igjen en kort anmeldelse i Chrome Web Store - det hjelper oss virkelig å prioritere og levere raskere."
+   },
+   "cursors_cta_review": {
+      "message": "Legg igjen anmeldelse for å fremskynde"
+   },
+   "cursors_title": {
+      "message": "Markører"
+   },
+   "default_trail_text": {
+      "message": "Ditt markørspor"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Følg markøren"
+   },
+   "direction_label": {
+      "message": "Retning"
+   },
+   "direction_reverse": {
+      "message": "Omvendt"
+   },
+   "emoji_add": {
+      "message": "Legg til"
+   },
+   "emoji_cat_fun": {
+      "message": "Moro"
+   },
+   "emoji_cat_hearts": {
+      "message": "Hjerter"
+   },
+   "emoji_cat_nature": {
+      "message": "Natur"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smilefjes"
+   },
+   "emoji_cat_symbols": {
+      "message": "Symboler"
+   },
+   "emoji_choose": {
+      "message": "Velg symboler"
+   },
+   "emoji_close_picker": {
+      "message": "Lukk velger"
+   },
+   "emoji_remove": {
+      "message": "Fjern"
+   },
+   "extras_animation": {
+      "message": "Animasjon"
+   },
+   "extras_burst_on_click": {
+      "message": "Bølge ved klikk"
+   },
+   "extras_click_burst": {
+      "message": "Klikkbølge"
+   },
+   "extras_clock_colors": {
+      "message": "Klokkefarger"
+   },
+   "extras_date": {
+      "message": "Dato"
+   },
+   "extras_easing": {
+      "message": "Overgang"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Ansikt"
+   },
+   "extras_font_placeholder": {
+      "message": "Skrifttype"
+   },
+   "extras_hours": {
+      "message": "Timer"
+   },
+   "extras_minutes": {
+      "message": "Minutter"
+   },
+   "extras_options": {
+      "message": "Alternativer"
+   },
+   "extras_pattern": {
+      "message": "Mønster"
+   },
+   "extras_seconds": {
+      "message": "Sekunder"
+   },
+   "extras_symbols": {
+      "message": "Symboler"
+   },
+   "extras_text": {
+      "message": "Tekst"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Sportekst"
+   },
+   "extras_website_custom_images": {
+      "message": "Egendefinerte bilder på nettstedet"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>lagt til i favoritter!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>fjernet fra favoritter!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Om"
+   },
+   "footer_button_more": {
+      "message": "Flere spor"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "Ofte stilte spørsmål"
+   },
+   "footer_rate_us_aria": {
+      "message": "Vurder oss"
+   },
+   "hint_settings": {
+      "message": "Administrer"
+   },
+   "hint_size": {
+      "message": "Størrelse"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "ny"
+   },
+   "newPacks_title": {
+      "message": "Nye spor"
+   },
+   "not_found_title": {
+      "message": "Ops, ingenting funnet i utvidelsen"
+   },
+   "not_found_visit": {
+      "message": "besøk nettstedet vårt"
+   },
+   "notification_fallback": {
+      "message": "Varsel"
+   },
+   "notifications_closeBtn": {
+      "message": "Lukk"
+   },
+   "pack_add_favorite": {
+      "message": "Legg til i favoritter"
+   },
+   "pack_applied": {
+      "message": "Et markørspor er aktivert"
+   },
+   "pack_edit": {
+      "message": "Rediger"
+   },
+   "pack_link": {
+      "message": "Lenke"
+   },
+   "pack_remove": {
+      "message": "Fjern"
+   },
+   "pack_remove_favorite": {
+      "message": "Fjern fra favoritter"
+   },
+   "pack_selected": {
+      "message": "Spor valgt"
+   },
+   "pack_swap": {
+      "message": "Bytt"
+   },
+   "preview_adjust": {
+      "message": "Juster"
+   },
+   "preview_color": {
+      "message": "Farge"
+   },
+   "preview_direction": {
+      "message": "Retning"
+   },
+   "preview_move_mouse": {
+      "message": "Beveg musen for forhåndsvisning"
+   },
+   "preview_no_sliders": {
+      "message": "Ingen glidebrytere for dette sporet. Bruk alternativene nedenfor."
+   },
+   "preview_open_full": {
+      "message": "Åpne full side"
+   },
+   "preview_reset_button": {
+      "message": "Tilbakestill"
+   },
+   "preview_reset_message": {
+      "message": "Sporinnstillinger gjenopprettet til standard"
+   },
+   "preview_reset_title": {
+      "message": "Tilbakestill"
+   },
+   "preview_select_trail": {
+      "message": "Velg et spor"
+   },
+   "preview_trail_fallback": {
+      "message": "Forhåndsvisning av spor"
+   },
+   "review_prompt_body": {
+      "message": "En kort anmeldelse i Chrome Web Store hjelper andre med å finne utvidelsen - og hjelper oss å levere fanen Cursors og nye spor raskere. Takk!"
+   },
+   "review_prompt_cta": {
+      "message": "Legg igjen anmeldelse"
+   },
+   "review_prompt_eyebrow": {
+      "message": "En liten tjeneste"
+   },
+   "review_prompt_later": {
+      "message": "Kanskje senere"
+   },
+   "review_prompt_title": {
+      "message": "Liker du Cursor Trails?"
+   },
+   "search": {
+      "message": "Søk etter spor..."
+   },
+   "settings_accordions": {
+      "message": "Samlingsakordeoner"
+   },
+   "settings_accordions_desc": {
+      "message": "Åpne/lukkede samlinger på Spor-fanen"
+   },
+   "settings_active_allowed": {
+      "message": "Aktiv på tillatte nettsteder"
+   },
+   "settings_add": {
+      "message": "Legg til"
+   },
+   "settings_already_blocked": {
+      "message": "Allerede blokkert · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blokker gjeldende · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Spor forblir av på disse domenene selv når de er aktivert."
+   },
+   "settings_blocked_sites": {
+      "message": "Blokkerte nettsteder"
+   },
+   "settings_collection_fallback": {
+      "message": "Samling"
+   },
+   "settings_cursor_trails": {
+      "message": "Markørspor"
+   },
+   "settings_domain_aria": {
+      "message": "Domene som skal blokkeres"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Generelt"
+   },
+   "settings_general_desc": {
+      "message": "Slå av markørspor på alle nettsteder på en gang."
+   },
+   "settings_interface": {
+      "message": "Grensesnitt"
+   },
+   "settings_interface_desc": {
+      "message": "Tilbakestill popup-oppsett uten å endre sporene dine."
+   },
+   "settings_library": {
+      "message": "Bibliotek"
+   },
+   "settings_library_desc": {
+      "message": "Søk og fjern installerte spor fra denne utvidelsen."
+   },
+   "settings_links": {
+      "message": "Lenker"
+   },
+   "settings_links_desc": {
+      "message": "Snarveier utenfor popup-vinduet."
+   },
+   "settings_my_trails": {
+      "message": "Mine spor"
+   },
+   "settings_my_trails_hint": {
+      "message": "Administrer favoritter på nettstedet"
+   },
+   "settings_no_blocked": {
+      "message": "Ingen blokkerte nettsteder ennå."
+   },
+   "settings_no_installed": {
+      "message": "Ingen spor installert."
+   },
+   "settings_no_matching": {
+      "message": "Ingen matchende spor."
+   },
+   "settings_off": {
+      "message": "av"
+   },
+   "settings_on": {
+      "message": "på"
+   },
+   "settings_paused": {
+      "message": "Pauset overalt"
+   },
+   "settings_preview_panels": {
+      "message": "Forhåndsvisningspaneler"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Utvid/skjul-tilstand i forhåndsvisningskolonnen"
+   },
+   "settings_rate_extension": {
+      "message": "Vurder utvidelsen"
+   },
+   "settings_rate_hint": {
+      "message": "Anmeldelser i Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Fjern"
+   },
+   "settings_reset": {
+      "message": "Tilbakestill"
+   },
+   "settings_search_library_aria": {
+      "message": "Søk i biblioteket"
+   },
+   "settings_search_trails": {
+      "message": "Søk etter spor..."
+   },
+   "settings_subtitle": {
+      "message": "Globale spor, blokkerte nettsteder, bibliotek og oppsett."
+   },
+   "settings_title": {
+      "message": "Innstillinger"
+   },
+   "settings_trails_off": {
+      "message": "Slå av spor"
+   },
+   "settings_trails_on": {
+      "message": "Slå på spor"
+   },
+   "settings_website": {
+      "message": "Nettsted"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Del gjerne:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Del på $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Varighet"
+   },
+   "slider_effect_size": {
+      "message": "Effektstørrelse"
+   },
+   "slider_emoji_size": {
+      "message": "Emojistørrelse"
+   },
+   "slider_follow_lag": {
+      "message": "Følgeforsinkelse"
+   },
+   "slider_follow_rate": {
+      "message": "Følgehastighet"
+   },
+   "slider_image_size": {
+      "message": "Bildestørrelse"
+   },
+   "slider_letter_gap": {
+      "message": "Bokstavavstand"
+   },
+   "slider_opacity": {
+      "message": "Gjennomsiktighet"
+   },
+   "slider_particles": {
+      "message": "Partikler"
+   },
+   "slider_segments": {
+      "message": "Segmenter"
+   },
+   "slider_shapes": {
+      "message": "Former"
+   },
+   "slider_speed": {
+      "message": "Hastighet"
+   },
+   "slider_step": {
+      "message": "Steg"
+   },
+   "slider_text_size": {
+      "message": "Tekststørrelse"
+   },
+   "slider_trail_length": {
+      "message": "Sporlengde"
+   },
+   "slider_trail_size": {
+      "message": "Sporstørrelse"
+   },
+   "special_collection": {
+      "message": "Spesial"
+   },
+   "tabs_about": {
+      "message": "Om"
+   },
+   "tabs_cursors": {
+      "message": "Markører"
+   },
+   "tabs_settings": {
+      "message": "Innstillinger"
+   },
+   "tabs_trails": {
+      "message": "Spor"
+   },
+   "unsupported_trail_options": {
+      "message": "Dette sporet har ingen konfigurerbare alternativer"
+   }
+}

@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails เพิ่มเส้นทางเคอร์เซอร์แอนิเมชันแสนสนุก - เลือกสไตล์ ปรับแต่ง และทำให้การท่องเว็บสนุกขึ้น หากคุณชอบส่วนขยาย รีวิวสั้นๆ บน Chrome Web Store ช่วยเราพัฒนาต่อได้จริง ขอบคุณสำหรับการสนับสนุน"
+   },
+   "about_cta_review": {
+      "message": "เขียนรีวิว"
+   },
+   "about_cta_website": {
+      "message": "เยี่ยมชมเว็บไซต์"
+   },
+   "about_title": {
+      "message": "เกี่ยวกับ Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "แก้ไข"
+   },
+   "button_search": {
+      "message": "ค้นหา"
+   },
+   "clear_info_title": {
+      "message": "ข้อมูล"
+   },
+   "clear_toggle_aria": {
+      "message": "สลับเอฟเฟกต์"
+   },
+   "clear_turned_off": {
+      "message": "เส้นทางเคอร์เซอร์ปิดอยู่"
+   },
+   "clear_turned_on": {
+      "message": "เส้นทางเคอร์เซอร์เปิดอยู่"
+   },
+   "color_add_aria": {
+      "message": "เพิ่มสี"
+   },
+   "color_add_title": {
+      "message": "เพิ่มสี"
+   },
+   "color_auto": {
+      "message": "อัตโนมัติ"
+   },
+   "color_custom": {
+      "message": "กำหนดเอง"
+   },
+   "color_gradient": {
+      "message": "ไล่สี"
+   },
+   "color_remove": {
+      "message": "ลบ"
+   },
+   "color_remove_aria": {
+      "message": "ลบสี"
+   },
+   "color_remove_title": {
+      "message": "ลบสีสุดท้าย"
+   },
+   "color_trail_aria": {
+      "message": "สีเอฟเฟกต์"
+   },
+   "common_off": {
+      "message": "ปิด"
+   },
+   "common_on": {
+      "message": "เปิด"
+   },
+   "cursors_badge": {
+      "message": "กำลังพัฒนา"
+   },
+   "cursors_body": {
+      "message": "เคอร์เซอร์แบบกำหนดเองกำลังมา แท็บนี้ยังอยู่ระหว่างพัฒนา อยากได้เร็วกว่านี้ไหม ฝากรีวิวสั้นๆ บน Chrome Web Store - ช่วยให้เราวางลำดับความสำคัญและปล่อยอัปเดตได้เร็วขึ้นมาก"
+   },
+   "cursors_cta_review": {
+      "message": "ฝากรีวิวเพื่อเร่งพัฒนา"
+   },
+   "cursors_title": {
+      "message": "เคอร์เซอร์"
+   },
+   "default_trail_text": {
+      "message": "เส้นทางเคอร์เซอร์ของคุณ"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "ตามเคอร์เซอร์"
+   },
+   "direction_label": {
+      "message": "ทิศทาง"
+   },
+   "direction_reverse": {
+      "message": "ย้อนกลับ"
+   },
+   "emoji_add": {
+      "message": "เพิ่ม"
+   },
+   "emoji_cat_fun": {
+      "message": "สนุก"
+   },
+   "emoji_cat_hearts": {
+      "message": "หัวใจ"
+   },
+   "emoji_cat_nature": {
+      "message": "ธรรมชาติ"
+   },
+   "emoji_cat_smileys": {
+      "message": "หน้ายิ้ม"
+   },
+   "emoji_cat_symbols": {
+      "message": "สัญลักษณ์"
+   },
+   "emoji_choose": {
+      "message": "เลือกสัญลักษณ์"
+   },
+   "emoji_close_picker": {
+      "message": "ปิดตัวเลือก"
+   },
+   "emoji_remove": {
+      "message": "ลบ"
+   },
+   "extras_animation": {
+      "message": "แอนิเมชัน"
+   },
+   "extras_burst_on_click": {
+      "message": "ระเบิดเมื่อคลิก"
+   },
+   "extras_click_burst": {
+      "message": "ระเบิดเมื่อคลิก"
+   },
+   "extras_clock_colors": {
+      "message": "สีนาฬิกา"
+   },
+   "extras_date": {
+      "message": "วันที่"
+   },
+   "extras_easing": {
+      "message": "การผ่อนนุ่ม"
+   },
+   "extras_emoji": {
+      "message": "อีโมจิ"
+   },
+   "extras_face": {
+      "message": "หน้าปัด"
+   },
+   "extras_font_placeholder": {
+      "message": "แบบอักษร"
+   },
+   "extras_hours": {
+      "message": "ชั่วโมง"
+   },
+   "extras_minutes": {
+      "message": "นาที"
+   },
+   "extras_options": {
+      "message": "ตัวเลือก"
+   },
+   "extras_pattern": {
+      "message": "ลวดลาย"
+   },
+   "extras_seconds": {
+      "message": "วินาที"
+   },
+   "extras_symbols": {
+      "message": "สัญลักษณ์"
+   },
+   "extras_text": {
+      "message": "ข้อความ"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "ข้อความเอฟเฟกต์"
+   },
+   "extras_website_custom_images": {
+      "message": "รูปกำหนดเองจากเว็บไซต์"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>เพิ่มในรายการโปรดแล้ว!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>ลบจากรายการโปรดแล้ว!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "เกี่ยวกับ"
+   },
+   "footer_button_more": {
+      "message": "เอฟเฟกต์เพิ่มเติม"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "คำถามที่พบบ่อย"
+   },
+   "footer_rate_us_aria": {
+      "message": "ให้คะแนนเรา"
+   },
+   "hint_settings": {
+      "message": "จัดการ"
+   },
+   "hint_size": {
+      "message": "ขนาด"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "ใหม่"
+   },
+   "newPacks_title": {
+      "message": "เอฟเฟกต์ใหม่"
+   },
+   "not_found_title": {
+      "message": "ไม่พบอะไรในส่วนขยาย"
+   },
+   "not_found_visit": {
+      "message": "เยี่ยมชมเว็บไซต์ของเรา"
+   },
+   "notification_fallback": {
+      "message": "การแจ้งเตือน"
+   },
+   "notifications_closeBtn": {
+      "message": "ปิด"
+   },
+   "pack_add_favorite": {
+      "message": "เพิ่มในรายการโปรด"
+   },
+   "pack_applied": {
+      "message": "ใช้เส้นทางเคอร์เซอร์แล้ว"
+   },
+   "pack_edit": {
+      "message": "แก้ไข"
+   },
+   "pack_link": {
+      "message": "ลิงก์"
+   },
+   "pack_remove": {
+      "message": "ลบ"
+   },
+   "pack_remove_favorite": {
+      "message": "ลบจากรายการโปรด"
+   },
+   "pack_selected": {
+      "message": "เลือกเอฟเฟกต์แล้ว"
+   },
+   "pack_swap": {
+      "message": "สลับ"
+   },
+   "preview_adjust": {
+      "message": "ปรับ"
+   },
+   "preview_color": {
+      "message": "สี"
+   },
+   "preview_direction": {
+      "message": "ทิศทาง"
+   },
+   "preview_move_mouse": {
+      "message": "ขยับเมาส์เพื่อดูตัวอย่าง"
+   },
+   "preview_no_sliders": {
+      "message": "เอฟเฟกต์นี้ไม่มีสไลเดอร์ ใช้ตัวเลือกด้านล่าง"
+   },
+   "preview_open_full": {
+      "message": "เปิดหน้าเต็ม"
+   },
+   "preview_reset_button": {
+      "message": "รีเซ็ต"
+   },
+   "preview_reset_message": {
+      "message": "คืนค่าการตั้งค่าเอฟเฟกต์เป็นค่าเริ่มต้น"
+   },
+   "preview_reset_title": {
+      "message": "รีเซ็ต"
+   },
+   "preview_select_trail": {
+      "message": "เลือกเอฟเฟกต์"
+   },
+   "preview_trail_fallback": {
+      "message": "ตัวอย่างเอฟเฟกต์"
+   },
+   "review_prompt_body": {
+      "message": "รีวิวสั้นๆ บน Chrome Web Store ช่วยให้คนอื่นค้นพบส่วนขยายได้ - และช่วยให้เราส่งแท็บ Cursors กับเทรลใหม่ได้เร็วขึ้น ขอบคุณ!"
+   },
+   "review_prompt_cta": {
+      "message": "ฝากรีวิว"
+   },
+   "review_prompt_eyebrow": {
+      "message": "ขอความช่วยเหลือสั้นๆ"
+   },
+   "review_prompt_later": {
+      "message": "ไว้ทีหลัง"
+   },
+   "review_prompt_title": {
+      "message": "ชอบ Cursor Trails ไหม"
+   },
+   "search": {
+      "message": "ค้นหาเอฟเฟกต์..."
+   },
+   "settings_accordions": {
+      "message": "อคอร์เดียนคอลเลกชัน"
+   },
+   "settings_accordions_desc": {
+      "message": "คอลเลกชันเปิด/ปิดในแท็บเอฟเฟกต์"
+   },
+   "settings_active_allowed": {
+      "message": "เปิดใช้บนไซต์ที่อนุญาต"
+   },
+   "settings_add": {
+      "message": "เพิ่ม"
+   },
+   "settings_already_blocked": {
+      "message": "บล็อกแล้ว · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "บล็อกหน้าปัจจุบัน · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "เอฟเฟกต์ยังปิดบนโดเมนเหล่านี้แม้เปิดใช้งาน"
+   },
+   "settings_blocked_sites": {
+      "message": "เว็บที่บล็อก"
+   },
+   "settings_collection_fallback": {
+      "message": "คอลเลกชัน"
+   },
+   "settings_cursor_trails": {
+      "message": "เส้นทางเคอร์เซอร์"
+   },
+   "settings_domain_aria": {
+      "message": "โดเมนที่จะบล็อก"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "ทั่วไป"
+   },
+   "settings_general_desc": {
+      "message": "ปิดเส้นทางเคอร์เซอร์ทุกเว็บไซต์พร้อมกัน"
+   },
+   "settings_interface": {
+      "message": "อินเทอร์เฟซ"
+   },
+   "settings_interface_desc": {
+      "message": "รีเซ็ตเลย์เอาต์ป๊อปอัปโดยไม่เปลี่ยนเอฟเฟกต์"
+   },
+   "settings_library": {
+      "message": "ไลบรารี"
+   },
+   "settings_library_desc": {
+      "message": "ค้นหาและลบเอฟเฟกต์ที่ติดตั้งจากส่วนขยายนี้"
+   },
+   "settings_links": {
+      "message": "ลิงก์"
+   },
+   "settings_links_desc": {
+      "message": "ทางลัดนอกป๊อปอัป"
+   },
+   "settings_my_trails": {
+      "message": "เอฟเฟกต์ของฉัน"
+   },
+   "settings_my_trails_hint": {
+      "message": "จัดการรายการโปรดบนเว็บไซต์"
+   },
+   "settings_no_blocked": {
+      "message": "ยังไม่มีเว็บที่บล็อก"
+   },
+   "settings_no_installed": {
+      "message": "ยังไม่ได้ติดตั้งเอฟเฟกต์"
+   },
+   "settings_no_matching": {
+      "message": "ไม่มีเอฟเฟกต์ที่ตรงกัน"
+   },
+   "settings_off": {
+      "message": "ปิด"
+   },
+   "settings_on": {
+      "message": "เปิด"
+   },
+   "settings_paused": {
+      "message": "หยุดชั่วคราวทุกที่"
+   },
+   "settings_preview_panels": {
+      "message": "แผงแสดงตัวอย่าง"
+   },
+   "settings_preview_panels_desc": {
+      "message": "สถานะขยาย/ยุบในคอลัมน์ตัวอย่าง"
+   },
+   "settings_rate_extension": {
+      "message": "ให้คะแนนส่วนขยาย"
+   },
+   "settings_rate_hint": {
+      "message": "รีวิวบน Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "ลบ"
+   },
+   "settings_reset": {
+      "message": "รีเซ็ต"
+   },
+   "settings_search_library_aria": {
+      "message": "ค้นหาในไลบรารี"
+   },
+   "settings_search_trails": {
+      "message": "ค้นหาเอฟเฟกต์..."
+   },
+   "settings_subtitle": {
+      "message": "เอฟเฟกต์ทั้งหมด เว็บที่บล็อก ไลบรารี และเลย์เอาต์"
+   },
+   "settings_title": {
+      "message": "การตั้งค่า"
+   },
+   "settings_trails_off": {
+      "message": "ปิดเอฟเฟกต์"
+   },
+   "settings_trails_on": {
+      "message": "เปิดเอฟเฟกต์"
+   },
+   "settings_website": {
+      "message": "เว็บไซต์"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "โปรดแชร์:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "แชร์บน $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "ระยะเวลา"
+   },
+   "slider_effect_size": {
+      "message": "ขนาดเอฟเฟกต์"
+   },
+   "slider_emoji_size": {
+      "message": "ขนาดอีโมจิ"
+   },
+   "slider_follow_lag": {
+      "message": "ความล่าช้าตาม"
+   },
+   "slider_follow_rate": {
+      "message": "อัตราตาม"
+   },
+   "slider_image_size": {
+      "message": "ขนาดรูป"
+   },
+   "slider_letter_gap": {
+      "message": "ระยะห่างตัวอักษร"
+   },
+   "slider_opacity": {
+      "message": "ความทึบ"
+   },
+   "slider_particles": {
+      "message": "อนุภาค"
+   },
+   "slider_segments": {
+      "message": "เซกเมนต์"
+   },
+   "slider_shapes": {
+      "message": "รูปทรง"
+   },
+   "slider_speed": {
+      "message": "ความเร็ว"
+   },
+   "slider_step": {
+      "message": "ขั้น"
+   },
+   "slider_text_size": {
+      "message": "ขนาดข้อความ"
+   },
+   "slider_trail_length": {
+      "message": "ความยาวเส้นทาง"
+   },
+   "slider_trail_size": {
+      "message": "ขนาดเส้นทาง"
+   },
+   "special_collection": {
+      "message": "พิเศษ"
+   },
+   "tabs_about": {
+      "message": "เกี่ยวกับ"
+   },
+   "tabs_cursors": {
+      "message": "เคอร์เซอร์"
+   },
+   "tabs_settings": {
+      "message": "การตั้งค่า"
+   },
+   "tabs_trails": {
+      "message": "เอฟเฟกต์"
+   },
+   "unsupported_trail_options": {
+      "message": "เอฟเฟกต์นี้ไม่มีตัวเลือกที่ปรับได้"
+   }
+}

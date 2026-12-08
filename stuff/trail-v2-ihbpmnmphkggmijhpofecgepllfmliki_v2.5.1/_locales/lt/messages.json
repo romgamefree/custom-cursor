@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails prideda žaismingus animuotus pėdsakus prie jūsų žymeklio - pasirinkite stilių, pakoreguokite ir paverskite naršymą šiek tiek smagesnį. Jei jums patinka plėtinys, trumpa apžvalga Chrome Web Store tikrai padeda mums jį tobulinti. Ačiū už palaikymą."
+   },
+   "about_cta_review": {
+      "message": "Palikti atsiliepimą"
+   },
+   "about_cta_website": {
+      "message": "Apsilankyti svetainėje"
+   },
+   "about_title": {
+      "message": "Apie Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Redaguoti"
+   },
+   "button_search": {
+      "message": "Ieškoti"
+   },
+   "clear_info_title": {
+      "message": "Informacija"
+   },
+   "clear_toggle_aria": {
+      "message": "Perjungti pėdsakus"
+   },
+   "clear_turned_off": {
+      "message": "Žymeklio pėdsakas išjungtas."
+   },
+   "clear_turned_on": {
+      "message": "Žymeklio pėdsakas įjungtas."
+   },
+   "color_add_aria": {
+      "message": "Pridėti spalvą"
+   },
+   "color_add_title": {
+      "message": "Pridėti spalvą"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Pasirinktinė"
+   },
+   "color_gradient": {
+      "message": "Gradientas"
+   },
+   "color_remove": {
+      "message": "Pašalinti"
+   },
+   "color_remove_aria": {
+      "message": "Pašalinti spalvą"
+   },
+   "color_remove_title": {
+      "message": "Pašalinti paskutinę spalvą"
+   },
+   "color_trail_aria": {
+      "message": "Pėdsako spalva"
+   },
+   "common_off": {
+      "message": "Išjungta"
+   },
+   "common_on": {
+      "message": "Įjungta"
+   },
+   "cursors_badge": {
+      "message": "Kuriama"
+   },
+   "cursors_body": {
+      "message": "Individualūs žymekliai jau pakeliui. Šis skirtukas dar kuriamas. Norite greičiau? Palikite trumpą atsiliepimą Chrome Web Store - tai tikrai padeda mums nustatyti prioritetus ir greičiau išleisti."
+   },
+   "cursors_cta_review": {
+      "message": "Palikite atsiliepimą, kad paspartintumėte"
+   },
+   "cursors_title": {
+      "message": "Žymekliai"
+   },
+   "default_trail_text": {
+      "message": "Jūsų žymeklio pėdsakas"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Sekti žymeklį"
+   },
+   "direction_label": {
+      "message": "Kryptis"
+   },
+   "direction_reverse": {
+      "message": "Atvirkščiai"
+   },
+   "emoji_add": {
+      "message": "Pridėti"
+   },
+   "emoji_cat_fun": {
+      "message": "Linksma"
+   },
+   "emoji_cat_hearts": {
+      "message": "Širdutės"
+   },
+   "emoji_cat_nature": {
+      "message": "Gamta"
+   },
+   "emoji_cat_smileys": {
+      "message": "Šypsenėlės"
+   },
+   "emoji_cat_symbols": {
+      "message": "Simboliai"
+   },
+   "emoji_choose": {
+      "message": "Pasirinkti simbolius"
+   },
+   "emoji_close_picker": {
+      "message": "Uždaryti parinkiklį"
+   },
+   "emoji_remove": {
+      "message": "Pašalinti"
+   },
+   "extras_animation": {
+      "message": "Animacija"
+   },
+   "extras_burst_on_click": {
+      "message": "Sprogimas paspaudus"
+   },
+   "extras_click_burst": {
+      "message": "Sprogimas paspaudus"
+   },
+   "extras_clock_colors": {
+      "message": "Laikrodžio spalvos"
+   },
+   "extras_date": {
+      "message": "Data"
+   },
+   "extras_easing": {
+      "message": "Minkštinimas"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Veidas"
+   },
+   "extras_font_placeholder": {
+      "message": "Šrifto šeima"
+   },
+   "extras_hours": {
+      "message": "Valandos"
+   },
+   "extras_minutes": {
+      "message": "Minutės"
+   },
+   "extras_options": {
+      "message": "Parinktys"
+   },
+   "extras_pattern": {
+      "message": "Raštas"
+   },
+   "extras_seconds": {
+      "message": "Sekundės"
+   },
+   "extras_symbols": {
+      "message": "Simboliai"
+   },
+   "extras_text": {
+      "message": "Tekstas"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Pėdsako tekstas"
+   },
+   "extras_website_custom_images": {
+      "message": "Svetainės pasirinktiniai vaizdai"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>pridėta prie mėgstamų!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>pašalinta iš mėgstamų!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Apie"
+   },
+   "footer_button_more": {
+      "message": "Daugiau pėdsakų"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "DUK"
+   },
+   "footer_rate_us_aria": {
+      "message": "Įvertinkite mus"
+   },
+   "hint_settings": {
+      "message": "Tvarkyti"
+   },
+   "hint_size": {
+      "message": "Dydis"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "naujas"
+   },
+   "newPacks_title": {
+      "message": "Nauji pėdsakai"
+   },
+   "not_found_title": {
+      "message": "Oi, plėtinyje nieko nerasta"
+   },
+   "not_found_visit": {
+      "message": "apsilankykite mūsų svetainėje"
+   },
+   "notification_fallback": {
+      "message": "Pranešimas"
+   },
+   "notifications_closeBtn": {
+      "message": "Uždaryti"
+   },
+   "pack_add_favorite": {
+      "message": "Pridėti į mėgstamus"
+   },
+   "pack_applied": {
+      "message": "Žymeklio pėdsakas pritaikytas"
+   },
+   "pack_edit": {
+      "message": "Redaguoti"
+   },
+   "pack_link": {
+      "message": "Nuoroda"
+   },
+   "pack_remove": {
+      "message": "Pašalinti"
+   },
+   "pack_remove_favorite": {
+      "message": "Pašalinti iš mėgstamų"
+   },
+   "pack_selected": {
+      "message": "Pėdsakas pasirinktas"
+   },
+   "pack_swap": {
+      "message": "Sukeisti"
+   },
+   "preview_adjust": {
+      "message": "Koreguoti"
+   },
+   "preview_color": {
+      "message": "Spalva"
+   },
+   "preview_direction": {
+      "message": "Kryptis"
+   },
+   "preview_move_mouse": {
+      "message": "Judinkite pelę peržiūrai"
+   },
+   "preview_no_sliders": {
+      "message": "Šiam pėdsakui nėra slankiklių. Naudokite parinktis žemiau."
+   },
+   "preview_open_full": {
+      "message": "Atidaryti visą puslapį"
+   },
+   "preview_reset_button": {
+      "message": "Atstatyti"
+   },
+   "preview_reset_message": {
+      "message": "Pėdsako nustatymai atkurti pagal numatytuosius"
+   },
+   "preview_reset_title": {
+      "message": "Atstatyti"
+   },
+   "preview_select_trail": {
+      "message": "Pasirinkti pėdsaką"
+   },
+   "preview_trail_fallback": {
+      "message": "Pėdsako peržiūra"
+   },
+   "review_prompt_body": {
+      "message": "Trumpas atsiliepimas Chrome Web Store padeda kitiems rasti plėtinį - ir mums greičiau išleisti skirtuką Cursors bei naujus pėdsakus. Ačiū!"
+   },
+   "review_prompt_cta": {
+      "message": "Palikti atsiliepimą"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Nedidelė prašymas"
+   },
+   "review_prompt_later": {
+      "message": "Galbūt vėliau"
+   },
+   "review_prompt_title": {
+      "message": "Ar patinka Cursor Trails?"
+   },
+   "search": {
+      "message": "Ieškoti pėdsakų..."
+   },
+   "settings_accordions": {
+      "message": "Kolekcijų akordeonai"
+   },
+   "settings_accordions_desc": {
+      "message": "Atviros/uždarytos kolekcijos skirtuke Pėdsakai"
+   },
+   "settings_active_allowed": {
+      "message": "Aktyvu leidžiamose svetainėse"
+   },
+   "settings_add": {
+      "message": "Pridėti"
+   },
+   "settings_already_blocked": {
+      "message": "Jau blokuota · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blokuoti dabartinį · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Pėdsakai šiuose domeniuose lieka išjungti net kai įjungta."
+   },
+   "settings_blocked_sites": {
+      "message": "Blokuotos svetainės"
+   },
+   "settings_collection_fallback": {
+      "message": "Kolekcija"
+   },
+   "settings_cursor_trails": {
+      "message": "Žymeklio pėdsakai"
+   },
+   "settings_domain_aria": {
+      "message": "Blokuotinas domenas"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Bendrieji"
+   },
+   "settings_general_desc": {
+      "message": "Išjungti žymeklio pėdsakus visose svetainėse vienu metu."
+   },
+   "settings_interface": {
+      "message": "Sąsaja"
+   },
+   "settings_interface_desc": {
+      "message": "Atstatyti iššokančio lango išdėstymą nekeičiant pėdsakų."
+   },
+   "settings_library": {
+      "message": "Biblioteka"
+   },
+   "settings_library_desc": {
+      "message": "Ieškokite ir šalinkite įdiegtus pėdsakus iš šio plėtinio."
+   },
+   "settings_links": {
+      "message": "Nuorodos"
+   },
+   "settings_links_desc": {
+      "message": "Nuorodos už iššokančio lango ribų."
+   },
+   "settings_my_trails": {
+      "message": "Mano pėdsakai"
+   },
+   "settings_my_trails_hint": {
+      "message": "Tvarkykite mėgstamus svetainėje"
+   },
+   "settings_no_blocked": {
+      "message": "Dar nėra blokuotų svetainių."
+   },
+   "settings_no_installed": {
+      "message": "Nėra įdiegtų pėdsakų."
+   },
+   "settings_no_matching": {
+      "message": "Nėra atitinkančių pėdsakų."
+   },
+   "settings_off": {
+      "message": "išjungta"
+   },
+   "settings_on": {
+      "message": "įjungta"
+   },
+   "settings_paused": {
+      "message": "Pristabdyta visur"
+   },
+   "settings_preview_panels": {
+      "message": "Peržiūros skydeliai"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Išskleidimo/suskleidimo būsena peržiūros stulpelyje"
+   },
+   "settings_rate_extension": {
+      "message": "Įvertinti plėtinį"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store atsiliepimai"
+   },
+   "settings_remove": {
+      "message": "Pašalinti"
+   },
+   "settings_reset": {
+      "message": "Atstatyti"
+   },
+   "settings_search_library_aria": {
+      "message": "Ieškoti bibliotekoje"
+   },
+   "settings_search_trails": {
+      "message": "Ieškoti pėdsakų..."
+   },
+   "settings_subtitle": {
+      "message": "Visuotiniai pėdsakai, blokuotos svetainės, biblioteka ir išdėstymas."
+   },
+   "settings_title": {
+      "message": "Nustatymai"
+   },
+   "settings_trails_off": {
+      "message": "Išjungti pėdsakus"
+   },
+   "settings_trails_on": {
+      "message": "Įjungti pėdsakus"
+   },
+   "settings_website": {
+      "message": "Svetainė"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Pasidalinkite:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Dalintis $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Trukmė"
+   },
+   "slider_effect_size": {
+      "message": "Efekto dydis"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji dydis"
+   },
+   "slider_follow_lag": {
+      "message": "Sekimo vėlavimas"
+   },
+   "slider_follow_rate": {
+      "message": "Sekimo greitis"
+   },
+   "slider_image_size": {
+      "message": "Vaizdo dydis"
+   },
+   "slider_letter_gap": {
+      "message": "Tarpas tarp raidžių"
+   },
+   "slider_opacity": {
+      "message": "Permatomumas"
+   },
+   "slider_particles": {
+      "message": "Dalelės"
+   },
+   "slider_segments": {
+      "message": "Segmentai"
+   },
+   "slider_shapes": {
+      "message": "Formos"
+   },
+   "slider_speed": {
+      "message": "Greitis"
+   },
+   "slider_step": {
+      "message": "Žingsnis"
+   },
+   "slider_text_size": {
+      "message": "Teksto dydis"
+   },
+   "slider_trail_length": {
+      "message": "Pėdsako ilgis"
+   },
+   "slider_trail_size": {
+      "message": "Pėdsako dydis"
+   },
+   "special_collection": {
+      "message": "Ypatingi"
+   },
+   "tabs_about": {
+      "message": "Apie"
+   },
+   "tabs_cursors": {
+      "message": "Žymekliai"
+   },
+   "tabs_settings": {
+      "message": "Nustatymai"
+   },
+   "tabs_trails": {
+      "message": "Pėdsakai"
+   },
+   "unsupported_trail_options": {
+      "message": "Šis pėdsakas neturi konfigūruojamų parinkčių"
+   }
+}

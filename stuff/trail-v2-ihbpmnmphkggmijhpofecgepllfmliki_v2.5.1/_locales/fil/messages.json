@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Nagdadagdag ang Cursor Trails ng masasayang animated na trails sa iyong pointer - pumili ng istilo, ayusin ito, at gawing mas masaya ang pagba-browse. Kung nagustuhan mo ang extension, malaking tulong ang maikling review sa Chrome Web Store para patuloy naming pagandahin ito. Salamat sa suporta."
+   },
+   "about_cta_review": {
+      "message": "Mag-iwan ng review"
+   },
+   "about_cta_website": {
+      "message": "Bisitahin ang website"
+   },
+   "about_title": {
+      "message": "Tungkol sa Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "I-edit"
+   },
+   "button_search": {
+      "message": "Maghanap"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "I-toggle ang trails"
+   },
+   "clear_turned_off": {
+      "message": "Naka-off ang cursor trail."
+   },
+   "clear_turned_on": {
+      "message": "Naka-on ang cursor trail."
+   },
+   "color_add_aria": {
+      "message": "Magdagdag ng kulay"
+   },
+   "color_add_title": {
+      "message": "Magdagdag ng kulay"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Custom"
+   },
+   "color_gradient": {
+      "message": "Gradient"
+   },
+   "color_remove": {
+      "message": "Alisin"
+   },
+   "color_remove_aria": {
+      "message": "Alisin ang kulay"
+   },
+   "color_remove_title": {
+      "message": "Alisin ang huling kulay"
+   },
+   "color_trail_aria": {
+      "message": "Kulay ng trail"
+   },
+   "common_off": {
+      "message": "Patay"
+   },
+   "common_on": {
+      "message": "Bukas"
+   },
+   "cursors_badge": {
+      "message": "Kasalukuyang ginagawa"
+   },
+   "cursors_body": {
+      "message": "Paparating na ang custom cursors. Kasalukuyang ginagawa pa ang tab na ito. Gusto mo bang mas maaga? Mag-iwan ng maikling review sa Chrome Web Store - talagang nakakatulong ito sa amin na mag-prioritize at maglabas nang mas mabilis."
+   },
+   "cursors_cta_review": {
+      "message": "Mag-iwan ng review para mapabilis"
+   },
+   "cursors_title": {
+      "message": "Mga cursor"
+   },
+   "default_trail_text": {
+      "message": "Iyong Cursor Trail"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Sundan ang cursor"
+   },
+   "direction_label": {
+      "message": "Direksyon"
+   },
+   "direction_reverse": {
+      "message": "Baliktad"
+   },
+   "emoji_add": {
+      "message": "Idagdag"
+   },
+   "emoji_cat_fun": {
+      "message": "Masaya"
+   },
+   "emoji_cat_hearts": {
+      "message": "Mga Puso"
+   },
+   "emoji_cat_nature": {
+      "message": "Kalikasan"
+   },
+   "emoji_cat_smileys": {
+      "message": "Mga Smiley"
+   },
+   "emoji_cat_symbols": {
+      "message": "Mga Simbolo"
+   },
+   "emoji_choose": {
+      "message": "Pumili ng simbolo"
+   },
+   "emoji_close_picker": {
+      "message": "Isara ang picker"
+   },
+   "emoji_remove": {
+      "message": "Alisin"
+   },
+   "extras_animation": {
+      "message": "Animasyon"
+   },
+   "extras_burst_on_click": {
+      "message": "Burst kapag nag-click"
+   },
+   "extras_click_burst": {
+      "message": "Click Burst"
+   },
+   "extras_clock_colors": {
+      "message": "Mga Kulay ng Orasan"
+   },
+   "extras_date": {
+      "message": "Petsa"
+   },
+   "extras_easing": {
+      "message": "Easing"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Mukha"
+   },
+   "extras_font_placeholder": {
+      "message": "Font family"
+   },
+   "extras_hours": {
+      "message": "Oras"
+   },
+   "extras_minutes": {
+      "message": "Minuto"
+   },
+   "extras_options": {
+      "message": "Mga Opsyon"
+   },
+   "extras_pattern": {
+      "message": "Pattern"
+   },
+   "extras_seconds": {
+      "message": "Segundo"
+   },
+   "extras_symbols": {
+      "message": "Mga Simbolo"
+   },
+   "extras_text": {
+      "message": "Teksto"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Teksto ng trail"
+   },
+   "extras_website_custom_images": {
+      "message": "Custom na imahe ng website"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>idinagdag sa mga paborito!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>tinanggal sa mga paborito!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Tungkol"
+   },
+   "footer_button_more": {
+      "message": "Higit pang Trails"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "I-rate kami"
+   },
+   "hint_settings": {
+      "message": "Pamahalaan"
+   },
+   "hint_size": {
+      "message": "Laki"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "bago"
+   },
+   "newPacks_title": {
+      "message": "Mga Bagong Trail"
+   },
+   "not_found_title": {
+      "message": "Oops, walang nahanap sa extension"
+   },
+   "not_found_visit": {
+      "message": "bisitahin ang aming website"
+   },
+   "notification_fallback": {
+      "message": "Abiso"
+   },
+   "notifications_closeBtn": {
+      "message": "Isara"
+   },
+   "pack_add_favorite": {
+      "message": "Idagdag sa mga paborito"
+   },
+   "pack_applied": {
+      "message": "Na-apply ang cursor trail"
+   },
+   "pack_edit": {
+      "message": "I-edit"
+   },
+   "pack_link": {
+      "message": "Link"
+   },
+   "pack_remove": {
+      "message": "Alisin"
+   },
+   "pack_remove_favorite": {
+      "message": "Alisin sa mga paborito"
+   },
+   "pack_selected": {
+      "message": "Napiling trail"
+   },
+   "pack_swap": {
+      "message": "Palitan"
+   },
+   "preview_adjust": {
+      "message": "Ayusin"
+   },
+   "preview_color": {
+      "message": "Kulay"
+   },
+   "preview_direction": {
+      "message": "Direksyon"
+   },
+   "preview_move_mouse": {
+      "message": "Galawin ang mouse para sa preview"
+   },
+   "preview_no_sliders": {
+      "message": "Walang slider para sa trail na ito. Gamitin ang mga opsyon sa ibaba."
+   },
+   "preview_open_full": {
+      "message": "Buksan ang buong page"
+   },
+   "preview_reset_button": {
+      "message": "I-reset"
+   },
+   "preview_reset_message": {
+      "message": "Naibalik sa default ang mga setting ng trail"
+   },
+   "preview_reset_title": {
+      "message": "I-reset"
+   },
+   "preview_select_trail": {
+      "message": "Pumili ng trail"
+   },
+   "preview_trail_fallback": {
+      "message": "Preview ng trail"
+   },
+   "review_prompt_body": {
+      "message": "Ang maikling review sa Chrome Web Store ay tumutulong sa iba na mahanap ang extension - at tumutulong sa amin na mas mabilis ilabas ang tab na Cursors at mga bagong trail. Salamat!"
+   },
+   "review_prompt_cta": {
+      "message": "Mag-iwan ng review"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Mabilis na pabor"
+   },
+   "review_prompt_later": {
+      "message": "Mamaya na lang"
+   },
+   "review_prompt_title": {
+      "message": "Nagustuhan mo ba ang Cursor Trails?"
+   },
+   "search": {
+      "message": "Maghanap ng trails..."
+   },
+   "settings_accordions": {
+      "message": "Mga accordion ng koleksyon"
+   },
+   "settings_accordions_desc": {
+      "message": "Bukas/saradong koleksyon sa tab na Trails"
+   },
+   "settings_active_allowed": {
+      "message": "Aktibo sa pinapayagang site"
+   },
+   "settings_add": {
+      "message": "Idagdag"
+   },
+   "settings_already_blocked": {
+      "message": "Naka-block na · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "I-block ang kasalukuyan · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Mananatiling patay ang trails sa mga domain na ito kahit naka-on."
+   },
+   "settings_blocked_sites": {
+      "message": "Naka-block na site"
+   },
+   "settings_collection_fallback": {
+      "message": "Koleksyon"
+   },
+   "settings_cursor_trails": {
+      "message": "Mga cursor trail"
+   },
+   "settings_domain_aria": {
+      "message": "Domain na iba-block"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Pangkalahatan"
+   },
+   "settings_general_desc": {
+      "message": "Patayin ang cursor trails sa lahat ng website nang sabay-sabay."
+   },
+   "settings_interface": {
+      "message": "Interface"
+   },
+   "settings_interface_desc": {
+      "message": "I-reset ang layout ng popup nang hindi binabago ang mga trails mo."
+   },
+   "settings_library": {
+      "message": "Library"
+   },
+   "settings_library_desc": {
+      "message": "Maghanap at mag-alis ng naka-install na trails mula sa extension na ito."
+   },
+   "settings_links": {
+      "message": "Mga Link"
+   },
+   "settings_links_desc": {
+      "message": "Mga shortcut sa labas ng popup."
+   },
+   "settings_my_trails": {
+      "message": "Aking Mga Trail"
+   },
+   "settings_my_trails_hint": {
+      "message": "Pamahalaan ang mga paborito sa website"
+   },
+   "settings_no_blocked": {
+      "message": "Wala pang naka-block na site."
+   },
+   "settings_no_installed": {
+      "message": "Walang naka-install na trails."
+   },
+   "settings_no_matching": {
+      "message": "Walang tumutugmang trails."
+   },
+   "settings_off": {
+      "message": "patay"
+   },
+   "settings_on": {
+      "message": "bukas"
+   },
+   "settings_paused": {
+      "message": "Naka-pause sa lahat"
+   },
+   "settings_preview_panels": {
+      "message": "Mga preview panel"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Expand/collapse state sa preview column"
+   },
+   "settings_rate_extension": {
+      "message": "I-rate ang extension"
+   },
+   "settings_rate_hint": {
+      "message": "Mga review sa Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Alisin"
+   },
+   "settings_reset": {
+      "message": "I-reset"
+   },
+   "settings_search_library_aria": {
+      "message": "Maghanap sa library"
+   },
+   "settings_search_trails": {
+      "message": "Maghanap ng trails..."
+   },
+   "settings_subtitle": {
+      "message": "Pangkalahatang trails, naka-block na site, library, at layout."
+   },
+   "settings_title": {
+      "message": "Mga Setting"
+   },
+   "settings_trails_off": {
+      "message": "Patayin ang trails"
+   },
+   "settings_trails_on": {
+      "message": "Buksan ang trails"
+   },
+   "settings_website": {
+      "message": "Website"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Pakibahagi:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Ibahagi sa $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Tagal"
+   },
+   "slider_effect_size": {
+      "message": "Laki ng Epekto"
+   },
+   "slider_emoji_size": {
+      "message": "Laki ng Emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Lag ng Pagsunod"
+   },
+   "slider_follow_rate": {
+      "message": "Bilis ng Pagsunod"
+   },
+   "slider_image_size": {
+      "message": "Laki ng Imahe"
+   },
+   "slider_letter_gap": {
+      "message": "Agwat ng Titik"
+   },
+   "slider_opacity": {
+      "message": "Opacity"
+   },
+   "slider_particles": {
+      "message": "Mga Particle"
+   },
+   "slider_segments": {
+      "message": "Mga Segment"
+   },
+   "slider_shapes": {
+      "message": "Mga Hugis"
+   },
+   "slider_speed": {
+      "message": "Bilis"
+   },
+   "slider_step": {
+      "message": "Hakbang"
+   },
+   "slider_text_size": {
+      "message": "Laki ng Teksto"
+   },
+   "slider_trail_length": {
+      "message": "Haba ng Trail"
+   },
+   "slider_trail_size": {
+      "message": "Laki ng Trail"
+   },
+   "special_collection": {
+      "message": "Espesyal"
+   },
+   "tabs_about": {
+      "message": "Tungkol"
+   },
+   "tabs_cursors": {
+      "message": "Mga cursor"
+   },
+   "tabs_settings": {
+      "message": "Mga Setting"
+   },
+   "tabs_trails": {
+      "message": "Mga Trail"
+   },
+   "unsupported_trail_options": {
+      "message": "Walang nako-configure na opsyon ang trail na ito"
+   }
+}

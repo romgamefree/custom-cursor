@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails مسیرهای متحرک و شاد به نشانگر شما اضافه می‌کند - یک سبک انتخاب کنید، آن را تنظیم کنید و مرور وب را کمی سرگرم‌کننده‌تر کنید. اگر از افزونه لذت می‌برید، یک بررسی کوتاه در Chrome Web Store واقعاً به ما کمک می‌کند آن را بهبود دهیم. از حمایت شما سپاسگزاریم."
+   },
+   "about_cta_review": {
+      "message": "ثبت نظر"
+   },
+   "about_cta_website": {
+      "message": "بازدید از وب‌سایت"
+   },
+   "about_title": {
+      "message": "درباره Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "ویرایش"
+   },
+   "button_search": {
+      "message": "جستجو"
+   },
+   "clear_info_title": {
+      "message": "اطلاعات"
+   },
+   "clear_toggle_aria": {
+      "message": "تغییر وضعیت مسیرها"
+   },
+   "clear_turned_off": {
+      "message": "مسیر نشانگر خاموش است."
+   },
+   "clear_turned_on": {
+      "message": "مسیر نشانگر روشن است."
+   },
+   "color_add_aria": {
+      "message": "افزودن رنگ"
+   },
+   "color_add_title": {
+      "message": "افزودن رنگ"
+   },
+   "color_auto": {
+      "message": "خودکار"
+   },
+   "color_custom": {
+      "message": "سفارشی"
+   },
+   "color_gradient": {
+      "message": "گرادیان"
+   },
+   "color_remove": {
+      "message": "حذف"
+   },
+   "color_remove_aria": {
+      "message": "حذف رنگ"
+   },
+   "color_remove_title": {
+      "message": "حذف آخرین رنگ"
+   },
+   "color_trail_aria": {
+      "message": "رنگ مسیر"
+   },
+   "common_off": {
+      "message": "خاموش"
+   },
+   "common_on": {
+      "message": "روشن"
+   },
+   "cursors_badge": {
+      "message": "در حال توسعه"
+   },
+   "cursors_body": {
+      "message": "مکان‌نماهای سفارشی در راه هستند. این زبانه هنوز در حال توسعه است. زودتر می‌خواهید؟ یک بررسی کوتاه در Chrome Web Store بگذارید - واقعاً به اولویت‌بندی و انتشار سریع‌تر کمک می‌کند."
+   },
+   "cursors_cta_review": {
+      "message": "برای سرعت‌بخشی نظر بگذارید"
+   },
+   "cursors_title": {
+      "message": "مکان‌نماها"
+   },
+   "default_trail_text": {
+      "message": "مسیر نشانگر شما"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "دنبال کردن نشانگر"
+   },
+   "direction_label": {
+      "message": "جهت"
+   },
+   "direction_reverse": {
+      "message": "معکوس"
+   },
+   "emoji_add": {
+      "message": "افزودن"
+   },
+   "emoji_cat_fun": {
+      "message": "سرگرمی"
+   },
+   "emoji_cat_hearts": {
+      "message": "قلب‌ها"
+   },
+   "emoji_cat_nature": {
+      "message": "طبیعت"
+   },
+   "emoji_cat_smileys": {
+      "message": "شکلک‌ها"
+   },
+   "emoji_cat_symbols": {
+      "message": "نمادها"
+   },
+   "emoji_choose": {
+      "message": "انتخاب نمادها"
+   },
+   "emoji_close_picker": {
+      "message": "بستن انتخابگر"
+   },
+   "emoji_remove": {
+      "message": "حذف"
+   },
+   "extras_animation": {
+      "message": "انیمیشن"
+   },
+   "extras_burst_on_click": {
+      "message": "انفجار با کلیک"
+   },
+   "extras_click_burst": {
+      "message": "انفجار کلیک"
+   },
+   "extras_clock_colors": {
+      "message": "رنگ‌های ساعت"
+   },
+   "extras_date": {
+      "message": "تاریخ"
+   },
+   "extras_easing": {
+      "message": "نرم‌سازی"
+   },
+   "extras_emoji": {
+      "message": "ایموجی"
+   },
+   "extras_face": {
+      "message": "چهره"
+   },
+   "extras_font_placeholder": {
+      "message": "خانواده قلم"
+   },
+   "extras_hours": {
+      "message": "ساعت"
+   },
+   "extras_minutes": {
+      "message": "دقیقه"
+   },
+   "extras_options": {
+      "message": "گزینه‌ها"
+   },
+   "extras_pattern": {
+      "message": "الگو"
+   },
+   "extras_seconds": {
+      "message": "ثانیه"
+   },
+   "extras_symbols": {
+      "message": "نمادها"
+   },
+   "extras_text": {
+      "message": "متن"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "متن مسیر"
+   },
+   "extras_website_custom_images": {
+      "message": "تصاویر سفارشی وب‌سایت"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>به علاقه‌مندی‌ها اضافه شد!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>از علاقه‌مندی‌ها حذف شد!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "درباره"
+   },
+   "footer_button_more": {
+      "message": "مسیرهای بیشتر"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "سوالات متداول"
+   },
+   "footer_rate_us_aria": {
+      "message": "به ما امتیاز دهید"
+   },
+   "hint_settings": {
+      "message": "مدیریت"
+   },
+   "hint_size": {
+      "message": "اندازه"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "جدید"
+   },
+   "newPacks_title": {
+      "message": "مسیرهای جدید"
+   },
+   "not_found_title": {
+      "message": "اوه، چیزی در افزونه پیدا نشد"
+   },
+   "not_found_visit": {
+      "message": "از وب‌سایت ما بازدید کنید"
+   },
+   "notification_fallback": {
+      "message": "اعلان"
+   },
+   "notifications_closeBtn": {
+      "message": "بستن"
+   },
+   "pack_add_favorite": {
+      "message": "افزودن به علاقه‌مندی‌ها"
+   },
+   "pack_applied": {
+      "message": "یک مسیر نشانگر اعمال شد"
+   },
+   "pack_edit": {
+      "message": "ویرایش"
+   },
+   "pack_link": {
+      "message": "پیوند"
+   },
+   "pack_remove": {
+      "message": "حذف"
+   },
+   "pack_remove_favorite": {
+      "message": "حذف از علاقه‌مندی‌ها"
+   },
+   "pack_selected": {
+      "message": "مسیر انتخاب شد"
+   },
+   "pack_swap": {
+      "message": "جابه‌جایی"
+   },
+   "preview_adjust": {
+      "message": "تنظیم"
+   },
+   "preview_color": {
+      "message": "رنگ"
+   },
+   "preview_direction": {
+      "message": "جهت"
+   },
+   "preview_move_mouse": {
+      "message": "برای پیش‌نمایش ماوس را حرکت دهید"
+   },
+   "preview_no_sliders": {
+      "message": "برای این مسیر لغزنده‌ای نیست. از گزینه‌های پایین استفاده کنید."
+   },
+   "preview_open_full": {
+      "message": "باز کردن صفحه کامل"
+   },
+   "preview_reset_button": {
+      "message": "بازنشانی"
+   },
+   "preview_reset_message": {
+      "message": "تنظیمات مسیر به پیش‌فرض بازگردانده شد"
+   },
+   "preview_reset_title": {
+      "message": "بازنشانی"
+   },
+   "preview_select_trail": {
+      "message": "یک مسیر انتخاب کنید"
+   },
+   "preview_trail_fallback": {
+      "message": "پیش‌نمایش مسیر"
+   },
+   "review_prompt_body": {
+      "message": "یک بررسی کوتاه در Chrome Web Store به دیگران کمک می‌کند افزونه را پیدا کنند - و به ما کمک می‌کند زبانه Cursors و ردهای جدید را سریع‌تر منتشر کنیم. ممنون!"
+   },
+   "review_prompt_cta": {
+      "message": "ثبت نظر"
+   },
+   "review_prompt_eyebrow": {
+      "message": "درخواست کوتاه"
+   },
+   "review_prompt_later": {
+      "message": "بعداً"
+   },
+   "review_prompt_title": {
+      "message": "از Cursor Trails خوشتان می‌آید؟"
+   },
+   "search": {
+      "message": "جستجوی مسیرها..."
+   },
+   "settings_accordions": {
+      "message": "آکاردئون مجموعه‌ها"
+   },
+   "settings_accordions_desc": {
+      "message": "مجموعه‌های باز/بسته در برگه مسیرها"
+   },
+   "settings_active_allowed": {
+      "message": "فعال در سایت‌های مجاز"
+   },
+   "settings_add": {
+      "message": "افزودن"
+   },
+   "settings_already_blocked": {
+      "message": "قبلاً مسدود شده · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "مسدود کردن فعلی · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "مسیرها در این دامنه‌ها حتی وقتی فعال است خاموش می‌مانند."
+   },
+   "settings_blocked_sites": {
+      "message": "سایت‌های مسدود"
+   },
+   "settings_collection_fallback": {
+      "message": "مجموعه"
+   },
+   "settings_cursor_trails": {
+      "message": "مسیرهای نشانگر"
+   },
+   "settings_domain_aria": {
+      "message": "دامنه برای مسدود کردن"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "عمومی"
+   },
+   "settings_general_desc": {
+      "message": "مسیرهای نشانگر را برای همه وب‌سایت‌ها یک‌جا خاموش کنید."
+   },
+   "settings_interface": {
+      "message": "رابط"
+   },
+   "settings_interface_desc": {
+      "message": "چیدمان پنجره بدون تغییر مسیرها بازنشانی شود."
+   },
+   "settings_library": {
+      "message": "کتابخانه"
+   },
+   "settings_library_desc": {
+      "message": "مسیرهای نصب‌شده را در این افزونه جستجو و حذف کنید."
+   },
+   "settings_links": {
+      "message": "پیوندها"
+   },
+   "settings_links_desc": {
+      "message": "میانبرها خارج از پنجره."
+   },
+   "settings_my_trails": {
+      "message": "مسیرهای من"
+   },
+   "settings_my_trails_hint": {
+      "message": "علاقه‌مندی‌ها را در وب‌سایت مدیریت کنید"
+   },
+   "settings_no_blocked": {
+      "message": "هنوز سایت مسدودی نیست."
+   },
+   "settings_no_installed": {
+      "message": "مسیر نصب‌شده‌ای نیست."
+   },
+   "settings_no_matching": {
+      "message": "مسیر منطبقی نیست."
+   },
+   "settings_off": {
+      "message": "خاموش"
+   },
+   "settings_on": {
+      "message": "روشن"
+   },
+   "settings_paused": {
+      "message": "در همه جا متوقف"
+   },
+   "settings_preview_panels": {
+      "message": "پنل‌های پیش‌نمایش"
+   },
+   "settings_preview_panels_desc": {
+      "message": "وضعیت باز/بسته در ستون پیش‌نمایش"
+   },
+   "settings_rate_extension": {
+      "message": "امتیاز به افزونه"
+   },
+   "settings_rate_hint": {
+      "message": "نظرات Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "حذف"
+   },
+   "settings_reset": {
+      "message": "بازنشانی"
+   },
+   "settings_search_library_aria": {
+      "message": "جستجو در کتابخانه"
+   },
+   "settings_search_trails": {
+      "message": "جستجوی مسیرها..."
+   },
+   "settings_subtitle": {
+      "message": "مسیرهای سراسری، سایت‌های مسدود، کتابخانه و چیدمان."
+   },
+   "settings_title": {
+      "message": "تنظیمات"
+   },
+   "settings_trails_off": {
+      "message": "خاموش کردن مسیرها"
+   },
+   "settings_trails_on": {
+      "message": "روشن کردن مسیرها"
+   },
+   "settings_website": {
+      "message": "وب‌سایت"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "لطفاً به اشتراک بگذارید:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "اشتراک‌گذاری در $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "مدت"
+   },
+   "slider_effect_size": {
+      "message": "اندازه اثر"
+   },
+   "slider_emoji_size": {
+      "message": "اندازه ایموجی"
+   },
+   "slider_follow_lag": {
+      "message": "تأخیر دنبال‌کردن"
+   },
+   "slider_follow_rate": {
+      "message": "نرخ دنبال‌کردن"
+   },
+   "slider_image_size": {
+      "message": "اندازه تصویر"
+   },
+   "slider_letter_gap": {
+      "message": "فاصله حروف"
+   },
+   "slider_opacity": {
+      "message": "شفافیت"
+   },
+   "slider_particles": {
+      "message": "ذرات"
+   },
+   "slider_segments": {
+      "message": "بخش‌ها"
+   },
+   "slider_shapes": {
+      "message": "شکل‌ها"
+   },
+   "slider_speed": {
+      "message": "سرعت"
+   },
+   "slider_step": {
+      "message": "گام"
+   },
+   "slider_text_size": {
+      "message": "اندازه متن"
+   },
+   "slider_trail_length": {
+      "message": "طول مسیر"
+   },
+   "slider_trail_size": {
+      "message": "اندازه مسیر"
+   },
+   "special_collection": {
+      "message": "ویژه"
+   },
+   "tabs_about": {
+      "message": "درباره"
+   },
+   "tabs_cursors": {
+      "message": "مکان‌نماها"
+   },
+   "tabs_settings": {
+      "message": "تنظیمات"
+   },
+   "tabs_trails": {
+      "message": "مسیرها"
+   },
+   "unsupported_trail_options": {
+      "message": "این مسیر گزینه قابل تنظیمی ندارد"
+   }
+}

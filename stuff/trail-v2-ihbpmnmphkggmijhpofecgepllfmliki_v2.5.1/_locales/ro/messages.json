@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails adaugă trasee animate jucăușe la cursor - alege un stil, ajustează-l și fă navigarea mai distractivă. Dacă îți place extensia, o scurtă recenzie în Chrome Web Store ne ajută mult să o îmbunătățim. Îți mulțumim pentru sprijin."
+   },
+   "about_cta_review": {
+      "message": "Lasă o recenzie"
+   },
+   "about_cta_website": {
+      "message": "Vizitează site-ul"
+   },
+   "about_title": {
+      "message": "Despre Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Editează"
+   },
+   "button_search": {
+      "message": "Caută"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Comută traseele"
+   },
+   "clear_turned_off": {
+      "message": "Traseul cursorului este oprit."
+   },
+   "clear_turned_on": {
+      "message": "Traseul cursorului este pornit."
+   },
+   "color_add_aria": {
+      "message": "Adaugă culoare"
+   },
+   "color_add_title": {
+      "message": "Adaugă culoare"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Personalizat"
+   },
+   "color_gradient": {
+      "message": "Gradient"
+   },
+   "color_remove": {
+      "message": "Elimină"
+   },
+   "color_remove_aria": {
+      "message": "Elimină culoarea"
+   },
+   "color_remove_title": {
+      "message": "Elimină ultima culoare"
+   },
+   "color_trail_aria": {
+      "message": "Culoare traseu"
+   },
+   "common_off": {
+      "message": "Oprit"
+   },
+   "common_on": {
+      "message": "Pornit"
+   },
+   "cursors_badge": {
+      "message": "În dezvoltare"
+   },
+   "cursors_body": {
+      "message": "Cursoarele personalizate sunt pe drum. Această filă este încă în dezvoltare. O vrei mai repede? Lasă o recenzie scurtă pe Chrome Web Store - ne ajută foarte mult să prioritizăm și să lansăm mai rapid."
+   },
+   "cursors_cta_review": {
+      "message": "Lasă o recenzie pentru a grăbi"
+   },
+   "cursors_title": {
+      "message": "Cursoare"
+   },
+   "default_trail_text": {
+      "message": "Traseul tău cursor"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Urmează cursorul"
+   },
+   "direction_label": {
+      "message": "Direcție"
+   },
+   "direction_reverse": {
+      "message": "Invers"
+   },
+   "emoji_add": {
+      "message": "Adaugă"
+   },
+   "emoji_cat_fun": {
+      "message": "Distracție"
+   },
+   "emoji_cat_hearts": {
+      "message": "Inimi"
+   },
+   "emoji_cat_nature": {
+      "message": "Natură"
+   },
+   "emoji_cat_smileys": {
+      "message": "Zâmbete"
+   },
+   "emoji_cat_symbols": {
+      "message": "Simboluri"
+   },
+   "emoji_choose": {
+      "message": "Alege simboluri"
+   },
+   "emoji_close_picker": {
+      "message": "Închide selectorul"
+   },
+   "emoji_remove": {
+      "message": "Elimină"
+   },
+   "extras_animation": {
+      "message": "Animație"
+   },
+   "extras_burst_on_click": {
+      "message": "Explozie la clic"
+   },
+   "extras_click_burst": {
+      "message": "Explozie la clic"
+   },
+   "extras_clock_colors": {
+      "message": "Culori ceas"
+   },
+   "extras_date": {
+      "message": "Dată"
+   },
+   "extras_easing": {
+      "message": "Înterpolare"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Față"
+   },
+   "extras_font_placeholder": {
+      "message": "Familie font"
+   },
+   "extras_hours": {
+      "message": "Ore"
+   },
+   "extras_minutes": {
+      "message": "Minute"
+   },
+   "extras_options": {
+      "message": "Opțiuni"
+   },
+   "extras_pattern": {
+      "message": "Model"
+   },
+   "extras_seconds": {
+      "message": "Secunde"
+   },
+   "extras_symbols": {
+      "message": "Simboluri"
+   },
+   "extras_text": {
+      "message": "Text"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Text traseu"
+   },
+   "extras_website_custom_images": {
+      "message": "Imagini personalizate de pe site"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>adăugat la favorite!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>eliminat din favorite!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Despre"
+   },
+   "footer_button_more": {
+      "message": "Mai multe trasee"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "Întrebări frecvente"
+   },
+   "footer_rate_us_aria": {
+      "message": "Evaluează-ne"
+   },
+   "hint_settings": {
+      "message": "Gestionează"
+   },
+   "hint_size": {
+      "message": "Dimensiune"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "nou"
+   },
+   "newPacks_title": {
+      "message": "Trasee noi"
+   },
+   "not_found_title": {
+      "message": "Ups, nimic găsit în extensie"
+   },
+   "not_found_visit": {
+      "message": "vizitează site-ul nostru"
+   },
+   "notification_fallback": {
+      "message": "Notificare"
+   },
+   "notifications_closeBtn": {
+      "message": "Închide"
+   },
+   "pack_add_favorite": {
+      "message": "Adaugă la favorite"
+   },
+   "pack_applied": {
+      "message": "Traseu cursor aplicat"
+   },
+   "pack_edit": {
+      "message": "Editează"
+   },
+   "pack_link": {
+      "message": "Link"
+   },
+   "pack_remove": {
+      "message": "Elimină"
+   },
+   "pack_remove_favorite": {
+      "message": "Elimină din favorite"
+   },
+   "pack_selected": {
+      "message": "Traseu selectat"
+   },
+   "pack_swap": {
+      "message": "Schimbă"
+   },
+   "preview_adjust": {
+      "message": "Ajustează"
+   },
+   "preview_color": {
+      "message": "Culoare"
+   },
+   "preview_direction": {
+      "message": "Direcție"
+   },
+   "preview_move_mouse": {
+      "message": "Mișcă mouse-ul pentru previzualizare"
+   },
+   "preview_no_sliders": {
+      "message": "Nu există glisoare pentru acest traseu. Folosește opțiunile de mai jos."
+   },
+   "preview_open_full": {
+      "message": "Deschide pagina completă"
+   },
+   "preview_reset_button": {
+      "message": "Resetează"
+   },
+   "preview_reset_message": {
+      "message": "Setările traseului au fost restaurate la implicit"
+   },
+   "preview_reset_title": {
+      "message": "Resetează"
+   },
+   "preview_select_trail": {
+      "message": "Selectează un traseu"
+   },
+   "preview_trail_fallback": {
+      "message": "Previzualizare traseu"
+   },
+   "review_prompt_body": {
+      "message": "O recenzie scurtă pe Chrome Web Store îi ajută pe alții să găsească extensia - și ne ajută să lansăm mai repede fila Cursors și noi urme. Mulțumim!"
+   },
+   "review_prompt_cta": {
+      "message": "Lasă o recenzie"
+   },
+   "review_prompt_eyebrow": {
+      "message": "O mică favoare"
+   },
+   "review_prompt_later": {
+      "message": "Poate mai târziu"
+   },
+   "review_prompt_title": {
+      "message": "Îți place Cursor Trails?"
+   },
+   "search": {
+      "message": "Caută trasee..."
+   },
+   "settings_accordions": {
+      "message": "Acordeoane colecții"
+   },
+   "settings_accordions_desc": {
+      "message": "Colecții deschise/închise în fila Trasee"
+   },
+   "settings_active_allowed": {
+      "message": "Activ pe site-urile permise"
+   },
+   "settings_add": {
+      "message": "Adaugă"
+   },
+   "settings_already_blocked": {
+      "message": "Deja blocat · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blochează curent · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Traseele rămân oprite pe aceste domenii chiar dacă sunt activate."
+   },
+   "settings_blocked_sites": {
+      "message": "Site-uri blocate"
+   },
+   "settings_collection_fallback": {
+      "message": "Colecție"
+   },
+   "settings_cursor_trails": {
+      "message": "Trasee cursor"
+   },
+   "settings_domain_aria": {
+      "message": "Domeniu de blocat"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "General"
+   },
+   "settings_general_desc": {
+      "message": "Dezactivează traseele cursorului pentru toate site-urile dintr-o dată."
+   },
+   "settings_interface": {
+      "message": "Interfață"
+   },
+   "settings_interface_desc": {
+      "message": "Resetează aspectul popup-ului fără a modifica traseele."
+   },
+   "settings_library": {
+      "message": "Bibliotecă"
+   },
+   "settings_library_desc": {
+      "message": "Caută și elimină traseele instalate din această extensie."
+   },
+   "settings_links": {
+      "message": "Linkuri"
+   },
+   "settings_links_desc": {
+      "message": "Scurtături în afara popup-ului."
+   },
+   "settings_my_trails": {
+      "message": "Traseele mele"
+   },
+   "settings_my_trails_hint": {
+      "message": "Gestionează favoritele pe site"
+   },
+   "settings_no_blocked": {
+      "message": "Niciun site blocat încă."
+   },
+   "settings_no_installed": {
+      "message": "Niciun traseu instalat."
+   },
+   "settings_no_matching": {
+      "message": "Niciun traseu potrivit."
+   },
+   "settings_off": {
+      "message": "oprit"
+   },
+   "settings_on": {
+      "message": "pornit"
+   },
+   "settings_paused": {
+      "message": "Întrerupt peste tot"
+   },
+   "settings_preview_panels": {
+      "message": "Panouri previzualizare"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Stare expandare/restrângere în coloana de previzualizare"
+   },
+   "settings_rate_extension": {
+      "message": "Evaluează extensia"
+   },
+   "settings_rate_hint": {
+      "message": "Recenzii Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Elimină"
+   },
+   "settings_reset": {
+      "message": "Resetează"
+   },
+   "settings_search_library_aria": {
+      "message": "Caută în bibliotecă"
+   },
+   "settings_search_trails": {
+      "message": "Caută trasee..."
+   },
+   "settings_subtitle": {
+      "message": "Trasee globale, site-uri blocate, bibliotecă și aspect."
+   },
+   "settings_title": {
+      "message": "Setări"
+   },
+   "settings_trails_off": {
+      "message": "Oprește traseele"
+   },
+   "settings_trails_on": {
+      "message": "Pornește traseele"
+   },
+   "settings_website": {
+      "message": "Site web"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Distribuie te rog:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Distribuie pe $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Durată"
+   },
+   "slider_effect_size": {
+      "message": "Dimensiune efect"
+   },
+   "slider_emoji_size": {
+      "message": "Dimensiune emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Întârziere urmărire"
+   },
+   "slider_follow_rate": {
+      "message": "Rată urmărire"
+   },
+   "slider_image_size": {
+      "message": "Dimensiune imagine"
+   },
+   "slider_letter_gap": {
+      "message": "Spațiu litere"
+   },
+   "slider_opacity": {
+      "message": "Opacitate"
+   },
+   "slider_particles": {
+      "message": "Particule"
+   },
+   "slider_segments": {
+      "message": "Segmente"
+   },
+   "slider_shapes": {
+      "message": "Forme"
+   },
+   "slider_speed": {
+      "message": "Viteză"
+   },
+   "slider_step": {
+      "message": "Pas"
+   },
+   "slider_text_size": {
+      "message": "Dimensiune text"
+   },
+   "slider_trail_length": {
+      "message": "Lungime traseu"
+   },
+   "slider_trail_size": {
+      "message": "Dimensiune traseu"
+   },
+   "special_collection": {
+      "message": "Special"
+   },
+   "tabs_about": {
+      "message": "Despre"
+   },
+   "tabs_cursors": {
+      "message": "Cursoare"
+   },
+   "tabs_settings": {
+      "message": "Setări"
+   },
+   "tabs_trails": {
+      "message": "Trasee"
+   },
+   "unsupported_trail_options": {
+      "message": "Acest traseu nu are opțiuni configurabile"
+   }
+}

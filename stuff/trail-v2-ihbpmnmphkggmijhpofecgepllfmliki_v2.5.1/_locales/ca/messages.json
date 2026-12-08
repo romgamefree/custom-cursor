@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails afegeix rastres animats i divertits al punter - tria un estil, ajusta'l i fes que navegar sigui una mica més entretingut. Si t'agrada l'extensió, una ressenya breu a Chrome Web Store ens ajuda molt a seguir millorant-la. Gràcies pel suport."
+   },
+   "about_cta_review": {
+      "message": "Deixa una ressenya"
+   },
+   "about_cta_website": {
+      "message": "Visita el lloc web"
+   },
+   "about_title": {
+      "message": "Quant a Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Edita"
+   },
+   "button_search": {
+      "message": "Cerca"
+   },
+   "clear_info_title": {
+      "message": "Informació"
+   },
+   "clear_toggle_aria": {
+      "message": "Commuta rastres"
+   },
+   "clear_turned_off": {
+      "message": "El rastre del cursor està desactivat."
+   },
+   "clear_turned_on": {
+      "message": "El rastre del cursor està activat."
+   },
+   "color_add_aria": {
+      "message": "Afegeix color"
+   },
+   "color_add_title": {
+      "message": "Afegeix color"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Personalitzat"
+   },
+   "color_gradient": {
+      "message": "Degradat"
+   },
+   "color_remove": {
+      "message": "Elimina"
+   },
+   "color_remove_aria": {
+      "message": "Elimina el color"
+   },
+   "color_remove_title": {
+      "message": "Elimina l'últim color"
+   },
+   "color_trail_aria": {
+      "message": "Color del rastre"
+   },
+   "common_off": {
+      "message": "Desactivat"
+   },
+   "common_on": {
+      "message": "Activat"
+   },
+   "cursors_badge": {
+      "message": "En desenvolupament"
+   },
+   "cursors_body": {
+      "message": "Els cursors personalitzats estan en camí. Aquesta pestanya encara està en desenvolupament. La vols abans? Deixa una ressenya breu a la Chrome Web Store: ens ajuda molt a prioritzar i publicar més ràpid."
+   },
+   "cursors_cta_review": {
+      "message": "Deixa una ressenya per accelerar-ho"
+   },
+   "cursors_title": {
+      "message": "Cursor"
+   },
+   "default_trail_text": {
+      "message": "El teu rastre de cursor"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Segueix el cursor"
+   },
+   "direction_label": {
+      "message": "Direcció"
+   },
+   "direction_reverse": {
+      "message": "Invers"
+   },
+   "emoji_add": {
+      "message": "Afegeix"
+   },
+   "emoji_cat_fun": {
+      "message": "Diversió"
+   },
+   "emoji_cat_hearts": {
+      "message": "Cors"
+   },
+   "emoji_cat_nature": {
+      "message": "Natura"
+   },
+   "emoji_cat_smileys": {
+      "message": "Emoticones"
+   },
+   "emoji_cat_symbols": {
+      "message": "Símbols"
+   },
+   "emoji_choose": {
+      "message": "Tria símbols"
+   },
+   "emoji_close_picker": {
+      "message": "Tanca el selector"
+   },
+   "emoji_remove": {
+      "message": "Elimina"
+   },
+   "extras_animation": {
+      "message": "Animació"
+   },
+   "extras_burst_on_click": {
+      "message": "Esclat en clicar"
+   },
+   "extras_click_burst": {
+      "message": "Esclat en clicar"
+   },
+   "extras_clock_colors": {
+      "message": "Colors del rellotge"
+   },
+   "extras_date": {
+      "message": "Data"
+   },
+   "extras_easing": {
+      "message": "Suavitzat"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Cara"
+   },
+   "extras_font_placeholder": {
+      "message": "Família tipogràfica"
+   },
+   "extras_hours": {
+      "message": "Hores"
+   },
+   "extras_minutes": {
+      "message": "Minuts"
+   },
+   "extras_options": {
+      "message": "Opcions"
+   },
+   "extras_pattern": {
+      "message": "Patró"
+   },
+   "extras_seconds": {
+      "message": "Segons"
+   },
+   "extras_symbols": {
+      "message": "Símbols"
+   },
+   "extras_text": {
+      "message": "Text"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Text del rastre"
+   },
+   "extras_website_custom_images": {
+      "message": "Imatges personalitzades del lloc"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>afegit a preferits!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>eliminat de preferits!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Quant a"
+   },
+   "footer_button_more": {
+      "message": "Més rastres"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "PMF"
+   },
+   "footer_rate_us_aria": {
+      "message": "Valora'ns"
+   },
+   "hint_settings": {
+      "message": "Gestiona"
+   },
+   "hint_size": {
+      "message": "Mida"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "nou"
+   },
+   "newPacks_title": {
+      "message": "Rastres nous"
+   },
+   "not_found_title": {
+      "message": "Vaja, no s'ha trobat res a l'extensió"
+   },
+   "not_found_visit": {
+      "message": "visita el nostre lloc web"
+   },
+   "notification_fallback": {
+      "message": "Notificació"
+   },
+   "notifications_closeBtn": {
+      "message": "Tanca"
+   },
+   "pack_add_favorite": {
+      "message": "Afegeix a preferits"
+   },
+   "pack_applied": {
+      "message": "Rastre del cursor aplicat"
+   },
+   "pack_edit": {
+      "message": "Edita"
+   },
+   "pack_link": {
+      "message": "Enllaç"
+   },
+   "pack_remove": {
+      "message": "Elimina"
+   },
+   "pack_remove_favorite": {
+      "message": "Treu de preferits"
+   },
+   "pack_selected": {
+      "message": "Rastre seleccionat"
+   },
+   "pack_swap": {
+      "message": "Intercanvia"
+   },
+   "preview_adjust": {
+      "message": "Ajusta"
+   },
+   "preview_color": {
+      "message": "Color"
+   },
+   "preview_direction": {
+      "message": "Direcció"
+   },
+   "preview_move_mouse": {
+      "message": "Mou el ratolí per previsualitzar"
+   },
+   "preview_no_sliders": {
+      "message": "No hi ha controls lliscants per aquest rastre. Fes servir les opcions de sota."
+   },
+   "preview_open_full": {
+      "message": "Obre la pàgina completa"
+   },
+   "preview_reset_button": {
+      "message": "Restableix"
+   },
+   "preview_reset_message": {
+      "message": "Configuració del rastre restaurada per defecte"
+   },
+   "preview_reset_title": {
+      "message": "Restableix"
+   },
+   "preview_select_trail": {
+      "message": "Selecciona un rastre"
+   },
+   "preview_trail_fallback": {
+      "message": "Previsualització del rastre"
+   },
+   "review_prompt_body": {
+      "message": "Una ressenya breu a la Chrome Web Store ajuda altres a trobar l'extensió - i ens ajuda a publicar abans la pestanya Cursors i nous rastres. Gràcies!"
+   },
+   "review_prompt_cta": {
+      "message": "Deixa una ressenya"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Un favor ràpid"
+   },
+   "review_prompt_later": {
+      "message": "Potser més tard"
+   },
+   "review_prompt_title": {
+      "message": "T'agrada Cursor Trails?"
+   },
+   "search": {
+      "message": "Cerca rastres..."
+   },
+   "settings_accordions": {
+      "message": "Acordions de col·leccions"
+   },
+   "settings_accordions_desc": {
+      "message": "Col·leccions obertes/tancades a la pestanya Rastres"
+   },
+   "settings_active_allowed": {
+      "message": "Actiu als llocs permesos"
+   },
+   "settings_add": {
+      "message": "Afegeix"
+   },
+   "settings_already_blocked": {
+      "message": "Ja bloquejat · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Bloqueja l'actual · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Els rastres es mantenen desactivats en aquests dominis encara que estiguin habilitats."
+   },
+   "settings_blocked_sites": {
+      "message": "Llocs bloquejats"
+   },
+   "settings_collection_fallback": {
+      "message": "Col·lecció"
+   },
+   "settings_cursor_trails": {
+      "message": "Rastres del cursor"
+   },
+   "settings_domain_aria": {
+      "message": "Domini a bloquejar"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "General"
+   },
+   "settings_general_desc": {
+      "message": "Desactiva els rastres del cursor a tots els llocs web alhora."
+   },
+   "settings_interface": {
+      "message": "Interfície"
+   },
+   "settings_interface_desc": {
+      "message": "Restableix el disseny del popup sense canviar els rastres."
+   },
+   "settings_library": {
+      "message": "Biblioteca"
+   },
+   "settings_library_desc": {
+      "message": "Cerca i elimina rastres instal·lats d'aquesta extensió."
+   },
+   "settings_links": {
+      "message": "Enllaços"
+   },
+   "settings_links_desc": {
+      "message": "Dreceres fora del popup."
+   },
+   "settings_my_trails": {
+      "message": "Els meus rastres"
+   },
+   "settings_my_trails_hint": {
+      "message": "Gestiona preferits al lloc web"
+   },
+   "settings_no_blocked": {
+      "message": "Encara no hi ha llocs bloquejats."
+   },
+   "settings_no_installed": {
+      "message": "No hi ha rastres instal·lats."
+   },
+   "settings_no_matching": {
+      "message": "No hi ha rastres coincidents."
+   },
+   "settings_off": {
+      "message": "desactivat"
+   },
+   "settings_on": {
+      "message": "activat"
+   },
+   "settings_paused": {
+      "message": "En pausa a tot arreu"
+   },
+   "settings_preview_panels": {
+      "message": "Panells de previsualització"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Estat expandida/replegada a la columna de previsualització"
+   },
+   "settings_rate_extension": {
+      "message": "Valora l'extensió"
+   },
+   "settings_rate_hint": {
+      "message": "Ressenyes de Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Elimina"
+   },
+   "settings_reset": {
+      "message": "Restableix"
+   },
+   "settings_search_library_aria": {
+      "message": "Cerca a la biblioteca"
+   },
+   "settings_search_trails": {
+      "message": "Cerca rastres..."
+   },
+   "settings_subtitle": {
+      "message": "Rastres globals, llocs bloquejats, biblioteca i disseny."
+   },
+   "settings_title": {
+      "message": "Configuració"
+   },
+   "settings_trails_off": {
+      "message": "Desactiva els rastres"
+   },
+   "settings_trails_on": {
+      "message": "Activa els rastres"
+   },
+   "settings_website": {
+      "message": "Lloc web"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Comparteix, si us plau:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Comparteix a $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Durada"
+   },
+   "slider_effect_size": {
+      "message": "Mida de l'efecte"
+   },
+   "slider_emoji_size": {
+      "message": "Mida de l'emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Retard de seguiment"
+   },
+   "slider_follow_rate": {
+      "message": "Velocitat de seguiment"
+   },
+   "slider_image_size": {
+      "message": "Mida de la imatge"
+   },
+   "slider_letter_gap": {
+      "message": "Espai entre lletres"
+   },
+   "slider_opacity": {
+      "message": "Opacitat"
+   },
+   "slider_particles": {
+      "message": "Partícules"
+   },
+   "slider_segments": {
+      "message": "Segments"
+   },
+   "slider_shapes": {
+      "message": "Formes"
+   },
+   "slider_speed": {
+      "message": "Velocitat"
+   },
+   "slider_step": {
+      "message": "Pas"
+   },
+   "slider_text_size": {
+      "message": "Mida del text"
+   },
+   "slider_trail_length": {
+      "message": "Longitud del rastre"
+   },
+   "slider_trail_size": {
+      "message": "Mida del rastre"
+   },
+   "special_collection": {
+      "message": "Especial"
+   },
+   "tabs_about": {
+      "message": "Quant a"
+   },
+   "tabs_cursors": {
+      "message": "Cursor"
+   },
+   "tabs_settings": {
+      "message": "Configuració"
+   },
+   "tabs_trails": {
+      "message": "Rastres"
+   },
+   "unsupported_trail_options": {
+      "message": "Aquest rastre no té opcions configurables"
+   }
+}

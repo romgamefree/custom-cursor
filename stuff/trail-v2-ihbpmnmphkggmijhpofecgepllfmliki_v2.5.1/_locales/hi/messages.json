@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails आपके पॉइंटर पर मज़ेदार एनिमेटेड ट्रेल जोड़ता है - एक स्टाइल चुनें, उसे ठीक करें, और ब्राउज़िंग को थोड़ा और मज़ेदार बनाएं। अगर आपको एक्सटेंशन पसंद है, तो Chrome Web Store पर एक छोटी समीक्षा हमें बेहतर बनाते रहने में वाकई मदद करती है। समर्थन के लिए धन्यवाद।"
+   },
+   "about_cta_review": {
+      "message": "समीक्षा लिखें"
+   },
+   "about_cta_website": {
+      "message": "वेबसाइट पर जाएं"
+   },
+   "about_title": {
+      "message": "Cursor Trails के बारे में"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "संपादित करें"
+   },
+   "button_search": {
+      "message": "खोजें"
+   },
+   "clear_info_title": {
+      "message": "जानकारी"
+   },
+   "clear_toggle_aria": {
+      "message": "ट्रेल टॉगल करें"
+   },
+   "clear_turned_off": {
+      "message": "कर्सर ट्रेल बंद है।"
+   },
+   "clear_turned_on": {
+      "message": "कर्सर ट्रेल चालू है।"
+   },
+   "color_add_aria": {
+      "message": "रंग जोड़ें"
+   },
+   "color_add_title": {
+      "message": "रंग जोड़ें"
+   },
+   "color_auto": {
+      "message": "ऑटो"
+   },
+   "color_custom": {
+      "message": "कस्टम"
+   },
+   "color_gradient": {
+      "message": "ग्रेडिएंट"
+   },
+   "color_remove": {
+      "message": "हटाएं"
+   },
+   "color_remove_aria": {
+      "message": "रंग हटाएं"
+   },
+   "color_remove_title": {
+      "message": "आखिरी रंग हटाएं"
+   },
+   "color_trail_aria": {
+      "message": "ट्रेल रंग"
+   },
+   "common_off": {
+      "message": "बंद"
+   },
+   "common_on": {
+      "message": "चालू"
+   },
+   "cursors_badge": {
+      "message": "विकास में"
+   },
+   "cursors_body": {
+      "message": "कस्टम कर्सर जल्द आ रहे हैं। यह टैब अभी विकास में है। जल्दी चाहिए? Chrome Web Store पर छोटी समीक्षा छोड़ें - इससे हमें प्राथमिकता तय करने और तेज़ी से रिलीज़ करने में मदद मिलती है।"
+   },
+   "cursors_cta_review": {
+      "message": "तेज़ करने के लिए समीक्षा छोड़ें"
+   },
+   "cursors_title": {
+      "message": "कर्सर"
+   },
+   "default_trail_text": {
+      "message": "आपका कर्सर ट्रेल"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "कर्सर का पालन करें"
+   },
+   "direction_label": {
+      "message": "दिशा"
+   },
+   "direction_reverse": {
+      "message": "उलटा"
+   },
+   "emoji_add": {
+      "message": "जोड़ें"
+   },
+   "emoji_cat_fun": {
+      "message": "मज़ा"
+   },
+   "emoji_cat_hearts": {
+      "message": "दिल"
+   },
+   "emoji_cat_nature": {
+      "message": "प्रकृति"
+   },
+   "emoji_cat_smileys": {
+      "message": "स्माइली"
+   },
+   "emoji_cat_symbols": {
+      "message": "प्रतीक"
+   },
+   "emoji_choose": {
+      "message": "प्रतीक चुनें"
+   },
+   "emoji_close_picker": {
+      "message": "पिकर बंद करें"
+   },
+   "emoji_remove": {
+      "message": "हटाएं"
+   },
+   "extras_animation": {
+      "message": "एनिमेशन"
+   },
+   "extras_burst_on_click": {
+      "message": "क्लिक पर बर्स्ट"
+   },
+   "extras_click_burst": {
+      "message": "क्लिक बर्स्ट"
+   },
+   "extras_clock_colors": {
+      "message": "घड़ी के रंग"
+   },
+   "extras_date": {
+      "message": "तारीख"
+   },
+   "extras_easing": {
+      "message": "ईज़िंग"
+   },
+   "extras_emoji": {
+      "message": "इमोजी"
+   },
+   "extras_face": {
+      "message": "चेहरा"
+   },
+   "extras_font_placeholder": {
+      "message": "फ़ॉन्ट परिवार"
+   },
+   "extras_hours": {
+      "message": "घंटे"
+   },
+   "extras_minutes": {
+      "message": "मिनट"
+   },
+   "extras_options": {
+      "message": "विकल्प"
+   },
+   "extras_pattern": {
+      "message": "पैटर्न"
+   },
+   "extras_seconds": {
+      "message": "सेकंड"
+   },
+   "extras_symbols": {
+      "message": "प्रतीक"
+   },
+   "extras_text": {
+      "message": "टेक्स्ट"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "ट्रेल टेक्स्ट"
+   },
+   "extras_website_custom_images": {
+      "message": "वेबसाइट कस्टम चित्र"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>पसंदीदा में जोड़ा गया!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>पसंदीदा से हटाया गया!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "परिचय"
+   },
+   "footer_button_more": {
+      "message": "और ट्रेल"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "अक्सर पूछे जाने वाले प्रश्न"
+   },
+   "footer_rate_us_aria": {
+      "message": "हमें रेट करें"
+   },
+   "hint_settings": {
+      "message": "प्रबंधित करें"
+   },
+   "hint_size": {
+      "message": "आकार"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "नया"
+   },
+   "newPacks_title": {
+      "message": "नए ट्रेल"
+   },
+   "not_found_title": {
+      "message": "ओह, एक्सटेंशन में कुछ नहीं मिला"
+   },
+   "not_found_visit": {
+      "message": "हमारी वेबसाइट पर जाएं"
+   },
+   "notification_fallback": {
+      "message": "सूचना"
+   },
+   "notifications_closeBtn": {
+      "message": "बंद करें"
+   },
+   "pack_add_favorite": {
+      "message": "पसंदीदा में जोड़ें"
+   },
+   "pack_applied": {
+      "message": "एक कर्सर ट्रेल लागू किया गया"
+   },
+   "pack_edit": {
+      "message": "संपादित करें"
+   },
+   "pack_link": {
+      "message": "लिंक"
+   },
+   "pack_remove": {
+      "message": "हटाएं"
+   },
+   "pack_remove_favorite": {
+      "message": "पसंदीदा से हटाएं"
+   },
+   "pack_selected": {
+      "message": "ट्रेल चुना गया"
+   },
+   "pack_swap": {
+      "message": "अदला-बदली"
+   },
+   "preview_adjust": {
+      "message": "समायोजित करें"
+   },
+   "preview_color": {
+      "message": "रंग"
+   },
+   "preview_direction": {
+      "message": "दिशा"
+   },
+   "preview_move_mouse": {
+      "message": "पूर्वावलोकन के लिए माउस हिलाएं"
+   },
+   "preview_no_sliders": {
+      "message": "इस ट्रेल के लिए कोई स्लाइडर नहीं। नीचे विकल्पों का उपयोग करें।"
+   },
+   "preview_open_full": {
+      "message": "पूरा पेज खोलें"
+   },
+   "preview_reset_button": {
+      "message": "रीसेट"
+   },
+   "preview_reset_message": {
+      "message": "ट्रेल सेटिंग्स डिफ़ॉल्ट पर बहाल"
+   },
+   "preview_reset_title": {
+      "message": "रीसेट"
+   },
+   "preview_select_trail": {
+      "message": "एक ट्रेल चुनें"
+   },
+   "preview_trail_fallback": {
+      "message": "ट्रेल पूर्वावलोकन"
+   },
+   "review_prompt_body": {
+      "message": "Chrome Web Store पर छोटी समीक्षा दूसरों को एक्सटेंशन खोजने में मदद करती है - और हमें Cursors टैब तथा नए ट्रेल्स तेज़ी से लाने में मदद करती है। धन्यवाद!"
+   },
+   "review_prompt_cta": {
+      "message": "समीक्षा छोड़ें"
+   },
+   "review_prompt_eyebrow": {
+      "message": "एक छोटी सी विनती"
+   },
+   "review_prompt_later": {
+      "message": "बाद में"
+   },
+   "review_prompt_title": {
+      "message": "Cursor Trails पसंद आ रहा है?"
+   },
+   "search": {
+      "message": "ट्रेल खोजें..."
+   },
+   "settings_accordions": {
+      "message": "संग्रह अकॉर्डियन"
+   },
+   "settings_accordions_desc": {
+      "message": "ट्रेल टैब पर खुले/बंद संग्रह"
+   },
+   "settings_active_allowed": {
+      "message": "अनुमत साइटों पर सक्रिय"
+   },
+   "settings_add": {
+      "message": "जोड़ें"
+   },
+   "settings_already_blocked": {
+      "message": "पहले से ब्लॉक · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "वर्तमान ब्लॉक करें · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "चालू होने पर भी इन डोमेन पर ट्रेल बंद रहते हैं।"
+   },
+   "settings_blocked_sites": {
+      "message": "ब्लॉक की गई साइटें"
+   },
+   "settings_collection_fallback": {
+      "message": "संग्रह"
+   },
+   "settings_cursor_trails": {
+      "message": "कर्सर ट्रेल"
+   },
+   "settings_domain_aria": {
+      "message": "ब्लॉक करने के लिए डोमेन"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "सामान्य"
+   },
+   "settings_general_desc": {
+      "message": "सभी वेबसाइटों पर कर्सर ट्रेल एक साथ बंद करें।"
+   },
+   "settings_interface": {
+      "message": "इंटरफ़ेस"
+   },
+   "settings_interface_desc": {
+      "message": "अपने ट्रेल बदले बिना पॉपअप लेआउट रीसेट करें।"
+   },
+   "settings_library": {
+      "message": "लाइब्रेरी"
+   },
+   "settings_library_desc": {
+      "message": "इस एक्सटेंशन में इंस्टॉल किए ट्रेल खोजें और हटाएं।"
+   },
+   "settings_links": {
+      "message": "लिंक"
+   },
+   "settings_links_desc": {
+      "message": "पॉपअप के बाहर के शॉर्टकट।"
+   },
+   "settings_my_trails": {
+      "message": "मेरे ट्रेल"
+   },
+   "settings_my_trails_hint": {
+      "message": "वेबसाइट पर पसंदीदा प्रबंधित करें"
+   },
+   "settings_no_blocked": {
+      "message": "अभी तक कोई ब्लॉक साइट नहीं।"
+   },
+   "settings_no_installed": {
+      "message": "कोई ट्रेल इंस्टॉल नहीं।"
+   },
+   "settings_no_matching": {
+      "message": "कोई मेल खाता ट्रेल नहीं।"
+   },
+   "settings_off": {
+      "message": "बंद"
+   },
+   "settings_on": {
+      "message": "चालू"
+   },
+   "settings_paused": {
+      "message": "हर जगह रुका हुआ"
+   },
+   "settings_preview_panels": {
+      "message": "पूर्वावलोकन पैनल"
+   },
+   "settings_preview_panels_desc": {
+      "message": "पूर्वावलोकन कॉलम में विस्तार/संकुचन स्थिति"
+   },
+   "settings_rate_extension": {
+      "message": "एक्सटेंशन को रेट करें"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store समीक्षाएं"
+   },
+   "settings_remove": {
+      "message": "हटाएं"
+   },
+   "settings_reset": {
+      "message": "रीसेट"
+   },
+   "settings_search_library_aria": {
+      "message": "लाइब्रेरी खोजें"
+   },
+   "settings_search_trails": {
+      "message": "ट्रेल खोजें..."
+   },
+   "settings_subtitle": {
+      "message": "ग्लोबल ट्रेल, ब्लॉक की गई साइटें, लाइब्रेरी और लेआउट।"
+   },
+   "settings_title": {
+      "message": "सेटिंग्स"
+   },
+   "settings_trails_off": {
+      "message": "ट्रेल बंद करें"
+   },
+   "settings_trails_on": {
+      "message": "ट्रेल चालू करें"
+   },
+   "settings_website": {
+      "message": "वेबसाइट"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "कृपया साझा करें:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "$1$ पर साझा करें",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "अवधि"
+   },
+   "slider_effect_size": {
+      "message": "प्रभाव आकार"
+   },
+   "slider_emoji_size": {
+      "message": "इमोजी आकार"
+   },
+   "slider_follow_lag": {
+      "message": "फ़ॉलो लैग"
+   },
+   "slider_follow_rate": {
+      "message": "फ़ॉलो दर"
+   },
+   "slider_image_size": {
+      "message": "चित्र आकार"
+   },
+   "slider_letter_gap": {
+      "message": "अक्षर अंतर"
+   },
+   "slider_opacity": {
+      "message": "अपारदर्शिता"
+   },
+   "slider_particles": {
+      "message": "कण"
+   },
+   "slider_segments": {
+      "message": "खंड"
+   },
+   "slider_shapes": {
+      "message": "आकृतियाँ"
+   },
+   "slider_speed": {
+      "message": "गति"
+   },
+   "slider_step": {
+      "message": "चरण"
+   },
+   "slider_text_size": {
+      "message": "टेक्स्ट आकार"
+   },
+   "slider_trail_length": {
+      "message": "ट्रेल लंबाई"
+   },
+   "slider_trail_size": {
+      "message": "ट्रेल आकार"
+   },
+   "special_collection": {
+      "message": "विशेष"
+   },
+   "tabs_about": {
+      "message": "परिचय"
+   },
+   "tabs_cursors": {
+      "message": "कर्सर"
+   },
+   "tabs_settings": {
+      "message": "सेटिंग्स"
+   },
+   "tabs_trails": {
+      "message": "ट्रेल"
+   },
+   "unsupported_trail_options": {
+      "message": "इस ट्रेल के लिए कोई कॉन्फ़िगर करने योग्य विकल्प नहीं"
+   }
+}

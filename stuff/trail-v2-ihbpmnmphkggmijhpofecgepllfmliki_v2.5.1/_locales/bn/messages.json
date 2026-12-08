@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails আপনার পয়েন্টারে মজাদার অ্যানিমেটেড ট্রেইল যোগ করে - একটি স্টাইল বেছে নিন, সামান্য বদলান, এবং ব্রাউজিংকে একটু বেশি আনন্দদায়ক করুন। এক্সটেনশনটি ভালো লাগলে Chrome Web Store-এ একটি ছোট রিভিউ আমাদের উন্নতি করতে সত্যিই সাহায্য করে। সমর্থনের জন্য ধন্যবাদ।"
+   },
+   "about_cta_review": {
+      "message": "রিভিউ লিখুন"
+   },
+   "about_cta_website": {
+      "message": "ওয়েবসাইট দেখুন"
+   },
+   "about_title": {
+      "message": "Cursor Trails সম্পর্কে"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "সম্পাদনা"
+   },
+   "button_search": {
+      "message": "খুঁজুন"
+   },
+   "clear_info_title": {
+      "message": "তথ্য"
+   },
+   "clear_toggle_aria": {
+      "message": "ট্রেইল টগল"
+   },
+   "clear_turned_off": {
+      "message": "কার্সর ট্রেইল বন্ধ আছে।"
+   },
+   "clear_turned_on": {
+      "message": "কার্সর ট্রেইল চালু আছে।"
+   },
+   "color_add_aria": {
+      "message": "রঙ যোগ করুন"
+   },
+   "color_add_title": {
+      "message": "রঙ যোগ করুন"
+   },
+   "color_auto": {
+      "message": "অটো"
+   },
+   "color_custom": {
+      "message": "কাস্টম"
+   },
+   "color_gradient": {
+      "message": "গ্রেডিয়েন্ট"
+   },
+   "color_remove": {
+      "message": "সরান"
+   },
+   "color_remove_aria": {
+      "message": "রঙ সরান"
+   },
+   "color_remove_title": {
+      "message": "শেষ রঙ সরান"
+   },
+   "color_trail_aria": {
+      "message": "ট্রেইলের রঙ"
+   },
+   "common_off": {
+      "message": "বন্ধ"
+   },
+   "common_on": {
+      "message": "চালু"
+   },
+   "cursors_badge": {
+      "message": "উন্নয়নাধীন"
+   },
+   "cursors_body": {
+      "message": "কাস্টম কার্সর আসছে। এই ট্যাব এখনও উন্নয়নাধীন। আরও তাড়াতাড়ি চান? Chrome Web Store-এ ছোট একটি রিভিউ দিন - এটি আমাদের অগ্রাধিকার নির্ধারণ ও দ্রুত প্রকাশ করতে সত্যিই সাহায্য করে।"
+   },
+   "cursors_cta_review": {
+      "message": "দ্রুত করতে রিভিউ দিন"
+   },
+   "cursors_title": {
+      "message": "কার্সর"
+   },
+   "default_trail_text": {
+      "message": "আপনার কার্সর ট্রেইল"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "কার্সর অনুসরণ"
+   },
+   "direction_label": {
+      "message": "দিক"
+   },
+   "direction_reverse": {
+      "message": "উল্টো"
+   },
+   "emoji_add": {
+      "message": "যোগ করুন"
+   },
+   "emoji_cat_fun": {
+      "message": "মজা"
+   },
+   "emoji_cat_hearts": {
+      "message": "হৃদয়"
+   },
+   "emoji_cat_nature": {
+      "message": "প্রকৃতি"
+   },
+   "emoji_cat_smileys": {
+      "message": "স্মাইলি"
+   },
+   "emoji_cat_symbols": {
+      "message": "চিহ্ন"
+   },
+   "emoji_choose": {
+      "message": "চিহ্ন বেছে নিন"
+   },
+   "emoji_close_picker": {
+      "message": "পিকার বন্ধ করুন"
+   },
+   "emoji_remove": {
+      "message": "সরান"
+   },
+   "extras_animation": {
+      "message": "অ্যানিমেশন"
+   },
+   "extras_burst_on_click": {
+      "message": "ক্লিকে বার্স্ট"
+   },
+   "extras_click_burst": {
+      "message": "ক্লিক বার্স্ট"
+   },
+   "extras_clock_colors": {
+      "message": "ঘড়ির রঙ"
+   },
+   "extras_date": {
+      "message": "তারিখ"
+   },
+   "extras_easing": {
+      "message": "ইজিং"
+   },
+   "extras_emoji": {
+      "message": "ইমোজি"
+   },
+   "extras_face": {
+      "message": "মুখ"
+   },
+   "extras_font_placeholder": {
+      "message": "ফন্ট পরিবার"
+   },
+   "extras_hours": {
+      "message": "ঘণ্টা"
+   },
+   "extras_minutes": {
+      "message": "মিনিট"
+   },
+   "extras_options": {
+      "message": "বিকল্প"
+   },
+   "extras_pattern": {
+      "message": "প্যাটার্ন"
+   },
+   "extras_seconds": {
+      "message": "সেকেন্ড"
+   },
+   "extras_symbols": {
+      "message": "চিহ্ন"
+   },
+   "extras_text": {
+      "message": "টেক্সট"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "ট্রেইল টেক্সট"
+   },
+   "extras_website_custom_images": {
+      "message": "ওয়েবসাইট কাস্টম ছবি"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>পছন্দের তালিকায় যোগ করা হয়েছে!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>পছন্দের তালিকা থেকে সরানো হয়েছে!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "সম্পর্কে"
+   },
+   "footer_button_more": {
+      "message": "আরও ট্রেইল"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "প্রশ্নোত্তর"
+   },
+   "footer_rate_us_aria": {
+      "message": "আমাদের রেট করুন"
+   },
+   "hint_settings": {
+      "message": "পরিচালনা"
+   },
+   "hint_size": {
+      "message": "আকার"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "নতুন"
+   },
+   "newPacks_title": {
+      "message": "নতুন ট্রেইল"
+   },
+   "not_found_title": {
+      "message": "উফ, এক্সটেনশনে কিছু পাওয়া যায়নি"
+   },
+   "not_found_visit": {
+      "message": "আমাদের ওয়েবসাইট দেখুন"
+   },
+   "notification_fallback": {
+      "message": "বিজ্ঞপ্তি"
+   },
+   "notifications_closeBtn": {
+      "message": "বন্ধ"
+   },
+   "pack_add_favorite": {
+      "message": "প্রিয়তে যোগ করুন"
+   },
+   "pack_applied": {
+      "message": "একটি কার্সর ট্রেইল প্রয়োগ করা হয়েছে"
+   },
+   "pack_edit": {
+      "message": "সম্পাদনা"
+   },
+   "pack_link": {
+      "message": "লিঙ্ক"
+   },
+   "pack_remove": {
+      "message": "সরান"
+   },
+   "pack_remove_favorite": {
+      "message": "প্রিয় থেকে সরান"
+   },
+   "pack_selected": {
+      "message": "ট্রেইল নির্বাচিত"
+   },
+   "pack_swap": {
+      "message": "অদলবদল"
+   },
+   "preview_adjust": {
+      "message": "সামঞ্জস্য"
+   },
+   "preview_color": {
+      "message": "রঙ"
+   },
+   "preview_direction": {
+      "message": "দিক"
+   },
+   "preview_move_mouse": {
+      "message": "প্রিভিউর জন্য মাউস সরান"
+   },
+   "preview_no_sliders": {
+      "message": "এই ট্রেইলের জন্য কোনো স্লাইডার নেই। নিচের বিকল্প ব্যবহার করুন।"
+   },
+   "preview_open_full": {
+      "message": "পূর্ণ পৃষ্ঠা খুলুন"
+   },
+   "preview_reset_button": {
+      "message": "রিসেট"
+   },
+   "preview_reset_message": {
+      "message": "ট্রেইল সেটিংস ডিফল্টে ফিরিয়ে আনা হয়েছে"
+   },
+   "preview_reset_title": {
+      "message": "রিসেট"
+   },
+   "preview_select_trail": {
+      "message": "একটি ট্রেইল নির্বাচন করুন"
+   },
+   "preview_trail_fallback": {
+      "message": "ট্রেইল প্রিভিউ"
+   },
+   "review_prompt_body": {
+      "message": "Chrome Web Store-এ ছোট রিভিউ অন্যদের এক্সটেনশন খুঁজে পেতে সাহায্য করে - এবং আমাদের Cursors ট্যাব ও নতুন ট্রেইল দ্রুত আনতে সাহায্য করে। ধন্যবাদ!"
+   },
+   "review_prompt_cta": {
+      "message": "রিভিউ দিন"
+   },
+   "review_prompt_eyebrow": {
+      "message": "একটি ছোট অনুরোধ"
+   },
+   "review_prompt_later": {
+      "message": "পরে"
+   },
+   "review_prompt_title": {
+      "message": "Cursor Trails পছন্দ করছেন?"
+   },
+   "search": {
+      "message": "ট্রেইল খুঁজুন..."
+   },
+   "settings_accordions": {
+      "message": "সংগ্রহ অ্যাকর্ডিয়ন"
+   },
+   "settings_accordions_desc": {
+      "message": "ট্রেইল ট্যাবে খোলা/বন্ধ সংগ্রহ"
+   },
+   "settings_active_allowed": {
+      "message": "অনুমোদিত সাইটে সক্রিয়"
+   },
+   "settings_add": {
+      "message": "যোগ করুন"
+   },
+   "settings_already_blocked": {
+      "message": "ইতিমধ্যে ব্লক · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "বর্তমান ব্লক করুন · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "চালু থাকলেও এই ডোমেইনে ট্রেইল বন্ধ থাকবে।"
+   },
+   "settings_blocked_sites": {
+      "message": "ব্লক করা সাইট"
+   },
+   "settings_collection_fallback": {
+      "message": "সংগ্রহ"
+   },
+   "settings_cursor_trails": {
+      "message": "কার্সর ট্রেইল"
+   },
+   "settings_domain_aria": {
+      "message": "ব্লক করার ডোমেইন"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "সাধারণ"
+   },
+   "settings_general_desc": {
+      "message": "একসাথে সব ওয়েবসাইটে কার্সর ট্রেইল বন্ধ করুন।"
+   },
+   "settings_interface": {
+      "message": "ইন্টারফেস"
+   },
+   "settings_interface_desc": {
+      "message": "ট্রেইল না বদলে পপআপ লেআউট রিসেট করুন।"
+   },
+   "settings_library": {
+      "message": "লাইব্রেরি"
+   },
+   "settings_library_desc": {
+      "message": "এই এক্সটেনশনে ইনস্টল করা ট্রেইল খুঁজুন ও সরান।"
+   },
+   "settings_links": {
+      "message": "লিঙ্ক"
+   },
+   "settings_links_desc": {
+      "message": "পপআপের বাইরের শর্টকাট।"
+   },
+   "settings_my_trails": {
+      "message": "আমার ট্রেইল"
+   },
+   "settings_my_trails_hint": {
+      "message": "ওয়েবসাইটে প্রিয়গুলো পরিচালনা করুন"
+   },
+   "settings_no_blocked": {
+      "message": "এখনও কোনো ব্লক করা সাইট নেই।"
+   },
+   "settings_no_installed": {
+      "message": "কোনো ট্রেইল ইনস্টল নেই।"
+   },
+   "settings_no_matching": {
+      "message": "মিলে এমন কোনো ট্রেইল নেই।"
+   },
+   "settings_off": {
+      "message": "বন্ধ"
+   },
+   "settings_on": {
+      "message": "চালু"
+   },
+   "settings_paused": {
+      "message": "সব জায়গায় বিরতি"
+   },
+   "settings_preview_panels": {
+      "message": "প্রিভিউ প্যানেল"
+   },
+   "settings_preview_panels_desc": {
+      "message": "প্রিভিউ কলামে প্রসারিত/সংকুচিত অবস্থা"
+   },
+   "settings_rate_extension": {
+      "message": "এক্সটেনশন রেট করুন"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store রিভিউ"
+   },
+   "settings_remove": {
+      "message": "সরান"
+   },
+   "settings_reset": {
+      "message": "রিসেট"
+   },
+   "settings_search_library_aria": {
+      "message": "লাইব্রেরিতে খুঁজুন"
+   },
+   "settings_search_trails": {
+      "message": "ট্রেইল খুঁজুন..."
+   },
+   "settings_subtitle": {
+      "message": "গ্লোবাল ট্রেইল, ব্লক করা সাইট, লাইব্রেরি ও লেআউট।"
+   },
+   "settings_title": {
+      "message": "সেটিংস"
+   },
+   "settings_trails_off": {
+      "message": "ট্রেইল বন্ধ করুন"
+   },
+   "settings_trails_on": {
+      "message": "ট্রেইল চালু করুন"
+   },
+   "settings_website": {
+      "message": "ওয়েবসাইট"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "অনুগ্রহ করে শেয়ার করুন:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "$1$-এ শেয়ার করুন",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "সময়কাল"
+   },
+   "slider_effect_size": {
+      "message": "ইফেক্টের আকার"
+   },
+   "slider_emoji_size": {
+      "message": "ইমোজির আকার"
+   },
+   "slider_follow_lag": {
+      "message": "অনুসরণ বিলম্ব"
+   },
+   "slider_follow_rate": {
+      "message": "অনুসরণের হার"
+   },
+   "slider_image_size": {
+      "message": "ছবির আকার"
+   },
+   "slider_letter_gap": {
+      "message": "অক্ষরের ফাঁক"
+   },
+   "slider_opacity": {
+      "message": "স্বচ্ছতা"
+   },
+   "slider_particles": {
+      "message": "কণা"
+   },
+   "slider_segments": {
+      "message": "সেগমেন্ট"
+   },
+   "slider_shapes": {
+      "message": "আকার"
+   },
+   "slider_speed": {
+      "message": "গতি"
+   },
+   "slider_step": {
+      "message": "ধাপ"
+   },
+   "slider_text_size": {
+      "message": "টেক্সটের আকার"
+   },
+   "slider_trail_length": {
+      "message": "ট্রেইলের দৈর্ঘ্য"
+   },
+   "slider_trail_size": {
+      "message": "ট্রেইলের আকার"
+   },
+   "special_collection": {
+      "message": "বিশেষ"
+   },
+   "tabs_about": {
+      "message": "সম্পর্কে"
+   },
+   "tabs_cursors": {
+      "message": "কার্সর"
+   },
+   "tabs_settings": {
+      "message": "সেটিংস"
+   },
+   "tabs_trails": {
+      "message": "ট্রেইল"
+   },
+   "unsupported_trail_options": {
+      "message": "এই ট্রেইলে কোনো কনফিগারযোগ্য বিকল্প নেই"
+   }
+}

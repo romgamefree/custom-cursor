@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails fügt Ihrem Zeiger verspielte animierte Trails hinzu - wählen Sie einen Stil, passen Sie ihn an und machen Sie das Surfen etwas unterhaltsamer. Wenn Ihnen die Erweiterung gefällt, hilft eine kurze Bewertung im Chrome Web Store uns wirklich, sie weiter zu verbessern. Vielen Dank für Ihre Unterstützung."
+   },
+   "about_cta_review": {
+      "message": "Bewertung schreiben"
+   },
+   "about_cta_website": {
+      "message": "Website besuchen"
+   },
+   "about_title": {
+      "message": "Über Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Bearbeiten"
+   },
+   "button_search": {
+      "message": "Suchen"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Trails umschalten"
+   },
+   "clear_turned_off": {
+      "message": "Der Cursor-Trail ist ausgeschaltet."
+   },
+   "clear_turned_on": {
+      "message": "Der Cursor-Trail ist eingeschaltet."
+   },
+   "color_add_aria": {
+      "message": "Farbe hinzufügen"
+   },
+   "color_add_title": {
+      "message": "Farbe hinzufügen"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Eigene"
+   },
+   "color_gradient": {
+      "message": "Verlauf"
+   },
+   "color_remove": {
+      "message": "Entfernen"
+   },
+   "color_remove_aria": {
+      "message": "Farbe entfernen"
+   },
+   "color_remove_title": {
+      "message": "Letzte Farbe entfernen"
+   },
+   "color_trail_aria": {
+      "message": "Trail-Farbe"
+   },
+   "common_off": {
+      "message": "Aus"
+   },
+   "common_on": {
+      "message": "Ein"
+   },
+   "cursors_badge": {
+      "message": "In Entwicklung"
+   },
+   "cursors_body": {
+      "message": "Benutzerdefinierte Cursor sind unterwegs. Dieser Tab ist noch in Entwicklung. Möchten Sie ihn früher? Hinterlassen Sie eine kurze Bewertung im Chrome Web Store - das hilft uns sehr, Prioritäten zu setzen und schneller zu liefern."
+   },
+   "cursors_cta_review": {
+      "message": "Bewertung abgeben und beschleunigen"
+   },
+   "cursors_title": {
+      "message": "Cursor"
+   },
+   "default_trail_text": {
+      "message": "Ihr Cursor-Trail"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Cursor folgen"
+   },
+   "direction_label": {
+      "message": "Richtung"
+   },
+   "direction_reverse": {
+      "message": "Umgekehrt"
+   },
+   "emoji_add": {
+      "message": "Hinzufügen"
+   },
+   "emoji_cat_fun": {
+      "message": "Spaß"
+   },
+   "emoji_cat_hearts": {
+      "message": "Herzen"
+   },
+   "emoji_cat_nature": {
+      "message": "Natur"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smileys"
+   },
+   "emoji_cat_symbols": {
+      "message": "Symbole"
+   },
+   "emoji_choose": {
+      "message": "Symbole wählen"
+   },
+   "emoji_close_picker": {
+      "message": "Auswahl schließen"
+   },
+   "emoji_remove": {
+      "message": "Entfernen"
+   },
+   "extras_animation": {
+      "message": "Animation"
+   },
+   "extras_burst_on_click": {
+      "message": "Burst beim Klick"
+   },
+   "extras_click_burst": {
+      "message": "Klick-Burst"
+   },
+   "extras_clock_colors": {
+      "message": "Uhr-Farben"
+   },
+   "extras_date": {
+      "message": "Datum"
+   },
+   "extras_easing": {
+      "message": "Easing"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Gesicht"
+   },
+   "extras_font_placeholder": {
+      "message": "Schriftfamilie"
+   },
+   "extras_hours": {
+      "message": "Stunden"
+   },
+   "extras_minutes": {
+      "message": "Minuten"
+   },
+   "extras_options": {
+      "message": "Optionen"
+   },
+   "extras_pattern": {
+      "message": "Muster"
+   },
+   "extras_seconds": {
+      "message": "Sekunden"
+   },
+   "extras_symbols": {
+      "message": "Symbole"
+   },
+   "extras_text": {
+      "message": "Text"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Trail-Text"
+   },
+   "extras_website_custom_images": {
+      "message": "Eigene Bilder von der Website"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>zu Favoriten hinzugefügt!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>aus Favoriten entfernt!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Über uns"
+   },
+   "footer_button_more": {
+      "message": "Mehr Trails"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Bewerten Sie uns"
+   },
+   "hint_settings": {
+      "message": "Verwalten"
+   },
+   "hint_size": {
+      "message": "Größe"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "neu"
+   },
+   "newPacks_title": {
+      "message": "Neue Trails"
+   },
+   "not_found_title": {
+      "message": "Ups, in der Erweiterung nichts gefunden"
+   },
+   "not_found_visit": {
+      "message": "besuchen Sie unsere Website"
+   },
+   "notification_fallback": {
+      "message": "Benachrichtigung"
+   },
+   "notifications_closeBtn": {
+      "message": "Schließen"
+   },
+   "pack_add_favorite": {
+      "message": "Zu Favoriten hinzufügen"
+   },
+   "pack_applied": {
+      "message": "Cursor-Trail angewendet"
+   },
+   "pack_edit": {
+      "message": "Bearbeiten"
+   },
+   "pack_link": {
+      "message": "Link"
+   },
+   "pack_remove": {
+      "message": "Entfernen"
+   },
+   "pack_remove_favorite": {
+      "message": "Aus Favoriten entfernen"
+   },
+   "pack_selected": {
+      "message": "Trail ausgewählt"
+   },
+   "pack_swap": {
+      "message": "Tauschen"
+   },
+   "preview_adjust": {
+      "message": "Anpassen"
+   },
+   "preview_color": {
+      "message": "Farbe"
+   },
+   "preview_direction": {
+      "message": "Richtung"
+   },
+   "preview_move_mouse": {
+      "message": "Maus bewegen zur Vorschau"
+   },
+   "preview_no_sliders": {
+      "message": "Keine Schieberegler für diesen Trail. Nutzen Sie die Optionen unten."
+   },
+   "preview_open_full": {
+      "message": "Vollständige Seite öffnen"
+   },
+   "preview_reset_button": {
+      "message": "Zurücksetzen"
+   },
+   "preview_reset_message": {
+      "message": "Trail-Einstellungen auf Standard zurückgesetzt"
+   },
+   "preview_reset_title": {
+      "message": "Zurücksetzen"
+   },
+   "preview_select_trail": {
+      "message": "Trail auswählen"
+   },
+   "preview_trail_fallback": {
+      "message": "Trail-Vorschau"
+   },
+   "review_prompt_body": {
+      "message": "Eine kurze Bewertung im Chrome Web Store hilft anderen, die Erweiterung zu finden - und uns, den Cursors-Tab und neue Trails schneller zu liefern. Danke!"
+   },
+   "review_prompt_cta": {
+      "message": "Bewertung abgeben"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Kleine Bitte"
+   },
+   "review_prompt_later": {
+      "message": "Vielleicht später"
+   },
+   "review_prompt_title": {
+      "message": "Gefällt Ihnen Cursor Trails?"
+   },
+   "search": {
+      "message": "Trails suchen..."
+   },
+   "settings_accordions": {
+      "message": "Sammlungs-Akkordeons"
+   },
+   "settings_accordions_desc": {
+      "message": "Geöffnete/geschlossene Sammlungen auf der Trails-Registerkarte"
+   },
+   "settings_active_allowed": {
+      "message": "Aktiv auf erlaubten Sites"
+   },
+   "settings_add": {
+      "message": "Hinzufügen"
+   },
+   "settings_already_blocked": {
+      "message": "Bereits blockiert · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Aktuelle blockieren · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Trails bleiben auf diesen Domains aus, auch wenn aktiviert."
+   },
+   "settings_blocked_sites": {
+      "message": "Blockierte Sites"
+   },
+   "settings_collection_fallback": {
+      "message": "Sammlung"
+   },
+   "settings_cursor_trails": {
+      "message": "Cursor-Trails"
+   },
+   "settings_domain_aria": {
+      "message": "Zu blockierende Domain"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Allgemein"
+   },
+   "settings_general_desc": {
+      "message": "Cursor-Trails auf allen Websites auf einmal ausschalten."
+   },
+   "settings_interface": {
+      "message": "Oberfläche"
+   },
+   "settings_interface_desc": {
+      "message": "Popup-Layout zurücksetzen, ohne Ihre Trails zu ändern."
+   },
+   "settings_library": {
+      "message": "Bibliothek"
+   },
+   "settings_library_desc": {
+      "message": "Installierte Trails in dieser Erweiterung suchen und entfernen."
+   },
+   "settings_links": {
+      "message": "Links"
+   },
+   "settings_links_desc": {
+      "message": "Verknüpfungen außerhalb des Popups."
+   },
+   "settings_my_trails": {
+      "message": "Meine Trails"
+   },
+   "settings_my_trails_hint": {
+      "message": "Favoriten auf der Website verwalten"
+   },
+   "settings_no_blocked": {
+      "message": "Noch keine blockierten Sites."
+   },
+   "settings_no_installed": {
+      "message": "Keine Trails installiert."
+   },
+   "settings_no_matching": {
+      "message": "Keine passenden Trails."
+   },
+   "settings_off": {
+      "message": "aus"
+   },
+   "settings_on": {
+      "message": "ein"
+   },
+   "settings_paused": {
+      "message": "Überall pausiert"
+   },
+   "settings_preview_panels": {
+      "message": "Vorschau-Panels"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Ein-/Ausklappzustand in der Vorschauspalte"
+   },
+   "settings_rate_extension": {
+      "message": "Erweiterung bewerten"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store-Bewertungen"
+   },
+   "settings_remove": {
+      "message": "Entfernen"
+   },
+   "settings_reset": {
+      "message": "Zurücksetzen"
+   },
+   "settings_search_library_aria": {
+      "message": "Bibliothek durchsuchen"
+   },
+   "settings_search_trails": {
+      "message": "Trails suchen..."
+   },
+   "settings_subtitle": {
+      "message": "Globale Trails, blockierte Sites, Bibliothek und Layout."
+   },
+   "settings_title": {
+      "message": "Einstellungen"
+   },
+   "settings_trails_off": {
+      "message": "Trails ausschalten"
+   },
+   "settings_trails_on": {
+      "message": "Trails einschalten"
+   },
+   "settings_website": {
+      "message": "Website"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Bitte teilen:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Teilen auf $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Dauer"
+   },
+   "slider_effect_size": {
+      "message": "Effektgröße"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji-Größe"
+   },
+   "slider_follow_lag": {
+      "message": "Folgeverzögerung"
+   },
+   "slider_follow_rate": {
+      "message": "Folgegeschwindigkeit"
+   },
+   "slider_image_size": {
+      "message": "Bildgröße"
+   },
+   "slider_letter_gap": {
+      "message": "Buchstabenabstand"
+   },
+   "slider_opacity": {
+      "message": "Deckkraft"
+   },
+   "slider_particles": {
+      "message": "Partikel"
+   },
+   "slider_segments": {
+      "message": "Segmente"
+   },
+   "slider_shapes": {
+      "message": "Formen"
+   },
+   "slider_speed": {
+      "message": "Geschwindigkeit"
+   },
+   "slider_step": {
+      "message": "Schritt"
+   },
+   "slider_text_size": {
+      "message": "Textgröße"
+   },
+   "slider_trail_length": {
+      "message": "Trail-Länge"
+   },
+   "slider_trail_size": {
+      "message": "Trail-Größe"
+   },
+   "special_collection": {
+      "message": "Spezial"
+   },
+   "tabs_about": {
+      "message": "Über uns"
+   },
+   "tabs_cursors": {
+      "message": "Cursor"
+   },
+   "tabs_settings": {
+      "message": "Einstellungen"
+   },
+   "tabs_trails": {
+      "message": "Trails"
+   },
+   "unsupported_trail_options": {
+      "message": "Dieser Trail hat keine konfigurierbaren Optionen"
+   }
+}

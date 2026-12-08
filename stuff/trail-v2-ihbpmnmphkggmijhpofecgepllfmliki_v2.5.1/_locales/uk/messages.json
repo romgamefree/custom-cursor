@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails додає веселі анімовані трейли до курсора - оберіть стиль, налаштуйте його та зробіть перегляд вебу трохи веселішим. Якщо вам подобається розширення, короткий відгук у Chrome Web Store дійсно допомагає нам покращувати його. Дякуємо за підтримку."
+   },
+   "about_cta_review": {
+      "message": "Залишити відгук"
+   },
+   "about_cta_website": {
+      "message": "Відвідати сайт"
+   },
+   "about_title": {
+      "message": "Про Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Редагувати"
+   },
+   "button_search": {
+      "message": "Пошук"
+   },
+   "clear_info_title": {
+      "message": "Інформація"
+   },
+   "clear_toggle_aria": {
+      "message": "Перемкнути трейли"
+   },
+   "clear_turned_off": {
+      "message": "Трейл курсора вимкнено."
+   },
+   "clear_turned_on": {
+      "message": "Трейл курсора увімкнено."
+   },
+   "color_add_aria": {
+      "message": "Додати колір"
+   },
+   "color_add_title": {
+      "message": "Додати колір"
+   },
+   "color_auto": {
+      "message": "Авто"
+   },
+   "color_custom": {
+      "message": "Власний"
+   },
+   "color_gradient": {
+      "message": "Градієнт"
+   },
+   "color_remove": {
+      "message": "Видалити"
+   },
+   "color_remove_aria": {
+      "message": "Видалити колір"
+   },
+   "color_remove_title": {
+      "message": "Видалити останній колір"
+   },
+   "color_trail_aria": {
+      "message": "Колір трейлу"
+   },
+   "common_off": {
+      "message": "Вимк."
+   },
+   "common_on": {
+      "message": "Увімк."
+   },
+   "cursors_badge": {
+      "message": "В розробці"
+   },
+   "cursors_body": {
+      "message": "Кастомні курсори вже в дорозі. Ця вкладка ще в розробці. Хочете швидше? Залиште короткий відгук у Chrome Web Store - це дуже допомагає нам пріоритезувати й швидше релізити."
+   },
+   "cursors_cta_review": {
+      "message": "Залишити відгук, щоб прискорити"
+   },
+   "cursors_title": {
+      "message": "Курсори"
+   },
+   "default_trail_text": {
+      "message": "Ваш трейл курсора"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Слідувати за курсором"
+   },
+   "direction_label": {
+      "message": "Напрямок"
+   },
+   "direction_reverse": {
+      "message": "Назад"
+   },
+   "emoji_add": {
+      "message": "Додати"
+   },
+   "emoji_cat_fun": {
+      "message": "Розваги"
+   },
+   "emoji_cat_hearts": {
+      "message": "Серця"
+   },
+   "emoji_cat_nature": {
+      "message": "Природа"
+   },
+   "emoji_cat_smileys": {
+      "message": "Смайли"
+   },
+   "emoji_cat_symbols": {
+      "message": "Символи"
+   },
+   "emoji_choose": {
+      "message": "Оберіть символи"
+   },
+   "emoji_close_picker": {
+      "message": "Закрити вибір"
+   },
+   "emoji_remove": {
+      "message": "Видалити"
+   },
+   "extras_animation": {
+      "message": "Анімація"
+   },
+   "extras_burst_on_click": {
+      "message": "Спалах при кліку"
+   },
+   "extras_click_burst": {
+      "message": "Спалах при кліку"
+   },
+   "extras_clock_colors": {
+      "message": "Кольори годинника"
+   },
+   "extras_date": {
+      "message": "Дата"
+   },
+   "extras_easing": {
+      "message": "Плавність"
+   },
+   "extras_emoji": {
+      "message": "Емодзі"
+   },
+   "extras_face": {
+      "message": "Обличчя"
+   },
+   "extras_font_placeholder": {
+      "message": "Шрифт"
+   },
+   "extras_hours": {
+      "message": "Години"
+   },
+   "extras_minutes": {
+      "message": "Хвилини"
+   },
+   "extras_options": {
+      "message": "Опції"
+   },
+   "extras_pattern": {
+      "message": "Візерунок"
+   },
+   "extras_seconds": {
+      "message": "Секунди"
+   },
+   "extras_symbols": {
+      "message": "Символи"
+   },
+   "extras_text": {
+      "message": "Текст"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Текст трейлу"
+   },
+   "extras_website_custom_images": {
+      "message": "Власні зображення з сайту"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>додано до обраного!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>видалено з обраного!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Про нас"
+   },
+   "footer_button_more": {
+      "message": "Більше трейлів"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Оцініть нас"
+   },
+   "hint_settings": {
+      "message": "Керування"
+   },
+   "hint_size": {
+      "message": "Розмір"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "новий"
+   },
+   "newPacks_title": {
+      "message": "Нові трейли"
+   },
+   "not_found_title": {
+      "message": "Ой, у розширенні нічого не знайдено"
+   },
+   "not_found_visit": {
+      "message": "відвідайте наш сайт"
+   },
+   "notification_fallback": {
+      "message": "Сповіщення"
+   },
+   "notifications_closeBtn": {
+      "message": "Закрити"
+   },
+   "pack_add_favorite": {
+      "message": "Додати до обраного"
+   },
+   "pack_applied": {
+      "message": "Застосовано трейл курсора"
+   },
+   "pack_edit": {
+      "message": "Редагувати"
+   },
+   "pack_link": {
+      "message": "Посилання"
+   },
+   "pack_remove": {
+      "message": "Видалити"
+   },
+   "pack_remove_favorite": {
+      "message": "Видалити з обраного"
+   },
+   "pack_selected": {
+      "message": "Трейл обрано"
+   },
+   "pack_swap": {
+      "message": "Замінити"
+   },
+   "preview_adjust": {
+      "message": "Налаштувати"
+   },
+   "preview_color": {
+      "message": "Колір"
+   },
+   "preview_direction": {
+      "message": "Напрямок"
+   },
+   "preview_move_mouse": {
+      "message": "Рухайте мишею для попереднього перегляду"
+   },
+   "preview_no_sliders": {
+      "message": "Немає повзунків для цього трейлу. Скористайтеся опціями нижче."
+   },
+   "preview_open_full": {
+      "message": "Відкрити повну сторінку"
+   },
+   "preview_reset_button": {
+      "message": "Скинути"
+   },
+   "preview_reset_message": {
+      "message": "Налаштування трейлу відновлено за замовчуванням"
+   },
+   "preview_reset_title": {
+      "message": "Скинути"
+   },
+   "preview_select_trail": {
+      "message": "Оберіть трейл"
+   },
+   "preview_trail_fallback": {
+      "message": "Попередній перегляд трейлу"
+   },
+   "review_prompt_body": {
+      "message": "Короткий відгук у Chrome Web Store допомагає іншим знайти розширення - і нам швидше зробити вкладку Cursors і нові сліди. Дякуємо!"
+   },
+   "review_prompt_cta": {
+      "message": "Залишити відгук"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Невеличке прохання"
+   },
+   "review_prompt_later": {
+      "message": "Пізніше"
+   },
+   "review_prompt_title": {
+      "message": "Подобається Cursor Trails?"
+   },
+   "search": {
+      "message": "Пошук трейлів..."
+   },
+   "settings_accordions": {
+      "message": "Акордеони колекцій"
+   },
+   "settings_accordions_desc": {
+      "message": "Відкриті/закриті колекції на вкладці Трейли"
+   },
+   "settings_active_allowed": {
+      "message": "Активні на дозволених сайтах"
+   },
+   "settings_add": {
+      "message": "Додати"
+   },
+   "settings_already_blocked": {
+      "message": "Вже заблоковано · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Заблокувати поточний · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Трейли залишаються вимкненими на цих доменах навіть коли увімкнено."
+   },
+   "settings_blocked_sites": {
+      "message": "Заблоковані сайти"
+   },
+   "settings_collection_fallback": {
+      "message": "Колекція"
+   },
+   "settings_cursor_trails": {
+      "message": "Трейли курсора"
+   },
+   "settings_domain_aria": {
+      "message": "Домен для блокування"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Загальні"
+   },
+   "settings_general_desc": {
+      "message": "Вимкнути трейли курсора на всіх сайтах одразу."
+   },
+   "settings_interface": {
+      "message": "Інтерфейс"
+   },
+   "settings_interface_desc": {
+      "message": "Скинути макет спливного вікна без зміни ваших трейлів."
+   },
+   "settings_library": {
+      "message": "Бібліотека"
+   },
+   "settings_library_desc": {
+      "message": "Шукайте та видаляйте встановлені трейли з цього розширення."
+   },
+   "settings_links": {
+      "message": "Посилання"
+   },
+   "settings_links_desc": {
+      "message": "Ярлики поза спливним вікном."
+   },
+   "settings_my_trails": {
+      "message": "Мої трейли"
+   },
+   "settings_my_trails_hint": {
+      "message": "Керуйте обраним на сайті"
+   },
+   "settings_no_blocked": {
+      "message": "Ще немає заблокованих сайтів."
+   },
+   "settings_no_installed": {
+      "message": "Немає встановлених трейлів."
+   },
+   "settings_no_matching": {
+      "message": "Немає відповідних трейлів."
+   },
+   "settings_off": {
+      "message": "вимк."
+   },
+   "settings_on": {
+      "message": "увімк."
+   },
+   "settings_paused": {
+      "message": "Призупинено скрізь"
+   },
+   "settings_preview_panels": {
+      "message": "Панелі попереднього перегляду"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Стан розгортання/згортання в стовпці попереднього перегляду"
+   },
+   "settings_rate_extension": {
+      "message": "Оцінити розширення"
+   },
+   "settings_rate_hint": {
+      "message": "Відгуки в Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Видалити"
+   },
+   "settings_reset": {
+      "message": "Скинути"
+   },
+   "settings_search_library_aria": {
+      "message": "Пошук у бібліотеці"
+   },
+   "settings_search_trails": {
+      "message": "Пошук трейлів..."
+   },
+   "settings_subtitle": {
+      "message": "Глобальні трейли, заблоковані сайти, бібліотека та макет."
+   },
+   "settings_title": {
+      "message": "Налаштування"
+   },
+   "settings_trails_off": {
+      "message": "Вимкнути трейли"
+   },
+   "settings_trails_on": {
+      "message": "Увімкнути трейли"
+   },
+   "settings_website": {
+      "message": "Сайт"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Поділіться, будь ласка:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Поділитися в $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Тривалість"
+   },
+   "slider_effect_size": {
+      "message": "Розмір ефекту"
+   },
+   "slider_emoji_size": {
+      "message": "Розмір емодзі"
+   },
+   "slider_follow_lag": {
+      "message": "Затримка слідування"
+   },
+   "slider_follow_rate": {
+      "message": "Швидкість слідування"
+   },
+   "slider_image_size": {
+      "message": "Розмір зображення"
+   },
+   "slider_letter_gap": {
+      "message": "Інтервал між літерами"
+   },
+   "slider_opacity": {
+      "message": "Прозорість"
+   },
+   "slider_particles": {
+      "message": "Частинки"
+   },
+   "slider_segments": {
+      "message": "Сегменти"
+   },
+   "slider_shapes": {
+      "message": "Фігури"
+   },
+   "slider_speed": {
+      "message": "Швидкість"
+   },
+   "slider_step": {
+      "message": "Крок"
+   },
+   "slider_text_size": {
+      "message": "Розмір тексту"
+   },
+   "slider_trail_length": {
+      "message": "Довжина трейлу"
+   },
+   "slider_trail_size": {
+      "message": "Розмір трейлу"
+   },
+   "special_collection": {
+      "message": "Особливі"
+   },
+   "tabs_about": {
+      "message": "Про нас"
+   },
+   "tabs_cursors": {
+      "message": "Курсори"
+   },
+   "tabs_settings": {
+      "message": "Налаштування"
+   },
+   "tabs_trails": {
+      "message": "Трейли"
+   },
+   "unsupported_trail_options": {
+      "message": "У цього трейлу немає налаштовуваних опцій"
+   }
+}

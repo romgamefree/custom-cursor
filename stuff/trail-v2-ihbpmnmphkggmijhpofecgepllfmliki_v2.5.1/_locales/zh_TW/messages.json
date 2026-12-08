@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails 為你的游標加上有趣的動畫軌跡 - 選擇樣式、微調設定，讓瀏覽更有樂趣。若你喜歡這個擴充功能，在 Chrome Web Store 留下簡短評價能幫助我們持續改進。感謝你的支持。"
+   },
+   "about_cta_review": {
+      "message": "留下評價"
+   },
+   "about_cta_website": {
+      "message": "造訪網站"
+   },
+   "about_title": {
+      "message": "關於 Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "編輯"
+   },
+   "button_search": {
+      "message": "搜尋"
+   },
+   "clear_info_title": {
+      "message": "資訊"
+   },
+   "clear_toggle_aria": {
+      "message": "切換軌跡"
+   },
+   "clear_turned_off": {
+      "message": "游標軌跡已關閉。"
+   },
+   "clear_turned_on": {
+      "message": "游標軌跡已開啟。"
+   },
+   "color_add_aria": {
+      "message": "新增顏色"
+   },
+   "color_add_title": {
+      "message": "新增顏色"
+   },
+   "color_auto": {
+      "message": "自動"
+   },
+   "color_custom": {
+      "message": "自訂"
+   },
+   "color_gradient": {
+      "message": "漸層"
+   },
+   "color_remove": {
+      "message": "移除"
+   },
+   "color_remove_aria": {
+      "message": "移除顏色"
+   },
+   "color_remove_title": {
+      "message": "移除最後一個顏色"
+   },
+   "color_trail_aria": {
+      "message": "軌跡顏色"
+   },
+   "common_off": {
+      "message": "關"
+   },
+   "common_on": {
+      "message": "開"
+   },
+   "cursors_badge": {
+      "message": "開發中"
+   },
+   "cursors_body": {
+      "message": "自訂游標即將推出。此分頁仍在開發中。想更快上線？請在 Chrome 線上應用程式商店留下簡短評價 - 這能幫助我們排定優先順序並更快推出。"
+   },
+   "cursors_cta_review": {
+      "message": "留下評價以加快開發"
+   },
+   "cursors_title": {
+      "message": "游標"
+   },
+   "default_trail_text": {
+      "message": "你的游標軌跡"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "跟隨游標"
+   },
+   "direction_label": {
+      "message": "方向"
+   },
+   "direction_reverse": {
+      "message": "反向"
+   },
+   "emoji_add": {
+      "message": "新增"
+   },
+   "emoji_cat_fun": {
+      "message": "趣味"
+   },
+   "emoji_cat_hearts": {
+      "message": "愛心"
+   },
+   "emoji_cat_nature": {
+      "message": "自然"
+   },
+   "emoji_cat_smileys": {
+      "message": "笑臉"
+   },
+   "emoji_cat_symbols": {
+      "message": "符號"
+   },
+   "emoji_choose": {
+      "message": "選擇符號"
+   },
+   "emoji_close_picker": {
+      "message": "關閉選擇器"
+   },
+   "emoji_remove": {
+      "message": "移除"
+   },
+   "extras_animation": {
+      "message": "動畫"
+   },
+   "extras_burst_on_click": {
+      "message": "點擊時爆發"
+   },
+   "extras_click_burst": {
+      "message": "點擊爆發"
+   },
+   "extras_clock_colors": {
+      "message": "時鐘顏色"
+   },
+   "extras_date": {
+      "message": "日期"
+   },
+   "extras_easing": {
+      "message": "緩動"
+   },
+   "extras_emoji": {
+      "message": "表情符號"
+   },
+   "extras_face": {
+      "message": "錶面"
+   },
+   "extras_font_placeholder": {
+      "message": "字型"
+   },
+   "extras_hours": {
+      "message": "時"
+   },
+   "extras_minutes": {
+      "message": "分"
+   },
+   "extras_options": {
+      "message": "選項"
+   },
+   "extras_pattern": {
+      "message": "圖案"
+   },
+   "extras_seconds": {
+      "message": "秒"
+   },
+   "extras_symbols": {
+      "message": "符號"
+   },
+   "extras_text": {
+      "message": "文字"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "軌跡文字"
+   },
+   "extras_website_custom_images": {
+      "message": "網站自訂圖片"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>已加入收藏！</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>已從收藏移除！</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "關於"
+   },
+   "footer_button_more": {
+      "message": "更多軌跡"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "常見問題"
+   },
+   "footer_rate_us_aria": {
+      "message": "為我們評分"
+   },
+   "hint_settings": {
+      "message": "管理"
+   },
+   "hint_size": {
+      "message": "大小"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "新"
+   },
+   "newPacks_title": {
+      "message": "新軌跡"
+   },
+   "not_found_title": {
+      "message": "糟糕，擴充功能中找不到任何內容"
+   },
+   "not_found_visit": {
+      "message": "造訪我們的網站"
+   },
+   "notification_fallback": {
+      "message": "通知"
+   },
+   "notifications_closeBtn": {
+      "message": "關閉"
+   },
+   "pack_add_favorite": {
+      "message": "加入收藏"
+   },
+   "pack_applied": {
+      "message": "已套用游標軌跡"
+   },
+   "pack_edit": {
+      "message": "編輯"
+   },
+   "pack_link": {
+      "message": "連結"
+   },
+   "pack_remove": {
+      "message": "移除"
+   },
+   "pack_remove_favorite": {
+      "message": "從收藏移除"
+   },
+   "pack_selected": {
+      "message": "已選擇軌跡"
+   },
+   "pack_swap": {
+      "message": "交換"
+   },
+   "preview_adjust": {
+      "message": "調整"
+   },
+   "preview_color": {
+      "message": "顏色"
+   },
+   "preview_direction": {
+      "message": "方向"
+   },
+   "preview_move_mouse": {
+      "message": "移動滑鼠以預覽"
+   },
+   "preview_no_sliders": {
+      "message": "此軌跡沒有滑桿。請使用下方選項。"
+   },
+   "preview_open_full": {
+      "message": "開啟完整頁面"
+   },
+   "preview_reset_button": {
+      "message": "重設"
+   },
+   "preview_reset_message": {
+      "message": "軌跡設定已還原為預設值"
+   },
+   "preview_reset_title": {
+      "message": "重設"
+   },
+   "preview_select_trail": {
+      "message": "選擇軌跡"
+   },
+   "preview_trail_fallback": {
+      "message": "軌跡預覽"
+   },
+   "review_prompt_body": {
+      "message": "在 Chrome 線上應用程式商店留下簡短評價，能幫助更多人找到本擴充功能，也有助於我們更快推出 Cursors 分頁與新軌跡。謝謝！"
+   },
+   "review_prompt_cta": {
+      "message": "留下評價"
+   },
+   "review_prompt_eyebrow": {
+      "message": "小小請求"
+   },
+   "review_prompt_later": {
+      "message": "稍後再說"
+   },
+   "review_prompt_title": {
+      "message": "喜歡 Cursor Trails 嗎？"
+   },
+   "search": {
+      "message": "搜尋軌跡..."
+   },
+   "settings_accordions": {
+      "message": "集合手風琴"
+   },
+   "settings_accordions_desc": {
+      "message": "「軌跡」分頁中集合的開啟/關閉狀態"
+   },
+   "settings_active_allowed": {
+      "message": "已在允許的網站啟用"
+   },
+   "settings_add": {
+      "message": "新增"
+   },
+   "settings_already_blocked": {
+      "message": "已封鎖 · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "封鎖目前 · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "即使已啟用，這些網域仍不會顯示軌跡。"
+   },
+   "settings_blocked_sites": {
+      "message": "封鎖網站"
+   },
+   "settings_collection_fallback": {
+      "message": "集合"
+   },
+   "settings_cursor_trails": {
+      "message": "游標軌跡"
+   },
+   "settings_domain_aria": {
+      "message": "要封鎖的網域"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "一般"
+   },
+   "settings_general_desc": {
+      "message": "一次關閉所有網站的游標軌跡。"
+   },
+   "settings_interface": {
+      "message": "介面"
+   },
+   "settings_interface_desc": {
+      "message": "重設彈出視窗版面，不變更你的軌跡。"
+   },
+   "settings_library": {
+      "message": "程式庫"
+   },
+   "settings_library_desc": {
+      "message": "搜尋並移除此擴充功能中已安裝的軌跡。"
+   },
+   "settings_links": {
+      "message": "連結"
+   },
+   "settings_links_desc": {
+      "message": "彈出視窗外的捷徑。"
+   },
+   "settings_my_trails": {
+      "message": "我的軌跡"
+   },
+   "settings_my_trails_hint": {
+      "message": "在網站上管理收藏"
+   },
+   "settings_no_blocked": {
+      "message": "尚無封鎖網站。"
+   },
+   "settings_no_installed": {
+      "message": "尚未安裝任何軌跡。"
+   },
+   "settings_no_matching": {
+      "message": "沒有符合的軌跡。"
+   },
+   "settings_off": {
+      "message": "關"
+   },
+   "settings_on": {
+      "message": "開"
+   },
+   "settings_paused": {
+      "message": "已全部暫停"
+   },
+   "settings_preview_panels": {
+      "message": "預覽面板"
+   },
+   "settings_preview_panels_desc": {
+      "message": "預覽欄的展開/收合狀態"
+   },
+   "settings_rate_extension": {
+      "message": "為擴充功能評分"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store 評價"
+   },
+   "settings_remove": {
+      "message": "移除"
+   },
+   "settings_reset": {
+      "message": "重設"
+   },
+   "settings_search_library_aria": {
+      "message": "搜尋程式庫"
+   },
+   "settings_search_trails": {
+      "message": "搜尋軌跡..."
+   },
+   "settings_subtitle": {
+      "message": "全域軌跡、封鎖網站、程式庫與版面配置。"
+   },
+   "settings_title": {
+      "message": "設定"
+   },
+   "settings_trails_off": {
+      "message": "關閉軌跡"
+   },
+   "settings_trails_on": {
+      "message": "開啟軌跡"
+   },
+   "settings_website": {
+      "message": "網站"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "請分享："
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "在 $1$ 分享",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "持續時間"
+   },
+   "slider_effect_size": {
+      "message": "效果大小"
+   },
+   "slider_emoji_size": {
+      "message": "表情符號大小"
+   },
+   "slider_follow_lag": {
+      "message": "跟隨延遲"
+   },
+   "slider_follow_rate": {
+      "message": "跟隨速率"
+   },
+   "slider_image_size": {
+      "message": "圖片大小"
+   },
+   "slider_letter_gap": {
+      "message": "字距"
+   },
+   "slider_opacity": {
+      "message": "不透明度"
+   },
+   "slider_particles": {
+      "message": "粒子"
+   },
+   "slider_segments": {
+      "message": "區段"
+   },
+   "slider_shapes": {
+      "message": "形狀"
+   },
+   "slider_speed": {
+      "message": "速度"
+   },
+   "slider_step": {
+      "message": "步進"
+   },
+   "slider_text_size": {
+      "message": "文字大小"
+   },
+   "slider_trail_length": {
+      "message": "軌跡長度"
+   },
+   "slider_trail_size": {
+      "message": "軌跡大小"
+   },
+   "special_collection": {
+      "message": "特別"
+   },
+   "tabs_about": {
+      "message": "關於"
+   },
+   "tabs_cursors": {
+      "message": "游標"
+   },
+   "tabs_settings": {
+      "message": "設定"
+   },
+   "tabs_trails": {
+      "message": "軌跡"
+   },
+   "unsupported_trail_options": {
+      "message": "此軌跡沒有可設定的選項"
+   }
+}

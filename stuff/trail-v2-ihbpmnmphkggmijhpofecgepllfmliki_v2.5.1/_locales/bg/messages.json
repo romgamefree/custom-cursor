@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails добавя игриви анимирани следи към показалеца ви - изберете стил, нагласете го и направете сърфирането малко по-забавно. Ако харесвате разширението, кратко ревю в Chrome Web Store наистина ни помага да го подобряваме. Благодарим за подкрепата."
+   },
+   "about_cta_review": {
+      "message": "Оставете ревю"
+   },
+   "about_cta_website": {
+      "message": "Посетете уебсайта"
+   },
+   "about_title": {
+      "message": "За Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Редактиране"
+   },
+   "button_search": {
+      "message": "Търсене"
+   },
+   "clear_info_title": {
+      "message": "Инфо"
+   },
+   "clear_toggle_aria": {
+      "message": "Превключи следите"
+   },
+   "clear_turned_off": {
+      "message": "Следата на курсора е изключена."
+   },
+   "clear_turned_on": {
+      "message": "Следата на курсора е включена."
+   },
+   "color_add_aria": {
+      "message": "Добави цвят"
+   },
+   "color_add_title": {
+      "message": "Добави цвят"
+   },
+   "color_auto": {
+      "message": "Авто"
+   },
+   "color_custom": {
+      "message": "По избор"
+   },
+   "color_gradient": {
+      "message": "Градиент"
+   },
+   "color_remove": {
+      "message": "Премахни"
+   },
+   "color_remove_aria": {
+      "message": "Премахни цвят"
+   },
+   "color_remove_title": {
+      "message": "Премахни последния цвят"
+   },
+   "color_trail_aria": {
+      "message": "Цвят на следа"
+   },
+   "common_off": {
+      "message": "Изкл."
+   },
+   "common_on": {
+      "message": "Вкл."
+   },
+   "cursors_badge": {
+      "message": "В разработка"
+   },
+   "cursors_body": {
+      "message": "Персонализираните курсори са на път. Този раздел е още в разработка. Искате го по-рано? Оставете кратка рецензия в Chrome Web Store - това наистина ни помага да приоритизираме и пускаме по-бързо."
+   },
+   "cursors_cta_review": {
+      "message": "Оставете рецензия, за да ускорите"
+   },
+   "cursors_title": {
+      "message": "Курсори"
+   },
+   "default_trail_text": {
+      "message": "Вашата следа на курсора"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Следване на курсора"
+   },
+   "direction_label": {
+      "message": "Посока"
+   },
+   "direction_reverse": {
+      "message": "Обратно"
+   },
+   "emoji_add": {
+      "message": "Добави"
+   },
+   "emoji_cat_fun": {
+      "message": "Забавление"
+   },
+   "emoji_cat_hearts": {
+      "message": "Сърца"
+   },
+   "emoji_cat_nature": {
+      "message": "Природа"
+   },
+   "emoji_cat_smileys": {
+      "message": "Усмивки"
+   },
+   "emoji_cat_symbols": {
+      "message": "Символи"
+   },
+   "emoji_choose": {
+      "message": "Изберете символи"
+   },
+   "emoji_close_picker": {
+      "message": "Затвори избора"
+   },
+   "emoji_remove": {
+      "message": "Премахни"
+   },
+   "extras_animation": {
+      "message": "Анимация"
+   },
+   "extras_burst_on_click": {
+      "message": "Избухване при клик"
+   },
+   "extras_click_burst": {
+      "message": "Избухване при клик"
+   },
+   "extras_clock_colors": {
+      "message": "Цветове на часовника"
+   },
+   "extras_date": {
+      "message": "Дата"
+   },
+   "extras_easing": {
+      "message": "Заобляне"
+   },
+   "extras_emoji": {
+      "message": "Емотикони"
+   },
+   "extras_face": {
+      "message": "Лице"
+   },
+   "extras_font_placeholder": {
+      "message": "Семейство шрифтове"
+   },
+   "extras_hours": {
+      "message": "Часове"
+   },
+   "extras_minutes": {
+      "message": "Минути"
+   },
+   "extras_options": {
+      "message": "Опции"
+   },
+   "extras_pattern": {
+      "message": "Шаблон"
+   },
+   "extras_seconds": {
+      "message": "Секунди"
+   },
+   "extras_symbols": {
+      "message": "Символи"
+   },
+   "extras_text": {
+      "message": "Текст"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Текст на следа"
+   },
+   "extras_website_custom_images": {
+      "message": "Персонализирани изображения на уебсайта"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>добавено в любими!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>премахнато от любими!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "За нас"
+   },
+   "footer_button_more": {
+      "message": "Още следи"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "ЧЗВ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Оценете ни"
+   },
+   "hint_settings": {
+      "message": "Управление"
+   },
+   "hint_size": {
+      "message": "Размер"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "ново"
+   },
+   "newPacks_title": {
+      "message": "Нови следи"
+   },
+   "not_found_title": {
+      "message": "Опа, нищо не е намерено в разширението"
+   },
+   "not_found_visit": {
+      "message": "посетете нашия уебсайт"
+   },
+   "notification_fallback": {
+      "message": "Известие"
+   },
+   "notifications_closeBtn": {
+      "message": "Затвори"
+   },
+   "pack_add_favorite": {
+      "message": "Добави в любими"
+   },
+   "pack_applied": {
+      "message": "Приложена следа на курсора"
+   },
+   "pack_edit": {
+      "message": "Редактиране"
+   },
+   "pack_link": {
+      "message": "Връзка"
+   },
+   "pack_remove": {
+      "message": "Премахни"
+   },
+   "pack_remove_favorite": {
+      "message": "Премахни от любими"
+   },
+   "pack_selected": {
+      "message": "Избрана следа"
+   },
+   "pack_swap": {
+      "message": "Размяна"
+   },
+   "preview_adjust": {
+      "message": "Настройка"
+   },
+   "preview_color": {
+      "message": "Цвят"
+   },
+   "preview_direction": {
+      "message": "Посока"
+   },
+   "preview_move_mouse": {
+      "message": "Движете мишката за преглед"
+   },
+   "preview_no_sliders": {
+      "message": "Няма плъзгачи за тази следа. Използвайте опциите по-долу."
+   },
+   "preview_open_full": {
+      "message": "Отвори цялата страница"
+   },
+   "preview_reset_button": {
+      "message": "Нулиране"
+   },
+   "preview_reset_message": {
+      "message": "Настройките на следа са възстановени по подразбиране"
+   },
+   "preview_reset_title": {
+      "message": "Нулиране"
+   },
+   "preview_select_trail": {
+      "message": "Изберете следа"
+   },
+   "preview_trail_fallback": {
+      "message": "Преглед на следа"
+   },
+   "review_prompt_body": {
+      "message": "Кратка рецензия в Chrome Web Store помага на другите да намерят разширението - и на нас да пуснем по-бързо раздела Cursors и нови следи. Благодаря!"
+   },
+   "review_prompt_cta": {
+      "message": "Остави рецензия"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Малка молба"
+   },
+   "review_prompt_later": {
+      "message": "Може би по-късно"
+   },
+   "review_prompt_title": {
+      "message": "Харесвате ли Cursor Trails?"
+   },
+   "search": {
+      "message": "Търсене на следи..."
+   },
+   "settings_accordions": {
+      "message": "Акордеони на колекции"
+   },
+   "settings_accordions_desc": {
+      "message": "Отворени/затворени колекции в раздела Следи"
+   },
+   "settings_active_allowed": {
+      "message": "Активно на разрешени сайтове"
+   },
+   "settings_add": {
+      "message": "Добави"
+   },
+   "settings_already_blocked": {
+      "message": "Вече блокиран · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Блокирай текущия · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Следите остават изключени на тези домейни, дори когато са включени."
+   },
+   "settings_blocked_sites": {
+      "message": "Блокирани сайтове"
+   },
+   "settings_collection_fallback": {
+      "message": "Колекция"
+   },
+   "settings_cursor_trails": {
+      "message": "Следи на курсора"
+   },
+   "settings_domain_aria": {
+      "message": "Домейн за блокиране"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Общи"
+   },
+   "settings_general_desc": {
+      "message": "Изключете следите на курсора за всички сайтове наведнъж."
+   },
+   "settings_interface": {
+      "message": "Интерфейс"
+   },
+   "settings_interface_desc": {
+      "message": "Нулирайте оформлението на изскачащия прозорец без да променяте следите си."
+   },
+   "settings_library": {
+      "message": "Библиотека"
+   },
+   "settings_library_desc": {
+      "message": "Търсете и премахвайте инсталирани следи от това разширение."
+   },
+   "settings_links": {
+      "message": "Връзки"
+   },
+   "settings_links_desc": {
+      "message": "Преки пътища извън изскачащия прозорец."
+   },
+   "settings_my_trails": {
+      "message": "Моите следи"
+   },
+   "settings_my_trails_hint": {
+      "message": "Управлявайте любими на уебсайта"
+   },
+   "settings_no_blocked": {
+      "message": "Все още няма блокирани сайтове."
+   },
+   "settings_no_installed": {
+      "message": "Няма инсталирани следи."
+   },
+   "settings_no_matching": {
+      "message": "Няма съвпадащи следи."
+   },
+   "settings_off": {
+      "message": "изкл."
+   },
+   "settings_on": {
+      "message": "вкл."
+   },
+   "settings_paused": {
+      "message": "На пауза навсякъде"
+   },
+   "settings_preview_panels": {
+      "message": "Панели за преглед"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Състояние разгъване/свиване в колоната за преглед"
+   },
+   "settings_rate_extension": {
+      "message": "Оценете разширението"
+   },
+   "settings_rate_hint": {
+      "message": "Ревюта в Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Премахни"
+   },
+   "settings_reset": {
+      "message": "Нулиране"
+   },
+   "settings_search_library_aria": {
+      "message": "Търсене в библиотеката"
+   },
+   "settings_search_trails": {
+      "message": "Търсене на следи..."
+   },
+   "settings_subtitle": {
+      "message": "Глобални следи, блокирани сайтове, библиотека и оформление."
+   },
+   "settings_title": {
+      "message": "Настройки"
+   },
+   "settings_trails_off": {
+      "message": "Изключи следите"
+   },
+   "settings_trails_on": {
+      "message": "Включи следите"
+   },
+   "settings_website": {
+      "message": "Уебсайт"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Споделете:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Сподели в $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Продължителност"
+   },
+   "slider_effect_size": {
+      "message": "Размер на ефект"
+   },
+   "slider_emoji_size": {
+      "message": "Размер на емотикон"
+   },
+   "slider_follow_lag": {
+      "message": "Закъснение при следване"
+   },
+   "slider_follow_rate": {
+      "message": "Скорост на следване"
+   },
+   "slider_image_size": {
+      "message": "Размер на изображение"
+   },
+   "slider_letter_gap": {
+      "message": "Разстояние между букви"
+   },
+   "slider_opacity": {
+      "message": "Прозрачност"
+   },
+   "slider_particles": {
+      "message": "Частици"
+   },
+   "slider_segments": {
+      "message": "Сегменти"
+   },
+   "slider_shapes": {
+      "message": "Форми"
+   },
+   "slider_speed": {
+      "message": "Скорост"
+   },
+   "slider_step": {
+      "message": "Стъпка"
+   },
+   "slider_text_size": {
+      "message": "Размер на текста"
+   },
+   "slider_trail_length": {
+      "message": "Дължина на следа"
+   },
+   "slider_trail_size": {
+      "message": "Размер на следа"
+   },
+   "special_collection": {
+      "message": "Специални"
+   },
+   "tabs_about": {
+      "message": "За нас"
+   },
+   "tabs_cursors": {
+      "message": "Курсори"
+   },
+   "tabs_settings": {
+      "message": "Настройки"
+   },
+   "tabs_trails": {
+      "message": "Следи"
+   },
+   "unsupported_trail_options": {
+      "message": "Тази следа няма конфигурируеми опции"
+   }
+}

@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails lisab sinu kursorile mängulised animeeritud jäljed - vali stiil, kohanda seda ja tee sirvimisest natuke lõbusam. Kui sulle laiendus meeldib, aitab lühike arvustus Chrome Web Store'is meil seda paremaks teha. Täname toetuse eest."
+   },
+   "about_cta_review": {
+      "message": "Jäta arvustus"
+   },
+   "about_cta_website": {
+      "message": "Külasta veebisaiti"
+   },
+   "about_title": {
+      "message": "Cursor Trailsi teave"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Muuda"
+   },
+   "button_search": {
+      "message": "Otsi"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Lülita jäljed"
+   },
+   "clear_turned_off": {
+      "message": "Kursorijälg on välja lülitatud."
+   },
+   "clear_turned_on": {
+      "message": "Kursorijälg on sisse lülitatud."
+   },
+   "color_add_aria": {
+      "message": "Lisa värv"
+   },
+   "color_add_title": {
+      "message": "Lisa värv"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Kohandatud"
+   },
+   "color_gradient": {
+      "message": "Gradient"
+   },
+   "color_remove": {
+      "message": "Eemalda"
+   },
+   "color_remove_aria": {
+      "message": "Eemalda värv"
+   },
+   "color_remove_title": {
+      "message": "Eemalda viimane värv"
+   },
+   "color_trail_aria": {
+      "message": "Jälje värv"
+   },
+   "common_off": {
+      "message": "Väljas"
+   },
+   "common_on": {
+      "message": "Sees"
+   },
+   "cursors_badge": {
+      "message": "Arendamisel"
+   },
+   "cursors_body": {
+      "message": "Kohandatud kursorid on teel. See vahekaart on alles arendamisel. Soovid varem? Jäta Chrome Web Store’i lühike arvustus - see aitab meil tõesti prioriteete seada ja kiiremini välja anda."
+   },
+   "cursors_cta_review": {
+      "message": "Jäta arvustus, et kiirendada"
+   },
+   "cursors_title": {
+      "message": "Kursorid"
+   },
+   "default_trail_text": {
+      "message": "Sinu kursorijälg"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Jälgi kursorit"
+   },
+   "direction_label": {
+      "message": "Suund"
+   },
+   "direction_reverse": {
+      "message": "Vastupidine"
+   },
+   "emoji_add": {
+      "message": "Lisa"
+   },
+   "emoji_cat_fun": {
+      "message": "Lõbus"
+   },
+   "emoji_cat_hearts": {
+      "message": "Südamed"
+   },
+   "emoji_cat_nature": {
+      "message": "Loodus"
+   },
+   "emoji_cat_smileys": {
+      "message": "Naerunäod"
+   },
+   "emoji_cat_symbols": {
+      "message": "Sümbolid"
+   },
+   "emoji_choose": {
+      "message": "Vali sümbolid"
+   },
+   "emoji_close_picker": {
+      "message": "Sulge valija"
+   },
+   "emoji_remove": {
+      "message": "Eemalda"
+   },
+   "extras_animation": {
+      "message": "Animatsioon"
+   },
+   "extras_burst_on_click": {
+      "message": "Plahvatus klõpsul"
+   },
+   "extras_click_burst": {
+      "message": "Klõpsuplahvatus"
+   },
+   "extras_clock_colors": {
+      "message": "Kella värvid"
+   },
+   "extras_date": {
+      "message": "Kuupäev"
+   },
+   "extras_easing": {
+      "message": "Pehmendus"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Nägu"
+   },
+   "extras_font_placeholder": {
+      "message": "Font"
+   },
+   "extras_hours": {
+      "message": "Tunnid"
+   },
+   "extras_minutes": {
+      "message": "Minutid"
+   },
+   "extras_options": {
+      "message": "Valikud"
+   },
+   "extras_pattern": {
+      "message": "Muster"
+   },
+   "extras_seconds": {
+      "message": "Sekundid"
+   },
+   "extras_symbols": {
+      "message": "Sümbolid"
+   },
+   "extras_text": {
+      "message": "Tekst"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Jälje tekst"
+   },
+   "extras_website_custom_images": {
+      "message": "Veebisaidi kohandatud pildid"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>lisatud lemmikutesse!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>eemaldatud lemmikutest!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Teave"
+   },
+   "footer_button_more": {
+      "message": "Rohkem jälgi"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "KKK"
+   },
+   "footer_rate_us_aria": {
+      "message": "Hinda meid"
+   },
+   "hint_settings": {
+      "message": "Halda"
+   },
+   "hint_size": {
+      "message": "Suurus"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "uus"
+   },
+   "newPacks_title": {
+      "message": "Uued jäljed"
+   },
+   "not_found_title": {
+      "message": "Ups, laiendusest ei leitud midagi"
+   },
+   "not_found_visit": {
+      "message": "külasta meie veebisaiti"
+   },
+   "notification_fallback": {
+      "message": "Teade"
+   },
+   "notifications_closeBtn": {
+      "message": "Sulge"
+   },
+   "pack_add_favorite": {
+      "message": "Lisa lemmikutesse"
+   },
+   "pack_applied": {
+      "message": "Kursorijälg rakendatud"
+   },
+   "pack_edit": {
+      "message": "Muuda"
+   },
+   "pack_link": {
+      "message": "Link"
+   },
+   "pack_remove": {
+      "message": "Eemalda"
+   },
+   "pack_remove_favorite": {
+      "message": "Eemalda lemmikutest"
+   },
+   "pack_selected": {
+      "message": "Jälg valitud"
+   },
+   "pack_swap": {
+      "message": "Vaheta"
+   },
+   "preview_adjust": {
+      "message": "Kohanda"
+   },
+   "preview_color": {
+      "message": "Värv"
+   },
+   "preview_direction": {
+      "message": "Suund"
+   },
+   "preview_move_mouse": {
+      "message": "Liiguta hiirt eelvaate jaoks"
+   },
+   "preview_no_sliders": {
+      "message": "Sellel jäljel pole liugureid. Kasuta all olevaid valikuid."
+   },
+   "preview_open_full": {
+      "message": "Ava täisleht"
+   },
+   "preview_reset_button": {
+      "message": "Lähtesta"
+   },
+   "preview_reset_message": {
+      "message": "Jälje seaded taastatud vaikimisi"
+   },
+   "preview_reset_title": {
+      "message": "Lähtesta"
+   },
+   "preview_select_trail": {
+      "message": "Vali jälg"
+   },
+   "preview_trail_fallback": {
+      "message": "Jälje eelvaade"
+   },
+   "review_prompt_body": {
+      "message": "Lühike arvustus Chrome Web Store’is aitab teistel laiendust leida - ja meil Cursorsi vahekaart ning uued jäljed kiiremini välja anda. Aitäh!"
+   },
+   "review_prompt_cta": {
+      "message": "Jäta arvustus"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Väike palve"
+   },
+   "review_prompt_later": {
+      "message": "Võib-olla hiljem"
+   },
+   "review_prompt_title": {
+      "message": "Kas Cursor Trails meeldib?"
+   },
+   "search": {
+      "message": "Otsi jälgi..."
+   },
+   "settings_accordions": {
+      "message": "Kogumite akordionid"
+   },
+   "settings_accordions_desc": {
+      "message": "Avatud/suletud kogumid Jäljed vahekaardil"
+   },
+   "settings_active_allowed": {
+      "message": "Aktiivne lubatud saitidel"
+   },
+   "settings_add": {
+      "message": "Lisa"
+   },
+   "settings_already_blocked": {
+      "message": "Juba blokeeritud · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blokeeri praegune · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Jäljed jäävad neil domeenidel välja isegi kui on lubatud."
+   },
+   "settings_blocked_sites": {
+      "message": "Blokeeritud saidid"
+   },
+   "settings_collection_fallback": {
+      "message": "Kogu"
+   },
+   "settings_cursor_trails": {
+      "message": "Kursorijäljed"
+   },
+   "settings_domain_aria": {
+      "message": "Blokeeritav domeen"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Üldine"
+   },
+   "settings_general_desc": {
+      "message": "Lülita kursorijäljed kõigil veebisaitidel korraga välja."
+   },
+   "settings_interface": {
+      "message": "Liides"
+   },
+   "settings_interface_desc": {
+      "message": "Lähtesta hüpikakna paigutus jälgi muutmata."
+   },
+   "settings_library": {
+      "message": "Teek"
+   },
+   "settings_library_desc": {
+      "message": "Otsi ja eemalda selles laienduses installitud jälgi."
+   },
+   "settings_links": {
+      "message": "Lingid"
+   },
+   "settings_links_desc": {
+      "message": "Otseteed hüpikaknast väljaspool."
+   },
+   "settings_my_trails": {
+      "message": "Minu jäljed"
+   },
+   "settings_my_trails_hint": {
+      "message": "Halda lemmikuid veebisaidil"
+   },
+   "settings_no_blocked": {
+      "message": "Blokeeritud saite pole veel."
+   },
+   "settings_no_installed": {
+      "message": "Ühtegi jälge pole installitud."
+   },
+   "settings_no_matching": {
+      "message": "Sobivaid jälgi pole."
+   },
+   "settings_off": {
+      "message": "väljas"
+   },
+   "settings_on": {
+      "message": "sees"
+   },
+   "settings_paused": {
+      "message": "Kõikjal peatatud"
+   },
+   "settings_preview_panels": {
+      "message": "Eelvaatepaneelid"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Laienda/ahenda olek eelvaateveerus"
+   },
+   "settings_rate_extension": {
+      "message": "Hinda laiendust"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store arvustused"
+   },
+   "settings_remove": {
+      "message": "Eemalda"
+   },
+   "settings_reset": {
+      "message": "Lähtesta"
+   },
+   "settings_search_library_aria": {
+      "message": "Otsi teegist"
+   },
+   "settings_search_trails": {
+      "message": "Otsi jälgi..."
+   },
+   "settings_subtitle": {
+      "message": "Üldised jäljed, blokeeritud saidid, teek ja paigutus."
+   },
+   "settings_title": {
+      "message": "Seaded"
+   },
+   "settings_trails_off": {
+      "message": "Lülita jäljed välja"
+   },
+   "settings_trails_on": {
+      "message": "Lülita jäljed sisse"
+   },
+   "settings_website": {
+      "message": "Veebisait"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Palun jaga:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Jaga $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Kestus"
+   },
+   "slider_effect_size": {
+      "message": "Efekti suurus"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji suurus"
+   },
+   "slider_follow_lag": {
+      "message": "Järgimisviivitus"
+   },
+   "slider_follow_rate": {
+      "message": "Järgimiskiirus"
+   },
+   "slider_image_size": {
+      "message": "Pildi suurus"
+   },
+   "slider_letter_gap": {
+      "message": "Tähevahe"
+   },
+   "slider_opacity": {
+      "message": "Läbipaistvus"
+   },
+   "slider_particles": {
+      "message": "Osakesed"
+   },
+   "slider_segments": {
+      "message": "Segmendid"
+   },
+   "slider_shapes": {
+      "message": "Kujundid"
+   },
+   "slider_speed": {
+      "message": "Kiirus"
+   },
+   "slider_step": {
+      "message": "Samm"
+   },
+   "slider_text_size": {
+      "message": "Teksti suurus"
+   },
+   "slider_trail_length": {
+      "message": "Jälje pikkus"
+   },
+   "slider_trail_size": {
+      "message": "Jälje suurus"
+   },
+   "special_collection": {
+      "message": "Eriline"
+   },
+   "tabs_about": {
+      "message": "Teave"
+   },
+   "tabs_cursors": {
+      "message": "Kursorid"
+   },
+   "tabs_settings": {
+      "message": "Seaded"
+   },
+   "tabs_trails": {
+      "message": "Jäljed"
+   },
+   "unsupported_trail_options": {
+      "message": "Sellel jäljel pole seadistatavaid valikuid"
+   }
+}

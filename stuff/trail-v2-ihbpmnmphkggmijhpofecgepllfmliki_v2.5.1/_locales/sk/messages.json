@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails pridáva hravé animované stopy k ukazovateľu - vyberte štýl, upravte ho a spríjemnite si prehliadanie webu. Ak sa vám rozšírenie páči, krátka recenzia v Chrome Web Store nám naozaj pomôže ďalej ho vylepšovať. Ďakujeme za podporu."
+   },
+   "about_cta_review": {
+      "message": "Napísať recenziu"
+   },
+   "about_cta_website": {
+      "message": "Navštíviť web"
+   },
+   "about_title": {
+      "message": "O aplikácii Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Upraviť"
+   },
+   "button_search": {
+      "message": "Hľadať"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Prepnúť stopy"
+   },
+   "clear_turned_off": {
+      "message": "Stopa kurzora je vypnutá."
+   },
+   "clear_turned_on": {
+      "message": "Stopa kurzora je zapnutá."
+   },
+   "color_add_aria": {
+      "message": "Pridať farbu"
+   },
+   "color_add_title": {
+      "message": "Pridať farbu"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Vlastná"
+   },
+   "color_gradient": {
+      "message": "Prechod"
+   },
+   "color_remove": {
+      "message": "Odstrániť"
+   },
+   "color_remove_aria": {
+      "message": "Odstrániť farbu"
+   },
+   "color_remove_title": {
+      "message": "Odstrániť poslednú farbu"
+   },
+   "color_trail_aria": {
+      "message": "Farba stopy"
+   },
+   "common_off": {
+      "message": "Vyp"
+   },
+   "common_on": {
+      "message": "Zap"
+   },
+   "cursors_badge": {
+      "message": "Vo vývoji"
+   },
+   "cursors_body": {
+      "message": "Vlastné kurzory sú na ceste. Táto karta je ešte vo vývoji. Chcete ju skôr? Zanechajte krátku recenziu v Chrome Web Store - naozaj nám to pomáha určovať priority a vydávať rýchlejšie."
+   },
+   "cursors_cta_review": {
+      "message": "Zanechajte recenziu a urýchlite vývoj"
+   },
+   "cursors_title": {
+      "message": "Kurzory"
+   },
+   "default_trail_text": {
+      "message": "Vaša stopa kurzora"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Sledovať kurzor"
+   },
+   "direction_label": {
+      "message": "Smer"
+   },
+   "direction_reverse": {
+      "message": "Obrátene"
+   },
+   "emoji_add": {
+      "message": "Pridať"
+   },
+   "emoji_cat_fun": {
+      "message": "Zábava"
+   },
+   "emoji_cat_hearts": {
+      "message": "Srdcia"
+   },
+   "emoji_cat_nature": {
+      "message": "Príroda"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smajlíky"
+   },
+   "emoji_cat_symbols": {
+      "message": "Symboly"
+   },
+   "emoji_choose": {
+      "message": "Vybrať symboly"
+   },
+   "emoji_close_picker": {
+      "message": "Zavrieť výber"
+   },
+   "emoji_remove": {
+      "message": "Odstrániť"
+   },
+   "extras_animation": {
+      "message": "Animácia"
+   },
+   "extras_burst_on_click": {
+      "message": "Výbuch pri kliknutí"
+   },
+   "extras_click_burst": {
+      "message": "Výbuch pri kliknutí"
+   },
+   "extras_clock_colors": {
+      "message": "Farby hodín"
+   },
+   "extras_date": {
+      "message": "Dátum"
+   },
+   "extras_easing": {
+      "message": "Vyhladenie"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Tvár"
+   },
+   "extras_font_placeholder": {
+      "message": "Rodina písma"
+   },
+   "extras_hours": {
+      "message": "Hodiny"
+   },
+   "extras_minutes": {
+      "message": "Minúty"
+   },
+   "extras_options": {
+      "message": "Možnosti"
+   },
+   "extras_pattern": {
+      "message": "Vzor"
+   },
+   "extras_seconds": {
+      "message": "Sekundy"
+   },
+   "extras_symbols": {
+      "message": "Symboly"
+   },
+   "extras_text": {
+      "message": "Text"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Text stopy"
+   },
+   "extras_website_custom_images": {
+      "message": "Vlastné obrázky z webu"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>pridané do obľúbených!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>odstránené z obľúbených!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "O aplikácii"
+   },
+   "footer_button_more": {
+      "message": "Ďalšie stopy"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "FAQ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Ohodnotiť"
+   },
+   "hint_settings": {
+      "message": "Spravovať"
+   },
+   "hint_size": {
+      "message": "Veľkosť"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "nové"
+   },
+   "newPacks_title": {
+      "message": "Nové stopy"
+   },
+   "not_found_title": {
+      "message": "Ups, v rozšírení nič nenájdené"
+   },
+   "not_found_visit": {
+      "message": "navštívte náš web"
+   },
+   "notification_fallback": {
+      "message": "Oznámenie"
+   },
+   "notifications_closeBtn": {
+      "message": "Zavrieť"
+   },
+   "pack_add_favorite": {
+      "message": "Pridať do obľúbených"
+   },
+   "pack_applied": {
+      "message": "Stopa kurzora použitá"
+   },
+   "pack_edit": {
+      "message": "Upraviť"
+   },
+   "pack_link": {
+      "message": "Odkaz"
+   },
+   "pack_remove": {
+      "message": "Odstrániť"
+   },
+   "pack_remove_favorite": {
+      "message": "Odstrániť z obľúbených"
+   },
+   "pack_selected": {
+      "message": "Stopa vybratá"
+   },
+   "pack_swap": {
+      "message": "Vymeniť"
+   },
+   "preview_adjust": {
+      "message": "Upraviť"
+   },
+   "preview_color": {
+      "message": "Farba"
+   },
+   "preview_direction": {
+      "message": "Smer"
+   },
+   "preview_move_mouse": {
+      "message": "Pohybujte myšou pre náhľad"
+   },
+   "preview_no_sliders": {
+      "message": "Pri tejto stope nie sú posuvníky. Použite možnosti nižšie."
+   },
+   "preview_open_full": {
+      "message": "Otvoriť celú stránku"
+   },
+   "preview_reset_button": {
+      "message": "Obnoviť"
+   },
+   "preview_reset_message": {
+      "message": "Nastavenia stopy obnovené na predvolené"
+   },
+   "preview_reset_title": {
+      "message": "Obnoviť"
+   },
+   "preview_select_trail": {
+      "message": "Vyberte stopu"
+   },
+   "preview_trail_fallback": {
+      "message": "Náhľad stopy"
+   },
+   "review_prompt_body": {
+      "message": "Krátka recenzia v Chrome Web Store pomáha ostatným nájsť rozšírenie - a nám rýchlejšie vydať kartu Cursors a nové stopy. Ďakujeme!"
+   },
+   "review_prompt_cta": {
+      "message": "Zanechať recenziu"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Malá prosba"
+   },
+   "review_prompt_later": {
+      "message": "Možno neskôr"
+   },
+   "review_prompt_title": {
+      "message": "Páči sa vám Cursor Trails?"
+   },
+   "search": {
+      "message": "Hľadať stopy..."
+   },
+   "settings_accordions": {
+      "message": "Akordióny kolekcií"
+   },
+   "settings_accordions_desc": {
+      "message": "Otvorené/zatvorené kolekcie na záložke Stopy"
+   },
+   "settings_active_allowed": {
+      "message": "Aktívne na povolených stránkach"
+   },
+   "settings_add": {
+      "message": "Pridať"
+   },
+   "settings_already_blocked": {
+      "message": "Už blokované · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Blokovať aktuálnu · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Stopy zostanú vypnuté na týchto doménach aj pri zapnutí."
+   },
+   "settings_blocked_sites": {
+      "message": "Blokované stránky"
+   },
+   "settings_collection_fallback": {
+      "message": "Kolekcia"
+   },
+   "settings_cursor_trails": {
+      "message": "Stopy kurzora"
+   },
+   "settings_domain_aria": {
+      "message": "Doména na zablokovanie"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Všeobecné"
+   },
+   "settings_general_desc": {
+      "message": "Vypnúť stopy kurzora na všetkých stránkach naraz."
+   },
+   "settings_interface": {
+      "message": "Rozhranie"
+   },
+   "settings_interface_desc": {
+      "message": "Obnoviť rozloženie vyskakovacieho okna bez zmeny stôp."
+   },
+   "settings_library": {
+      "message": "Knižnica"
+   },
+   "settings_library_desc": {
+      "message": "Vyhľadať a odstrániť nainštalované stopy z tohto rozšírenia."
+   },
+   "settings_links": {
+      "message": "Odkazy"
+   },
+   "settings_links_desc": {
+      "message": "Skratky mimo vyskakovacieho okna."
+   },
+   "settings_my_trails": {
+      "message": "Moje stopy"
+   },
+   "settings_my_trails_hint": {
+      "message": "Spravovať obľúbené na webe"
+   },
+   "settings_no_blocked": {
+      "message": "Zatiaľ žiadne blokované stránky."
+   },
+   "settings_no_installed": {
+      "message": "Žiadne nainštalované stopy."
+   },
+   "settings_no_matching": {
+      "message": "Žiadne zodpovedajúce stopy."
+   },
+   "settings_off": {
+      "message": "vyp"
+   },
+   "settings_on": {
+      "message": "zap"
+   },
+   "settings_paused": {
+      "message": "Pozastavené všade"
+   },
+   "settings_preview_panels": {
+      "message": "Panely náhľadu"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Stav rozbalenia/zbalenia v stĺpci náhľadu"
+   },
+   "settings_rate_extension": {
+      "message": "Ohodnotiť rozšírenie"
+   },
+   "settings_rate_hint": {
+      "message": "Recenzie Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Odstrániť"
+   },
+   "settings_reset": {
+      "message": "Obnoviť"
+   },
+   "settings_search_library_aria": {
+      "message": "Hľadať v knižnici"
+   },
+   "settings_search_trails": {
+      "message": "Hľadať stopy..."
+   },
+   "settings_subtitle": {
+      "message": "Globálne stopy, blokované stránky, knižnica a rozloženie."
+   },
+   "settings_title": {
+      "message": "Nastavenia"
+   },
+   "settings_trails_off": {
+      "message": "Vypnúť stopy"
+   },
+   "settings_trails_on": {
+      "message": "Zapnúť stopy"
+   },
+   "settings_website": {
+      "message": "Web"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Zdieľajte prosím:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Zdieľať na $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Trvanie"
+   },
+   "slider_effect_size": {
+      "message": "Veľkosť efektu"
+   },
+   "slider_emoji_size": {
+      "message": "Veľkosť emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Oneskorenie sledovania"
+   },
+   "slider_follow_rate": {
+      "message": "Rýchlosť sledovania"
+   },
+   "slider_image_size": {
+      "message": "Veľkosť obrázka"
+   },
+   "slider_letter_gap": {
+      "message": "Medzera medzi písmenami"
+   },
+   "slider_opacity": {
+      "message": "Priehľadnosť"
+   },
+   "slider_particles": {
+      "message": "Častice"
+   },
+   "slider_segments": {
+      "message": "Segmenty"
+   },
+   "slider_shapes": {
+      "message": "Tvary"
+   },
+   "slider_speed": {
+      "message": "Rýchlosť"
+   },
+   "slider_step": {
+      "message": "Krok"
+   },
+   "slider_text_size": {
+      "message": "Veľkosť textu"
+   },
+   "slider_trail_length": {
+      "message": "Dĺžka stopy"
+   },
+   "slider_trail_size": {
+      "message": "Veľkosť stopy"
+   },
+   "special_collection": {
+      "message": "Špeciálne"
+   },
+   "tabs_about": {
+      "message": "O aplikácii"
+   },
+   "tabs_cursors": {
+      "message": "Kurzory"
+   },
+   "tabs_settings": {
+      "message": "Nastavenia"
+   },
+   "tabs_trails": {
+      "message": "Stopy"
+   },
+   "unsupported_trail_options": {
+      "message": "Táto stopa nemá nastaviteľné možnosti"
+   }
+}

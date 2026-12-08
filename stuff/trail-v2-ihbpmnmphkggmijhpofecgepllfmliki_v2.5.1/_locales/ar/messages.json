@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "يضيف Cursor Trails مسارات متحركة مرحة لمؤشرك - اختر أسلوبًا، وعدّله، واجعل التصفح أكثر متعة. إذا أعجبك الامتداد، فمراجعة قصيرة على Chrome Web Store تساعدنا حقًا على مواصلة التحسين. شكرًا لدعمك."
+   },
+   "about_cta_review": {
+      "message": "اترك مراجعة"
+   },
+   "about_cta_website": {
+      "message": "زيارة الموقع"
+   },
+   "about_title": {
+      "message": "حول Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "تحرير"
+   },
+   "button_search": {
+      "message": "بحث"
+   },
+   "clear_info_title": {
+      "message": "معلومات"
+   },
+   "clear_toggle_aria": {
+      "message": "تبديل المسارات"
+   },
+   "clear_turned_off": {
+      "message": "مسار المؤشر متوقف."
+   },
+   "clear_turned_on": {
+      "message": "مسار المؤشر يعمل."
+   },
+   "color_add_aria": {
+      "message": "إضافة لون"
+   },
+   "color_add_title": {
+      "message": "إضافة لون"
+   },
+   "color_auto": {
+      "message": "تلقائي"
+   },
+   "color_custom": {
+      "message": "مخصص"
+   },
+   "color_gradient": {
+      "message": "تدرج"
+   },
+   "color_remove": {
+      "message": "إزالة"
+   },
+   "color_remove_aria": {
+      "message": "إزالة اللون"
+   },
+   "color_remove_title": {
+      "message": "إزالة آخر لون"
+   },
+   "color_trail_aria": {
+      "message": "لون المسار"
+   },
+   "common_off": {
+      "message": "إيقاف"
+   },
+   "common_on": {
+      "message": "تشغيل"
+   },
+   "cursors_badge": {
+      "message": "قيد التطوير"
+   },
+   "cursors_body": {
+      "message": "المؤشرات المخصصة في الطريق. لا تزال علامة التبويب هذه قيد التطوير. تريدها أسرع؟ اترك مراجعة قصيرة على متجر Chrome الإلكتروني - فهذا يساعدنا كثيرًا على تحديد الأولويات والإطلاق بسرعة أكبر."
+   },
+   "cursors_cta_review": {
+      "message": "اترك مراجعة لتسريع الأمر"
+   },
+   "cursors_title": {
+      "message": "المؤشرات"
+   },
+   "default_trail_text": {
+      "message": "مسار مؤشرك"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "اتبع المؤشر"
+   },
+   "direction_label": {
+      "message": "الاتجاه"
+   },
+   "direction_reverse": {
+      "message": "عكسي"
+   },
+   "emoji_add": {
+      "message": "إضافة"
+   },
+   "emoji_cat_fun": {
+      "message": "مرح"
+   },
+   "emoji_cat_hearts": {
+      "message": "قلوب"
+   },
+   "emoji_cat_nature": {
+      "message": "طبيعة"
+   },
+   "emoji_cat_smileys": {
+      "message": "وجوه ضاحكة"
+   },
+   "emoji_cat_symbols": {
+      "message": "رموز"
+   },
+   "emoji_choose": {
+      "message": "اختر الرموز"
+   },
+   "emoji_close_picker": {
+      "message": "إغلاق المنتقي"
+   },
+   "emoji_remove": {
+      "message": "إزالة"
+   },
+   "extras_animation": {
+      "message": "حركة"
+   },
+   "extras_burst_on_click": {
+      "message": "انفجار عند النقر"
+   },
+   "extras_click_burst": {
+      "message": "انفجار عند النقر"
+   },
+   "extras_clock_colors": {
+      "message": "ألوان الساعة"
+   },
+   "extras_date": {
+      "message": "التاريخ"
+   },
+   "extras_easing": {
+      "message": "تخفيف"
+   },
+   "extras_emoji": {
+      "message": "إيموجي"
+   },
+   "extras_face": {
+      "message": "الوجه"
+   },
+   "extras_font_placeholder": {
+      "message": "عائلة الخط"
+   },
+   "extras_hours": {
+      "message": "ساعات"
+   },
+   "extras_minutes": {
+      "message": "دقائق"
+   },
+   "extras_options": {
+      "message": "خيارات"
+   },
+   "extras_pattern": {
+      "message": "نمط"
+   },
+   "extras_seconds": {
+      "message": "ثوانٍ"
+   },
+   "extras_symbols": {
+      "message": "رموز"
+   },
+   "extras_text": {
+      "message": "نص"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "نص المسار"
+   },
+   "extras_website_custom_images": {
+      "message": "صور مخصصة من الموقع"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>أُضيف إلى المفضلة!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>أُزيل من المفضلة!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "حول"
+   },
+   "footer_button_more": {
+      "message": "مزيد من المسارات"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "الأسئلة الشائعة"
+   },
+   "footer_rate_us_aria": {
+      "message": "قيّمنا"
+   },
+   "hint_settings": {
+      "message": "إدارة"
+   },
+   "hint_size": {
+      "message": "الحجم"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "جديد"
+   },
+   "newPacks_title": {
+      "message": "مسارات جديدة"
+   },
+   "not_found_title": {
+      "message": "عذرًا، لم يُعثر على شيء في الامتداد"
+   },
+   "not_found_visit": {
+      "message": "زر موقعنا"
+   },
+   "notification_fallback": {
+      "message": "إشعار"
+   },
+   "notifications_closeBtn": {
+      "message": "إغلاق"
+   },
+   "pack_add_favorite": {
+      "message": "إضافة إلى المفضلة"
+   },
+   "pack_applied": {
+      "message": "تم تطبيق مسار مؤشر"
+   },
+   "pack_edit": {
+      "message": "تحرير"
+   },
+   "pack_link": {
+      "message": "رابط"
+   },
+   "pack_remove": {
+      "message": "إزالة"
+   },
+   "pack_remove_favorite": {
+      "message": "إزالة من المفضلة"
+   },
+   "pack_selected": {
+      "message": "تم اختيار المسار"
+   },
+   "pack_swap": {
+      "message": "تبديل"
+   },
+   "preview_adjust": {
+      "message": "ضبط"
+   },
+   "preview_color": {
+      "message": "اللون"
+   },
+   "preview_direction": {
+      "message": "الاتجاه"
+   },
+   "preview_move_mouse": {
+      "message": "حرّك الماوس للمعاينة"
+   },
+   "preview_no_sliders": {
+      "message": "لا توجد منزلقات لهذا المسار. استخدم الخيارات أدناه."
+   },
+   "preview_open_full": {
+      "message": "فتح الصفحة كاملة"
+   },
+   "preview_reset_button": {
+      "message": "إعادة ضبط"
+   },
+   "preview_reset_message": {
+      "message": "أُعيدت إعدادات المسار إلى الافتراضي"
+   },
+   "preview_reset_title": {
+      "message": "إعادة ضبط"
+   },
+   "preview_select_trail": {
+      "message": "اختر مسارًا"
+   },
+   "preview_trail_fallback": {
+      "message": "معاينة المسار"
+   },
+   "review_prompt_body": {
+      "message": "مراجعة قصيرة على متجر Chrome تساعد الآخرين في العثور على الإضافة - وتساعدنا على إطلاق علامة Cursors والمسارات الجديدة بسرعة أكبر. شكرًا!"
+   },
+   "review_prompt_cta": {
+      "message": "اترك مراجعة"
+   },
+   "review_prompt_eyebrow": {
+      "message": "طلب بسيط"
+   },
+   "review_prompt_later": {
+      "message": "ربما لاحقًا"
+   },
+   "review_prompt_title": {
+      "message": "هل تستمتع بـ Cursor Trails؟"
+   },
+   "search": {
+      "message": "ابحث عن المسارات..."
+   },
+   "settings_accordions": {
+      "message": "أكورديون المجموعات"
+   },
+   "settings_accordions_desc": {
+      "message": "المجموعات المفتوحة/المغلقة في تبويب المسارات"
+   },
+   "settings_active_allowed": {
+      "message": "نشط على المواقع المسموحة"
+   },
+   "settings_add": {
+      "message": "إضافة"
+   },
+   "settings_already_blocked": {
+      "message": "محظور بالفعل · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "حظر الحالي · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "تبقى المسارات متوقفة على هذه النطاقات حتى عند التفعيل."
+   },
+   "settings_blocked_sites": {
+      "message": "المواقع المحظورة"
+   },
+   "settings_collection_fallback": {
+      "message": "المجموعة"
+   },
+   "settings_cursor_trails": {
+      "message": "مسارات المؤشر"
+   },
+   "settings_domain_aria": {
+      "message": "النطاق المراد حظره"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "عام"
+   },
+   "settings_general_desc": {
+      "message": "إيقاف مسارات المؤشر لكل المواقع دفعة واحدة."
+   },
+   "settings_interface": {
+      "message": "الواجهة"
+   },
+   "settings_interface_desc": {
+      "message": "إعادة ضبط تخطيط النافذة المنبثقة دون تغيير مساراتك."
+   },
+   "settings_library": {
+      "message": "المكتبة"
+   },
+   "settings_library_desc": {
+      "message": "ابحث عن المسارات المثبتة وأزلها من هذا الامتداد."
+   },
+   "settings_links": {
+      "message": "روابط"
+   },
+   "settings_links_desc": {
+      "message": "اختصارات خارج النافذة المنبثقة."
+   },
+   "settings_my_trails": {
+      "message": "مساراتي"
+   },
+   "settings_my_trails_hint": {
+      "message": "إدارة المفضلة على الموقع"
+   },
+   "settings_no_blocked": {
+      "message": "لا توجد مواقع محظورة بعد."
+   },
+   "settings_no_installed": {
+      "message": "لا توجد مسارات مثبتة."
+   },
+   "settings_no_matching": {
+      "message": "لا توجد مسارات مطابقة."
+   },
+   "settings_off": {
+      "message": "إيقاف"
+   },
+   "settings_on": {
+      "message": "تشغيل"
+   },
+   "settings_paused": {
+      "message": "متوقف مؤقتًا في كل مكان"
+   },
+   "settings_preview_panels": {
+      "message": "لوحات المعاينة"
+   },
+   "settings_preview_panels_desc": {
+      "message": "حالة التوسيع/الطي في عمود المعاينة"
+   },
+   "settings_rate_extension": {
+      "message": "تقييم الامتداد"
+   },
+   "settings_rate_hint": {
+      "message": "مراجعات Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "إزالة"
+   },
+   "settings_reset": {
+      "message": "إعادة ضبط"
+   },
+   "settings_search_library_aria": {
+      "message": "البحث في المكتبة"
+   },
+   "settings_search_trails": {
+      "message": "ابحث عن المسارات..."
+   },
+   "settings_subtitle": {
+      "message": "المسارات العامة، والمواقع المحظورة، والمكتبة، والتخطيط."
+   },
+   "settings_title": {
+      "message": "الإعدادات"
+   },
+   "settings_trails_off": {
+      "message": "إيقاف المسارات"
+   },
+   "settings_trails_on": {
+      "message": "تشغيل المسارات"
+   },
+   "settings_website": {
+      "message": "الموقع"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "يرجى المشاركة:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "شارك على $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "المدة"
+   },
+   "slider_effect_size": {
+      "message": "حجم التأثير"
+   },
+   "slider_emoji_size": {
+      "message": "حجم الإيموجي"
+   },
+   "slider_follow_lag": {
+      "message": "تأخر المتابعة"
+   },
+   "slider_follow_rate": {
+      "message": "معدل المتابعة"
+   },
+   "slider_image_size": {
+      "message": "حجم الصورة"
+   },
+   "slider_letter_gap": {
+      "message": "تباعد الحروف"
+   },
+   "slider_opacity": {
+      "message": "الشفافية"
+   },
+   "slider_particles": {
+      "message": "جسيمات"
+   },
+   "slider_segments": {
+      "message": "قطاعات"
+   },
+   "slider_shapes": {
+      "message": "أشكال"
+   },
+   "slider_speed": {
+      "message": "السرعة"
+   },
+   "slider_step": {
+      "message": "خطوة"
+   },
+   "slider_text_size": {
+      "message": "حجم النص"
+   },
+   "slider_trail_length": {
+      "message": "طول المسار"
+   },
+   "slider_trail_size": {
+      "message": "حجم المسار"
+   },
+   "special_collection": {
+      "message": "خاص"
+   },
+   "tabs_about": {
+      "message": "حول"
+   },
+   "tabs_cursors": {
+      "message": "المؤشرات"
+   },
+   "tabs_settings": {
+      "message": "الإعدادات"
+   },
+   "tabs_trails": {
+      "message": "المسارات"
+   },
+   "unsupported_trail_options": {
+      "message": "لا توجد خيارات قابلة للتكوين لهذا المسار"
+   }
+}

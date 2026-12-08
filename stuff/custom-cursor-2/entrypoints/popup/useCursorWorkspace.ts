@@ -1,0 +1,140 @@
+import { errorMessage } from '../../lib/cursor-types.ts';
+import type { CursorCollections, CursorPack, CursorStorage, CursorStorageChanges, StatusMessage } from '../../lib/cursor-types.ts';
+import { browser } from 'wxt/browser';
+import { useEffect, useRef, useState } from 'react';
+import { scalePack, syncSiteCollections } from '../../lib/library.js';
+import { DEFAULT_EFFECT } from '../../lib/effect-catalog.ts';
+import { useSliderWrites } from './useSliderWrites.ts';
+
+type StorageChanges = Parameters<Parameters<typeof storage.onChanged.addListener>[0]>[0];
+
+
+const storage = browser.storage.local;
+
+export function useCursorWorkspace() {
+  const [collections, setCollections] = useState<CursorCollections>({});
+  const [selected, setSelected] = useState<CursorPack | null>(null);
+  const [size, setSize] = useState(32);
+  const [effects, setEffects] = useState(true);
+  const [opacity, setOpacity] = useState(100);
+  const [effectSize, setEffectSize] = useState(50);
+  const [clickBurst, setClickBurst] = useState(false);
+  const [selectedEffect, setSelectedEffect] = useState(DEFAULT_EFFECT);
+  const [selectedMotion, setSelectedMotion] = useState('');
+  const [status, setStatus] = useState<StatusMessage>({});
+  const [ready, setReady] = useState(false);
+  const request = useRef(0);
+  const pendingPack = useRef<CursorPack | null>(null);
+  const { sliderEvents, hasPendingSlider, cancelSlider } = useSliderWrites(showError);
+
+  useEffect(() => {
+    let active = true;
+    const changed = new Set();
+    function onChange(rawChanges: StorageChanges) {
+      const changes = rawChanges as CursorStorageChanges;
+      for (const key of Object.keys(changes)) changed.add(key);
+      if (changes.collection) setCollections(changes.collection.newValue ?? {});
+      if (changes.selected) setSelected(changes.selected.newValue ?? null);
+      if (changes.size && !hasPendingSlider('size')) setSize(Number(changes.size.newValue) || 32);
+      if (changes.effects) setEffects(changes.effects.newValue ?? true);
+      if (changes.effectOpacity && !hasPendingSlider('effectOpacity')) setOpacity(changes.effectOpacity.newValue ?? 100);
+      if (changes.effectSize && !hasPendingSlider('effectSize')) setEffectSize(changes.effectSize.newValue ?? 50);
+      if (changes.selectedMotion) setSelectedMotion(changes.selectedMotion.newValue ?? '');
+      if (changes.selectedEffect) setSelectedEffect(changes.selectedEffect.newValue ?? DEFAULT_EFFECT);
+      if (changes.clickBurst) setClickBurst(changes.clickBurst.newValue ?? false);
+    }
+    storage.onChanged.addListener(onChange);
+    storage.get(['collection', 'selected', 'size', 'effects', 'effectOpacity', 'effectSize', 'clickBurst', 'selectedEffect', 'selectedMotion']).then(values => {
+      if (!active) return;
+      const saved = values as Partial<CursorStorage>;
+      if (!changed.has('collection')) setCollections(saved.collection ?? {});
+      if (!changed.has('selected')) setSelected(saved.selected ?? null);
+      if (!changed.has('size')) setSize(Number(saved.size) || 32);
+      if (!changed.has('effects')) setEffects(saved.effects ?? true);
+      if (!changed.has('effectOpacity')) setOpacity(saved.effectOpacity ?? 100);
+      if (!changed.has('effectSize')) setEffectSize(saved.effectSize ?? 50);
+      if (!changed.has('selectedMotion')) setSelectedMotion(saved.selectedMotion ?? '');
+      if (!changed.has('selectedEffect')) setSelectedEffect(saved.selectedEffect ?? DEFAULT_EFFECT);
+      if (!changed.has('clickBurst')) setClickBurst(saved.clickBurst ?? false);
+    }).then(syncSiteCollections).catch(error => {
+      if (active) setStatus({ text: 'Could not load cursors: ' + errorMessage(error), type: 'error' });
+    }).finally(() => { if (active) setReady(true); });
+    return () => { active = false; storage.onChanged.removeListener(onChange); };
+  }, []);
+
+  async function apply(pack: CursorPack, pixels: number) {
+    const current = ++request.current;
+    pendingPack.current = pack;
+    try {
+      const source = Object.values(collections).flatMap(group => group.items ?? []).find(item => item.id === pack.id) ?? pack;
+      const resized = await scalePack(source, pixels);
+      if (current !== request.current) return;
+      await storage.set({ selected: resized, size: pixels });
+      if (current === request.current) setStatus({ text: 'Applied "' + pack.name + '"', type: 'success' });
+    } catch (error) {
+      if (current === request.current) showError(error);
+    } finally {
+      if (current === request.current) pendingPack.current = null;
+    }
+  }
+
+  function showError(error: unknown) {
+    setStatus({ text: errorMessage(error), type: 'error' });
+  }
+
+  function resetCursor() {
+    request.current++;
+    pendingPack.current = null;
+    cancelSlider('size');
+    storage.remove('selected').then(() => setStatus({ text: 'Default cursor restored' })).catch(showError);
+  }
+
+  function saveCursorSize(pixels: number) {
+    const pack = pendingPack.current ?? selected;
+    return pack ? apply(pack, pixels) : storage.set({ size: pixels });
+  }
+
+  function toggleEffects(enabled: boolean) {
+    setEffects(enabled);
+    storage.set({ effects: enabled }).catch(error => {
+      setEffects(!enabled);
+      showError(error);
+    });
+  }
+
+  function selectCursor(pack: CursorPack) {
+    cancelSlider('size');
+    void apply(pack, size);
+  }
+
+  function toggleClickBurst(value: boolean) {
+    setClickBurst(value);
+    storage.set({ clickBurst: value }).catch(showError);
+  }
+
+  function selectEffect(id: string) {
+    const values: Pick<CursorStorage, 'selectedEffect'> & Partial<Pick<CursorStorage, 'effects'>> = id === DEFAULT_EFFECT ? { selectedEffect: id } : { selectedEffect: id, effects: true };
+    storage.set(values).catch(showError);
+  }
+
+  function selectMotion(id: string) {
+    storage.set({ selectedMotion: id, effects: true }).catch(showError);
+  }
+
+  function resetEffectSettings() {
+    cancelSlider('effectOpacity');
+    cancelSlider('effectSize');
+    storage.set({ selectedEffect: DEFAULT_EFFECT, selectedMotion: '', effectOpacity: 100, effectSize: 50, clickBurst: false })
+      .catch(showError);
+  }
+
+  return {
+    collections, selected, size, effects, opacity, effectSize, clickBurst, selectedEffect, selectedMotion, ready, status,
+    sliders: {
+      size: sliderEvents('size', setSize, saveCursorSize),
+      opacity: sliderEvents('effectOpacity', setOpacity, value => storage.set({ effectOpacity: value })),
+      effectSize: sliderEvents('effectSize', setEffectSize, value => storage.set({ effectSize: value })),
+    },
+    selectCursor, selectEffect, selectMotion, resetEffectSettings, resetCursor, toggleEffects, toggleClickBurst, showError,
+  };
+}

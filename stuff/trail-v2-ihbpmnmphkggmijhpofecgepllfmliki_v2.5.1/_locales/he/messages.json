@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails מוסיף מסלולים מונפשים ושובבים לסמן - בחרו סגנון, כוונו אותו והפכו את הגלישה לקצת יותר כיפית. אם אתם נהנים מהתוסף, ביקורת קצרה ב-Chrome Web Store באמת עוזרת לנו להמשיך לשפר. תודה על התמיכה."
+   },
+   "about_cta_review": {
+      "message": "השאירו ביקורת"
+   },
+   "about_cta_website": {
+      "message": "בקרו באתר"
+   },
+   "about_title": {
+      "message": "אודות Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "עריכה"
+   },
+   "button_search": {
+      "message": "חיפוש"
+   },
+   "clear_info_title": {
+      "message": "מידע"
+   },
+   "clear_toggle_aria": {
+      "message": "החלפת מסלולים"
+   },
+   "clear_turned_off": {
+      "message": "מסלול הסמן כבוי."
+   },
+   "clear_turned_on": {
+      "message": "מסלול הסמן פעיל."
+   },
+   "color_add_aria": {
+      "message": "הוספת צבע"
+   },
+   "color_add_title": {
+      "message": "הוספת צבע"
+   },
+   "color_auto": {
+      "message": "אוטומטי"
+   },
+   "color_custom": {
+      "message": "מותאם"
+   },
+   "color_gradient": {
+      "message": "גרדיאנט"
+   },
+   "color_remove": {
+      "message": "הסרה"
+   },
+   "color_remove_aria": {
+      "message": "הסרת צבע"
+   },
+   "color_remove_title": {
+      "message": "הסרת הצבע האחרון"
+   },
+   "color_trail_aria": {
+      "message": "צבע מסלול"
+   },
+   "common_off": {
+      "message": "כבוי"
+   },
+   "common_on": {
+      "message": "פעיל"
+   },
+   "cursors_badge": {
+      "message": "בפיתוח"
+   },
+   "cursors_body": {
+      "message": "סמנים מותאמים בדרך. הלשונית הזו עדיין בפיתוח. רוצים אותה מוקדם יותר? השאירו ביקורת קצרה ב-Chrome Web Store - זה ממש עוזר לנו לתעדף ולשחרר מהר יותר."
+   },
+   "cursors_cta_review": {
+      "message": "השאירו ביקורת כדי להאיץ"
+   },
+   "cursors_title": {
+      "message": "סמנים"
+   },
+   "default_trail_text": {
+      "message": "מסלול הסמן שלך"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "עקוב אחר הסמן"
+   },
+   "direction_label": {
+      "message": "כיוון"
+   },
+   "direction_reverse": {
+      "message": "הפוך"
+   },
+   "emoji_add": {
+      "message": "הוספה"
+   },
+   "emoji_cat_fun": {
+      "message": "כיף"
+   },
+   "emoji_cat_hearts": {
+      "message": "לבבות"
+   },
+   "emoji_cat_nature": {
+      "message": "טבע"
+   },
+   "emoji_cat_smileys": {
+      "message": "סמיילים"
+   },
+   "emoji_cat_symbols": {
+      "message": "סמלים"
+   },
+   "emoji_choose": {
+      "message": "בחרו סמלים"
+   },
+   "emoji_close_picker": {
+      "message": "סגירת הבוחר"
+   },
+   "emoji_remove": {
+      "message": "הסרה"
+   },
+   "extras_animation": {
+      "message": "אנימציה"
+   },
+   "extras_burst_on_click": {
+      "message": "פיצוץ בלחיצה"
+   },
+   "extras_click_burst": {
+      "message": "פיצוץ בלחיצה"
+   },
+   "extras_clock_colors": {
+      "message": "צבעי שעון"
+   },
+   "extras_date": {
+      "message": "תאריך"
+   },
+   "extras_easing": {
+      "message": "החלקה"
+   },
+   "extras_emoji": {
+      "message": "אימוג'י"
+   },
+   "extras_face": {
+      "message": "פנים"
+   },
+   "extras_font_placeholder": {
+      "message": "משפחת גופן"
+   },
+   "extras_hours": {
+      "message": "שעות"
+   },
+   "extras_minutes": {
+      "message": "דקות"
+   },
+   "extras_options": {
+      "message": "אפשרויות"
+   },
+   "extras_pattern": {
+      "message": "דפוס"
+   },
+   "extras_seconds": {
+      "message": "שניות"
+   },
+   "extras_symbols": {
+      "message": "סמלים"
+   },
+   "extras_text": {
+      "message": "טקסט"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "טקסט מסלול"
+   },
+   "extras_website_custom_images": {
+      "message": "תמונות מותאמות מהאתר"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>נוסף למועדפים!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>הוסר מהמועדפים!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "אודות"
+   },
+   "footer_button_more": {
+      "message": "עוד מסלולים"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "שאלות נפוצות"
+   },
+   "footer_rate_us_aria": {
+      "message": "דרגו אותנו"
+   },
+   "hint_settings": {
+      "message": "ניהול"
+   },
+   "hint_size": {
+      "message": "גודל"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "חדש"
+   },
+   "newPacks_title": {
+      "message": "מסלולים חדשים"
+   },
+   "not_found_title": {
+      "message": "אופס, לא נמצא כלום בתוסף"
+   },
+   "not_found_visit": {
+      "message": "בקרו באתר שלנו"
+   },
+   "notification_fallback": {
+      "message": "התראה"
+   },
+   "notifications_closeBtn": {
+      "message": "סגירה"
+   },
+   "pack_add_favorite": {
+      "message": "הוספה למועדפים"
+   },
+   "pack_applied": {
+      "message": "הוחל מסלול סמן"
+   },
+   "pack_edit": {
+      "message": "עריכה"
+   },
+   "pack_link": {
+      "message": "קישור"
+   },
+   "pack_remove": {
+      "message": "הסרה"
+   },
+   "pack_remove_favorite": {
+      "message": "הסרה מהמועדפים"
+   },
+   "pack_selected": {
+      "message": "נבחר מסלול"
+   },
+   "pack_swap": {
+      "message": "החלפה"
+   },
+   "preview_adjust": {
+      "message": "כיוון"
+   },
+   "preview_color": {
+      "message": "צבע"
+   },
+   "preview_direction": {
+      "message": "כיוון"
+   },
+   "preview_move_mouse": {
+      "message": "הזיזו את העכבר לתצוגה מקדימה"
+   },
+   "preview_no_sliders": {
+      "message": "אין מחוונים למסלול זה. השתמשו באפשרויות למטה."
+   },
+   "preview_open_full": {
+      "message": "פתחו דף מלא"
+   },
+   "preview_reset_button": {
+      "message": "איפוס"
+   },
+   "preview_reset_message": {
+      "message": "הגדרות המסלול שוחזרו לברירת המחדל"
+   },
+   "preview_reset_title": {
+      "message": "איפוס"
+   },
+   "preview_select_trail": {
+      "message": "בחרו מסלול"
+   },
+   "preview_trail_fallback": {
+      "message": "תצוגה מקדימה של מסלול"
+   },
+   "review_prompt_body": {
+      "message": "ביקורת קצרה ב-Chrome Web Store עוזרת לאחרים למצוא את התוסף - ועוזרת לנו לשחרר מהר יותר את לשונית Cursors ומסלולים חדשים. תודה!"
+   },
+   "review_prompt_cta": {
+      "message": "השאירו ביקורת"
+   },
+   "review_prompt_eyebrow": {
+      "message": "בקשה קטנה"
+   },
+   "review_prompt_later": {
+      "message": "אולי אחר כך"
+   },
+   "review_prompt_title": {
+      "message": "נהנים מ-Cursor Trails?"
+   },
+   "search": {
+      "message": "חפשו מסלולים..."
+   },
+   "settings_accordions": {
+      "message": "אקורדיונים של אוספים"
+   },
+   "settings_accordions_desc": {
+      "message": "אוספים פתוחים/סגורים בלשונית המסלולים"
+   },
+   "settings_active_allowed": {
+      "message": "פעיל באתרים מותרים"
+   },
+   "settings_add": {
+      "message": "הוספה"
+   },
+   "settings_already_blocked": {
+      "message": "כבר חסום · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "חסום נוכחי · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "המסלולים נשארים כבויים בדומיינים אלה גם כשמופעלים."
+   },
+   "settings_blocked_sites": {
+      "message": "אתרים חסומים"
+   },
+   "settings_collection_fallback": {
+      "message": "אוסף"
+   },
+   "settings_cursor_trails": {
+      "message": "מסלולי סמן"
+   },
+   "settings_domain_aria": {
+      "message": "דומיין לחסימה"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "כללי"
+   },
+   "settings_general_desc": {
+      "message": "כבו מסלולי סמן בכל האתרים בבת אחת."
+   },
+   "settings_interface": {
+      "message": "ממשק"
+   },
+   "settings_interface_desc": {
+      "message": "אפסו פריסת החלון הקופץ בלי לשנות את המסלולים."
+   },
+   "settings_library": {
+      "message": "ספרייה"
+   },
+   "settings_library_desc": {
+      "message": "חפשו והסירו מסלולים מותקנים מהתוסף."
+   },
+   "settings_links": {
+      "message": "קישורים"
+   },
+   "settings_links_desc": {
+      "message": "קיצורי דרך מחוץ לחלון הקופץ."
+   },
+   "settings_my_trails": {
+      "message": "המסלולים שלי"
+   },
+   "settings_my_trails_hint": {
+      "message": "נהלו מועדפים באתר"
+   },
+   "settings_no_blocked": {
+      "message": "אין עדיין אתרים חסומים."
+   },
+   "settings_no_installed": {
+      "message": "אין מסלולים מותקנים."
+   },
+   "settings_no_matching": {
+      "message": "אין מסלולים תואמים."
+   },
+   "settings_off": {
+      "message": "כבוי"
+   },
+   "settings_on": {
+      "message": "פעיל"
+   },
+   "settings_paused": {
+      "message": "מושהה בכל מקום"
+   },
+   "settings_preview_panels": {
+      "message": "לוחות תצוגה מקדימה"
+   },
+   "settings_preview_panels_desc": {
+      "message": "מצב פתיחה/סגירה בעמודת התצוגה המקדימה"
+   },
+   "settings_rate_extension": {
+      "message": "דרגו את התוסף"
+   },
+   "settings_rate_hint": {
+      "message": "ביקורות ב-Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "הסרה"
+   },
+   "settings_reset": {
+      "message": "איפוס"
+   },
+   "settings_search_library_aria": {
+      "message": "חיפוש בספרייה"
+   },
+   "settings_search_trails": {
+      "message": "חפשו מסלולים..."
+   },
+   "settings_subtitle": {
+      "message": "מסלולים גלובליים, אתרים חסומים, ספרייה ופריסה."
+   },
+   "settings_title": {
+      "message": "הגדרות"
+   },
+   "settings_trails_off": {
+      "message": "כבו מסלולים"
+   },
+   "settings_trails_on": {
+      "message": "הפעילו מסלולים"
+   },
+   "settings_website": {
+      "message": "אתר"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "אנא שתפו:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "שתפו ב-$1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "משך"
+   },
+   "slider_effect_size": {
+      "message": "גודל אפקט"
+   },
+   "slider_emoji_size": {
+      "message": "גודל אימוג'י"
+   },
+   "slider_follow_lag": {
+      "message": "עיכוב מעקב"
+   },
+   "slider_follow_rate": {
+      "message": "קצב מעקב"
+   },
+   "slider_image_size": {
+      "message": "גודל תמונה"
+   },
+   "slider_letter_gap": {
+      "message": "רווח אותיות"
+   },
+   "slider_opacity": {
+      "message": "שקיפות"
+   },
+   "slider_particles": {
+      "message": "חלקיקים"
+   },
+   "slider_segments": {
+      "message": "קטעים"
+   },
+   "slider_shapes": {
+      "message": "צורות"
+   },
+   "slider_speed": {
+      "message": "מהירות"
+   },
+   "slider_step": {
+      "message": "צעד"
+   },
+   "slider_text_size": {
+      "message": "גודל טקסט"
+   },
+   "slider_trail_length": {
+      "message": "אורך מסלול"
+   },
+   "slider_trail_size": {
+      "message": "גודל מסלול"
+   },
+   "special_collection": {
+      "message": "מיוחד"
+   },
+   "tabs_about": {
+      "message": "אודות"
+   },
+   "tabs_cursors": {
+      "message": "סמנים"
+   },
+   "tabs_settings": {
+      "message": "הגדרות"
+   },
+   "tabs_trails": {
+      "message": "מסלולים"
+   },
+   "unsupported_trail_options": {
+      "message": "למסלול זה אין אפשרויות להגדרה"
+   }
+}

@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails lisää osoittimeesi leikkisiä animoituja polkuja - valitse tyyli, säädä sitä ja tee selaamisesta hieman hauskempaa. Jos pidät laajennuksesta, lyhyt arvostelu Chrome Web Storessa auttaa meitä kehittämään sitä. Kiitos tuestasi."
+   },
+   "about_cta_review": {
+      "message": "Jätä arvostelu"
+   },
+   "about_cta_website": {
+      "message": "Vieraile verkkosivustolla"
+   },
+   "about_title": {
+      "message": "Tietoja Cursor Trailsistä"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Muokkaa"
+   },
+   "button_search": {
+      "message": "Hae"
+   },
+   "clear_info_title": {
+      "message": "Tiedot"
+   },
+   "clear_toggle_aria": {
+      "message": "Vaihda polut"
+   },
+   "clear_turned_off": {
+      "message": "Osoitinpolku on pois päältä."
+   },
+   "clear_turned_on": {
+      "message": "Osoitinpolku on päällä."
+   },
+   "color_add_aria": {
+      "message": "Lisää väri"
+   },
+   "color_add_title": {
+      "message": "Lisää väri"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Mukautettu"
+   },
+   "color_gradient": {
+      "message": "Liukuväri"
+   },
+   "color_remove": {
+      "message": "Poista"
+   },
+   "color_remove_aria": {
+      "message": "Poista väri"
+   },
+   "color_remove_title": {
+      "message": "Poista viimeinen väri"
+   },
+   "color_trail_aria": {
+      "message": "Polun väri"
+   },
+   "common_off": {
+      "message": "Pois"
+   },
+   "common_on": {
+      "message": "Päällä"
+   },
+   "cursors_badge": {
+      "message": "Kehityksessä"
+   },
+   "cursors_body": {
+      "message": "Mukautetut kursorit ovat tulossa. Tämä välilehti on vielä kehityksessä. Haluatko sen aiemmin? Jätä lyhyt arvostelu Chrome Web Storeen - se auttaa meitä priorisoimaan ja julkaisemaan nopeammin."
+   },
+   "cursors_cta_review": {
+      "message": "Jätä arvostelu nopeuttaaksesi"
+   },
+   "cursors_title": {
+      "message": "Kursorit"
+   },
+   "default_trail_text": {
+      "message": "Oma osoitinpolkusi"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Seuraa osoitinta"
+   },
+   "direction_label": {
+      "message": "Suunta"
+   },
+   "direction_reverse": {
+      "message": "Käänteinen"
+   },
+   "emoji_add": {
+      "message": "Lisää"
+   },
+   "emoji_cat_fun": {
+      "message": "Hauskaa"
+   },
+   "emoji_cat_hearts": {
+      "message": "Sydämet"
+   },
+   "emoji_cat_nature": {
+      "message": "Luonto"
+   },
+   "emoji_cat_smileys": {
+      "message": "Hymynaamat"
+   },
+   "emoji_cat_symbols": {
+      "message": "Symbolit"
+   },
+   "emoji_choose": {
+      "message": "Valitse symbolit"
+   },
+   "emoji_close_picker": {
+      "message": "Sulje valitsin"
+   },
+   "emoji_remove": {
+      "message": "Poista"
+   },
+   "extras_animation": {
+      "message": "Animaatio"
+   },
+   "extras_burst_on_click": {
+      "message": "Räjähdys klikkauksella"
+   },
+   "extras_click_burst": {
+      "message": "Klikkausräjähdys"
+   },
+   "extras_clock_colors": {
+      "message": "Kellon värit"
+   },
+   "extras_date": {
+      "message": "Päivämäärä"
+   },
+   "extras_easing": {
+      "message": "Pehmennys"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Kasvot"
+   },
+   "extras_font_placeholder": {
+      "message": "Fonttiperhe"
+   },
+   "extras_hours": {
+      "message": "Tunnit"
+   },
+   "extras_minutes": {
+      "message": "Minuutit"
+   },
+   "extras_options": {
+      "message": "Vaihtoehdot"
+   },
+   "extras_pattern": {
+      "message": "Kuvio"
+   },
+   "extras_seconds": {
+      "message": "Sekunnit"
+   },
+   "extras_symbols": {
+      "message": "Symbolit"
+   },
+   "extras_text": {
+      "message": "Teksti"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Polun teksti"
+   },
+   "extras_website_custom_images": {
+      "message": "Verkkosivuston omat kuvat"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>lisätty suosikkeihin!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>poistettu suosikeista!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Tietoja"
+   },
+   "footer_button_more": {
+      "message": "Lisää polkuja"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "UKK"
+   },
+   "footer_rate_us_aria": {
+      "message": "Arvostele meidät"
+   },
+   "hint_settings": {
+      "message": "Hallitse"
+   },
+   "hint_size": {
+      "message": "Koko"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "uusi"
+   },
+   "newPacks_title": {
+      "message": "Uudet polut"
+   },
+   "not_found_title": {
+      "message": "Hups, laajennuksesta ei löytynyt mitään"
+   },
+   "not_found_visit": {
+      "message": "käy verkkosivustollamme"
+   },
+   "notification_fallback": {
+      "message": "Ilmoitus"
+   },
+   "notifications_closeBtn": {
+      "message": "Sulje"
+   },
+   "pack_add_favorite": {
+      "message": "Lisää suosikkeihin"
+   },
+   "pack_applied": {
+      "message": "Osoitinpolku otettiin käyttöön"
+   },
+   "pack_edit": {
+      "message": "Muokkaa"
+   },
+   "pack_link": {
+      "message": "Linkki"
+   },
+   "pack_remove": {
+      "message": "Poista"
+   },
+   "pack_remove_favorite": {
+      "message": "Poista suosikeista"
+   },
+   "pack_selected": {
+      "message": "Polku valittu"
+   },
+   "pack_swap": {
+      "message": "Vaihda"
+   },
+   "preview_adjust": {
+      "message": "Säädä"
+   },
+   "preview_color": {
+      "message": "Väri"
+   },
+   "preview_direction": {
+      "message": "Suunta"
+   },
+   "preview_move_mouse": {
+      "message": "Liikuta hiirtä esikatselua varten"
+   },
+   "preview_no_sliders": {
+      "message": "Tälle polulle ei ole liukusäätimiä. Käytä alla olevia vaihtoehtoja."
+   },
+   "preview_open_full": {
+      "message": "Avaa koko sivu"
+   },
+   "preview_reset_button": {
+      "message": "Palauta"
+   },
+   "preview_reset_message": {
+      "message": "Polun asetukset palautettu oletuksiin"
+   },
+   "preview_reset_title": {
+      "message": "Palauta"
+   },
+   "preview_select_trail": {
+      "message": "Valitse polku"
+   },
+   "preview_trail_fallback": {
+      "message": "Polun esikatselu"
+   },
+   "review_prompt_body": {
+      "message": "Lyhyt Chrome Web Store -arvostelu auttaa muita löytämään laajennuksen - ja meitä julkaisemaan Cursors-välilehden ja uudet jäljet nopeammin. Kiitos!"
+   },
+   "review_prompt_cta": {
+      "message": "Jätä arvostelu"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Pieni palvelus"
+   },
+   "review_prompt_later": {
+      "message": "Ehkä myöhemmin"
+   },
+   "review_prompt_title": {
+      "message": "Pidätkö Cursor Trailsista?"
+   },
+   "search": {
+      "message": "Hae polkuja..."
+   },
+   "settings_accordions": {
+      "message": "Kokoelman haitarit"
+   },
+   "settings_accordions_desc": {
+      "message": "Avatut/suljetut kokoelmat Polut-välilehdellä"
+   },
+   "settings_active_allowed": {
+      "message": "Käytössä sallituilla sivustoilla"
+   },
+   "settings_add": {
+      "message": "Lisää"
+   },
+   "settings_already_blocked": {
+      "message": "Jo estetty · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Estä nykyinen · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Polut pysyvät pois päältä näillä verkkotunnuksilla, vaikka ne olisivat käytössä."
+   },
+   "settings_blocked_sites": {
+      "message": "Estetyt sivustot"
+   },
+   "settings_collection_fallback": {
+      "message": "Kokoelma"
+   },
+   "settings_cursor_trails": {
+      "message": "Osoitinpolut"
+   },
+   "settings_domain_aria": {
+      "message": "Estettävä verkkotunnus"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Yleiset"
+   },
+   "settings_general_desc": {
+      "message": "Poista osoitinpolut käytöstä kaikilla verkkosivustoilla kerralla."
+   },
+   "settings_interface": {
+      "message": "Käyttöliittymä"
+   },
+   "settings_interface_desc": {
+      "message": "Palauta ponnahdusikkunan asettelu muuttamatta polkuja."
+   },
+   "settings_library": {
+      "message": "Kirjasto"
+   },
+   "settings_library_desc": {
+      "message": "Etsi ja poista asennettuja polkuja tästä laajennuksesta."
+   },
+   "settings_links": {
+      "message": "Linkit"
+   },
+   "settings_links_desc": {
+      "message": "Pikakuvakkeet ponnahdusikkunan ulkopuolella."
+   },
+   "settings_my_trails": {
+      "message": "Omat polut"
+   },
+   "settings_my_trails_hint": {
+      "message": "Hallitse suosikkeja verkkosivustolla"
+   },
+   "settings_no_blocked": {
+      "message": "Ei estettyjä sivustoja vielä."
+   },
+   "settings_no_installed": {
+      "message": "Ei asennettuja polkuja."
+   },
+   "settings_no_matching": {
+      "message": "Ei vastaavia polkuja."
+   },
+   "settings_off": {
+      "message": "pois"
+   },
+   "settings_on": {
+      "message": "päällä"
+   },
+   "settings_paused": {
+      "message": "Tauotettu kaikkialla"
+   },
+   "settings_preview_panels": {
+      "message": "Esikatselupaneelit"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Laajenna/tiivistä-tila esikatselusarakkeessa"
+   },
+   "settings_rate_extension": {
+      "message": "Arvostele laajennus"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store -arvostelut"
+   },
+   "settings_remove": {
+      "message": "Poista"
+   },
+   "settings_reset": {
+      "message": "Palauta"
+   },
+   "settings_search_library_aria": {
+      "message": "Hae kirjastosta"
+   },
+   "settings_search_trails": {
+      "message": "Hae polkuja..."
+   },
+   "settings_subtitle": {
+      "message": "Yleiset polut, estetyt sivustot, kirjasto ja ulkoasu."
+   },
+   "settings_title": {
+      "message": "Asetukset"
+   },
+   "settings_trails_off": {
+      "message": "Poista polut käytöstä"
+   },
+   "settings_trails_on": {
+      "message": "Ota polut käyttöön"
+   },
+   "settings_website": {
+      "message": "Verkkosivusto"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Jaa mielelläsi:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Jaa $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Kesto"
+   },
+   "slider_effect_size": {
+      "message": "Tehosteen koko"
+   },
+   "slider_emoji_size": {
+      "message": "Emojin koko"
+   },
+   "slider_follow_lag": {
+      "message": "Seurantaviive"
+   },
+   "slider_follow_rate": {
+      "message": "Seurantanopeus"
+   },
+   "slider_image_size": {
+      "message": "Kuvan koko"
+   },
+   "slider_letter_gap": {
+      "message": "Kirjainväli"
+   },
+   "slider_opacity": {
+      "message": "Läpinäkyvyys"
+   },
+   "slider_particles": {
+      "message": "Hiukkaset"
+   },
+   "slider_segments": {
+      "message": "Segmentit"
+   },
+   "slider_shapes": {
+      "message": "Muodot"
+   },
+   "slider_speed": {
+      "message": "Nopeus"
+   },
+   "slider_step": {
+      "message": "Askel"
+   },
+   "slider_text_size": {
+      "message": "Tekstin koko"
+   },
+   "slider_trail_length": {
+      "message": "Polun pituus"
+   },
+   "slider_trail_size": {
+      "message": "Polun koko"
+   },
+   "special_collection": {
+      "message": "Erikois"
+   },
+   "tabs_about": {
+      "message": "Tietoja"
+   },
+   "tabs_cursors": {
+      "message": "Kursorit"
+   },
+   "tabs_settings": {
+      "message": "Asetukset"
+   },
+   "tabs_trails": {
+      "message": "Polut"
+   },
+   "unsupported_trail_options": {
+      "message": "Tällä polulla ei ole muokattavia vaihtoehtoja"
+   }
+}

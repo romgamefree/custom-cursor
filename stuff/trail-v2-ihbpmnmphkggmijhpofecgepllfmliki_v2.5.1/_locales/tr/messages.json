@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails imlecinize eğlenceli animasyonlu izler ekler - bir stil seçin, ince ayar yapın ve gezinmeyi biraz daha keyifli hale getirin. Uzantıyı beğendiyseniz Chrome Web Store'da kısa bir inceleme bırakmak geliştirmeye devam etmemize gerçekten yardımcı olur. Desteğiniz için teşekkürler."
+   },
+   "about_cta_review": {
+      "message": "İnceleme bırak"
+   },
+   "about_cta_website": {
+      "message": "Web sitesini ziyaret et"
+   },
+   "about_title": {
+      "message": "Cursor Trails Hakkında"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Düzenle"
+   },
+   "button_search": {
+      "message": "Ara"
+   },
+   "clear_info_title": {
+      "message": "Bilgi"
+   },
+   "clear_toggle_aria": {
+      "message": "İzleri aç/kapat"
+   },
+   "clear_turned_off": {
+      "message": "İmleç izi kapatıldı."
+   },
+   "clear_turned_on": {
+      "message": "İmleç izi açıldı."
+   },
+   "color_add_aria": {
+      "message": "Renk ekle"
+   },
+   "color_add_title": {
+      "message": "Renk ekle"
+   },
+   "color_auto": {
+      "message": "Otomatik"
+   },
+   "color_custom": {
+      "message": "Özel"
+   },
+   "color_gradient": {
+      "message": "Gradyan"
+   },
+   "color_remove": {
+      "message": "Kaldır"
+   },
+   "color_remove_aria": {
+      "message": "Rengi kaldır"
+   },
+   "color_remove_title": {
+      "message": "Son rengi kaldır"
+   },
+   "color_trail_aria": {
+      "message": "İz rengi"
+   },
+   "common_off": {
+      "message": "Kapalı"
+   },
+   "common_on": {
+      "message": "Açık"
+   },
+   "cursors_badge": {
+      "message": "Geliştiriliyor"
+   },
+   "cursors_body": {
+      "message": "Özel imleçler yolda. Bu sekme hâlâ geliştiriliyor. Daha erken ister misiniz? Chrome Web Store'da kısa bir inceleme bırakın - önceliklendirip daha hızlı yayınlamamıza gerçekten yardımcı olur."
+   },
+   "cursors_cta_review": {
+      "message": "Hızlandırmak için inceleme bırakın"
+   },
+   "cursors_title": {
+      "message": "İmleçler"
+   },
+   "default_trail_text": {
+      "message": "İmleç İziniz"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "İmleci takip et"
+   },
+   "direction_label": {
+      "message": "Yön"
+   },
+   "direction_reverse": {
+      "message": "Ters"
+   },
+   "emoji_add": {
+      "message": "Ekle"
+   },
+   "emoji_cat_fun": {
+      "message": "Eğlence"
+   },
+   "emoji_cat_hearts": {
+      "message": "Kalpler"
+   },
+   "emoji_cat_nature": {
+      "message": "Doğa"
+   },
+   "emoji_cat_smileys": {
+      "message": "Yüz ifadeleri"
+   },
+   "emoji_cat_symbols": {
+      "message": "Semboller"
+   },
+   "emoji_choose": {
+      "message": "Sembol seç"
+   },
+   "emoji_close_picker": {
+      "message": "Seçiciyi kapat"
+   },
+   "emoji_remove": {
+      "message": "Kaldır"
+   },
+   "extras_animation": {
+      "message": "Animasyon"
+   },
+   "extras_burst_on_click": {
+      "message": "Tıklamada patlat"
+   },
+   "extras_click_burst": {
+      "message": "Tıklama Patlaması"
+   },
+   "extras_clock_colors": {
+      "message": "Saat Renkleri"
+   },
+   "extras_date": {
+      "message": "Tarih"
+   },
+   "extras_easing": {
+      "message": "Yumuşatma"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Kadran"
+   },
+   "extras_font_placeholder": {
+      "message": "Yazı tipi"
+   },
+   "extras_hours": {
+      "message": "Saat"
+   },
+   "extras_minutes": {
+      "message": "Dakika"
+   },
+   "extras_options": {
+      "message": "Seçenekler"
+   },
+   "extras_pattern": {
+      "message": "Desen"
+   },
+   "extras_seconds": {
+      "message": "Saniye"
+   },
+   "extras_symbols": {
+      "message": "Semboller"
+   },
+   "extras_text": {
+      "message": "Metin"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "İz metni"
+   },
+   "extras_website_custom_images": {
+      "message": "Web sitesi özel görselleri"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>favorilere eklendi!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>favorilerden kaldırıldı!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Hakkında"
+   },
+   "footer_button_more": {
+      "message": "Daha Fazla İz"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "SSS"
+   },
+   "footer_rate_us_aria": {
+      "message": "Bizi değerlendir"
+   },
+   "hint_settings": {
+      "message": "Yönet"
+   },
+   "hint_size": {
+      "message": "Boyut"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "yeni"
+   },
+   "newPacks_title": {
+      "message": "Yeni İzler"
+   },
+   "not_found_title": {
+      "message": "Hay aksi, uzantıda hiçbir şey bulunamadı"
+   },
+   "not_found_visit": {
+      "message": "web sitemizi ziyaret et"
+   },
+   "notification_fallback": {
+      "message": "Bildirim"
+   },
+   "notifications_closeBtn": {
+      "message": "Kapat"
+   },
+   "pack_add_favorite": {
+      "message": "Favorilere ekle"
+   },
+   "pack_applied": {
+      "message": "Bir imleç izi uygulandı"
+   },
+   "pack_edit": {
+      "message": "Düzenle"
+   },
+   "pack_link": {
+      "message": "Bağlantı"
+   },
+   "pack_remove": {
+      "message": "Kaldır"
+   },
+   "pack_remove_favorite": {
+      "message": "Favorilerden kaldır"
+   },
+   "pack_selected": {
+      "message": "İz seçildi"
+   },
+   "pack_swap": {
+      "message": "Değiştir"
+   },
+   "preview_adjust": {
+      "message": "Ayarla"
+   },
+   "preview_color": {
+      "message": "Renk"
+   },
+   "preview_direction": {
+      "message": "Yön"
+   },
+   "preview_move_mouse": {
+      "message": "Önizlemek için fareyi hareket ettir"
+   },
+   "preview_no_sliders": {
+      "message": "Bu iz için kaydırıcı yok. Aşağıdaki seçenekleri kullanın."
+   },
+   "preview_open_full": {
+      "message": "Tam sayfayı aç"
+   },
+   "preview_reset_button": {
+      "message": "Sıfırla"
+   },
+   "preview_reset_message": {
+      "message": "İz ayarları varsayılana döndürüldü"
+   },
+   "preview_reset_title": {
+      "message": "Sıfırla"
+   },
+   "preview_select_trail": {
+      "message": "Bir iz seç"
+   },
+   "preview_trail_fallback": {
+      "message": "İz önizlemesi"
+   },
+   "review_prompt_body": {
+      "message": "Chrome Web Store'daki kısa bir inceleme, başkalarının uzantıyı bulmasına yardımcı olur - ve Cursors sekmesi ile yeni izleri daha hızlı çıkarmamıza yardım eder. Teşekkürler!"
+   },
+   "review_prompt_cta": {
+      "message": "İnceleme bırakın"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Küçük bir ricamız var"
+   },
+   "review_prompt_later": {
+      "message": "Belki sonra"
+   },
+   "review_prompt_title": {
+      "message": "Cursor Trails'i beğeniyor musunuz?"
+   },
+   "search": {
+      "message": "İz ara..."
+   },
+   "settings_accordions": {
+      "message": "Koleksiyon akordeonları"
+   },
+   "settings_accordions_desc": {
+      "message": "İzler sekmesinde açık/kapalı koleksiyonlar"
+   },
+   "settings_active_allowed": {
+      "message": "İzin verilen sitelerde etkin"
+   },
+   "settings_add": {
+      "message": "Ekle"
+   },
+   "settings_already_blocked": {
+      "message": "Zaten engelli · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Geçerli siteyi engelle · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Etkin olsa bile bu alan adlarında izler kapalı kalır."
+   },
+   "settings_blocked_sites": {
+      "message": "Engelli siteler"
+   },
+   "settings_collection_fallback": {
+      "message": "Koleksiyon"
+   },
+   "settings_cursor_trails": {
+      "message": "İmleç izleri"
+   },
+   "settings_domain_aria": {
+      "message": "Engellenecek alan adı"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Genel"
+   },
+   "settings_general_desc": {
+      "message": "Tüm web sitelerinde imleç izlerini bir kerede kapat."
+   },
+   "settings_interface": {
+      "message": "Arayüz"
+   },
+   "settings_interface_desc": {
+      "message": "İzlerinizi değiştirmeden açılır pencere düzenini sıfırla."
+   },
+   "settings_library": {
+      "message": "Kitaplık"
+   },
+   "settings_library_desc": {
+      "message": "Bu uzantıda yüklü izleri ara ve kaldır."
+   },
+   "settings_links": {
+      "message": "Bağlantılar"
+   },
+   "settings_links_desc": {
+      "message": "Açılır pencerenin dışındaki kısayollar."
+   },
+   "settings_my_trails": {
+      "message": "İzlerim"
+   },
+   "settings_my_trails_hint": {
+      "message": "Favorileri web sitesinde yönet"
+   },
+   "settings_no_blocked": {
+      "message": "Henüz engelli site yok."
+   },
+   "settings_no_installed": {
+      "message": "Yüklü iz yok."
+   },
+   "settings_no_matching": {
+      "message": "Eşleşen iz yok."
+   },
+   "settings_off": {
+      "message": "kapalı"
+   },
+   "settings_on": {
+      "message": "açık"
+   },
+   "settings_paused": {
+      "message": "Her yerde duraklatıldı"
+   },
+   "settings_preview_panels": {
+      "message": "Önizleme panelleri"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Önizleme sütununda genişlet/daralt durumu"
+   },
+   "settings_rate_extension": {
+      "message": "Uzantıyı değerlendir"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store incelemeleri"
+   },
+   "settings_remove": {
+      "message": "Kaldır"
+   },
+   "settings_reset": {
+      "message": "Sıfırla"
+   },
+   "settings_search_library_aria": {
+      "message": "Kitaplıkta ara"
+   },
+   "settings_search_trails": {
+      "message": "İz ara..."
+   },
+   "settings_subtitle": {
+      "message": "Genel izler, engelli siteler, kitaplık ve düzen."
+   },
+   "settings_title": {
+      "message": "Ayarlar"
+   },
+   "settings_trails_off": {
+      "message": "İzleri kapat"
+   },
+   "settings_trails_on": {
+      "message": "İzleri aç"
+   },
+   "settings_website": {
+      "message": "Web sitesi"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Lütfen paylaşın:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "$1$ üzerinde paylaş",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Süre"
+   },
+   "slider_effect_size": {
+      "message": "Efekt Boyutu"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji Boyutu"
+   },
+   "slider_follow_lag": {
+      "message": "Takip Gecikmesi"
+   },
+   "slider_follow_rate": {
+      "message": "Takip Hızı"
+   },
+   "slider_image_size": {
+      "message": "Görsel Boyutu"
+   },
+   "slider_letter_gap": {
+      "message": "Harf Aralığı"
+   },
+   "slider_opacity": {
+      "message": "Opaklık"
+   },
+   "slider_particles": {
+      "message": "Parçacıklar"
+   },
+   "slider_segments": {
+      "message": "Segmentler"
+   },
+   "slider_shapes": {
+      "message": "Şekiller"
+   },
+   "slider_speed": {
+      "message": "Hız"
+   },
+   "slider_step": {
+      "message": "Adım"
+   },
+   "slider_text_size": {
+      "message": "Metin Boyutu"
+   },
+   "slider_trail_length": {
+      "message": "İz Uzunluğu"
+   },
+   "slider_trail_size": {
+      "message": "İz Boyutu"
+   },
+   "special_collection": {
+      "message": "Özel"
+   },
+   "tabs_about": {
+      "message": "Hakkında"
+   },
+   "tabs_cursors": {
+      "message": "İmleçler"
+   },
+   "tabs_settings": {
+      "message": "Ayarlar"
+   },
+   "tabs_trails": {
+      "message": "İzler"
+   },
+   "unsupported_trail_options": {
+      "message": "Bu izin yapılandırılabilir seçeneği yok"
+   }
+}

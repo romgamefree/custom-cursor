@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails는 포인터에 재미있는 애니메이션 트레일을 추가합니다 - 스타일을 고르고 조절해 브라우징을 조금 더 즐겁게 만드세요. 확장 프로그램이 마음에 드셨다면 Chrome Web Store에 짧은 리뷰를 남겨 주시면 개선에 큰 도움이 됩니다. 응원해 주셔서 감사합니다."
+   },
+   "about_cta_review": {
+      "message": "리뷰 남기기"
+   },
+   "about_cta_website": {
+      "message": "웹사이트 방문"
+   },
+   "about_title": {
+      "message": "Cursor Trails 정보"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "편집"
+   },
+   "button_search": {
+      "message": "검색"
+   },
+   "clear_info_title": {
+      "message": "정보"
+   },
+   "clear_toggle_aria": {
+      "message": "트레일 전환"
+   },
+   "clear_turned_off": {
+      "message": "커서 트레일이 꺼져 있습니다."
+   },
+   "clear_turned_on": {
+      "message": "커서 트레일이 켜져 있습니다."
+   },
+   "color_add_aria": {
+      "message": "색상 추가"
+   },
+   "color_add_title": {
+      "message": "색상 추가"
+   },
+   "color_auto": {
+      "message": "자동"
+   },
+   "color_custom": {
+      "message": "사용자 지정"
+   },
+   "color_gradient": {
+      "message": "그라데이션"
+   },
+   "color_remove": {
+      "message": "제거"
+   },
+   "color_remove_aria": {
+      "message": "색상 제거"
+   },
+   "color_remove_title": {
+      "message": "마지막 색상 제거"
+   },
+   "color_trail_aria": {
+      "message": "트레일 색상"
+   },
+   "common_off": {
+      "message": "꺼짐"
+   },
+   "common_on": {
+      "message": "켜짐"
+   },
+   "cursors_badge": {
+      "message": "개발 중"
+   },
+   "cursors_body": {
+      "message": "맞춤 커서가 준비 중입니다. 이 탭은 아직 개발 중입니다. 더 빨리 원하시나요? Chrome 웹 스토어에 짧은 리뷰를 남겨 주세요. 우선순위를 정하고 더 빨리 출시하는 데 큰 도움이 됩니다."
+   },
+   "cursors_cta_review": {
+      "message": "리뷰로 개발 앞당기기"
+   },
+   "cursors_title": {
+      "message": "커서"
+   },
+   "default_trail_text": {
+      "message": "나의 커서 트레일"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "커서 따라가기"
+   },
+   "direction_label": {
+      "message": "방향"
+   },
+   "direction_reverse": {
+      "message": "반전"
+   },
+   "emoji_add": {
+      "message": "추가"
+   },
+   "emoji_cat_fun": {
+      "message": "재미"
+   },
+   "emoji_cat_hearts": {
+      "message": "하트"
+   },
+   "emoji_cat_nature": {
+      "message": "자연"
+   },
+   "emoji_cat_smileys": {
+      "message": "스마일"
+   },
+   "emoji_cat_symbols": {
+      "message": "기호"
+   },
+   "emoji_choose": {
+      "message": "기호 선택"
+   },
+   "emoji_close_picker": {
+      "message": "선택기 닫기"
+   },
+   "emoji_remove": {
+      "message": "제거"
+   },
+   "extras_animation": {
+      "message": "애니메이션"
+   },
+   "extras_burst_on_click": {
+      "message": "클릭 시 버스트"
+   },
+   "extras_click_burst": {
+      "message": "클릭 버스트"
+   },
+   "extras_clock_colors": {
+      "message": "시계 색상"
+   },
+   "extras_date": {
+      "message": "날짜"
+   },
+   "extras_easing": {
+      "message": "이징"
+   },
+   "extras_emoji": {
+      "message": "이모지"
+   },
+   "extras_face": {
+      "message": "얼굴"
+   },
+   "extras_font_placeholder": {
+      "message": "글꼴 패밀리"
+   },
+   "extras_hours": {
+      "message": "시"
+   },
+   "extras_minutes": {
+      "message": "분"
+   },
+   "extras_options": {
+      "message": "옵션"
+   },
+   "extras_pattern": {
+      "message": "패턴"
+   },
+   "extras_seconds": {
+      "message": "초"
+   },
+   "extras_symbols": {
+      "message": "기호"
+   },
+   "extras_text": {
+      "message": "텍스트"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "트레일 텍스트"
+   },
+   "extras_website_custom_images": {
+      "message": "웹사이트 사용자 지정 이미지"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>즐겨찾기에 추가했습니다!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>즐겨찾기에서 제거했습니다!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "정보"
+   },
+   "footer_button_more": {
+      "message": "더 많은 트레일"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "자주 묻는 질문"
+   },
+   "footer_rate_us_aria": {
+      "message": "평가하기"
+   },
+   "hint_settings": {
+      "message": "관리"
+   },
+   "hint_size": {
+      "message": "크기"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "새로움"
+   },
+   "newPacks_title": {
+      "message": "새 트레일"
+   },
+   "not_found_title": {
+      "message": "확장 프로그램에서 찾은 항목이 없습니다"
+   },
+   "not_found_visit": {
+      "message": "웹사이트를 방문하세요"
+   },
+   "notification_fallback": {
+      "message": "알림"
+   },
+   "notifications_closeBtn": {
+      "message": "닫기"
+   },
+   "pack_add_favorite": {
+      "message": "즐겨찾기에 추가"
+   },
+   "pack_applied": {
+      "message": "커서 트레일을 적용했습니다"
+   },
+   "pack_edit": {
+      "message": "편집"
+   },
+   "pack_link": {
+      "message": "링크"
+   },
+   "pack_remove": {
+      "message": "제거"
+   },
+   "pack_remove_favorite": {
+      "message": "즐겨찾기에서 제거"
+   },
+   "pack_selected": {
+      "message": "트레일 선택됨"
+   },
+   "pack_swap": {
+      "message": "교체"
+   },
+   "preview_adjust": {
+      "message": "조절"
+   },
+   "preview_color": {
+      "message": "색상"
+   },
+   "preview_direction": {
+      "message": "방향"
+   },
+   "preview_move_mouse": {
+      "message": "미리 보려면 마우스를 움직이세요"
+   },
+   "preview_no_sliders": {
+      "message": "이 트레일에는 슬라이더가 없습니다. 아래 옵션을 사용하세요."
+   },
+   "preview_open_full": {
+      "message": "전체 페이지 열기"
+   },
+   "preview_reset_button": {
+      "message": "초기화"
+   },
+   "preview_reset_message": {
+      "message": "트레일 설정이 기본값으로 복원되었습니다"
+   },
+   "preview_reset_title": {
+      "message": "초기화"
+   },
+   "preview_select_trail": {
+      "message": "트레일 선택"
+   },
+   "preview_trail_fallback": {
+      "message": "트레일 미리 보기"
+   },
+   "review_prompt_body": {
+      "message": "Chrome 웹 스토어의 짧은 리뷰는 다른 사람들이 확장 프로그램을 찾는 데 도움이 되고, Cursors 탭과 새 트레일을 더 빨리 출시하는 데 도움이 됩니다. 감사합니다!"
+   },
+   "review_prompt_cta": {
+      "message": "리뷰 남기기"
+   },
+   "review_prompt_eyebrow": {
+      "message": "작은 부탁"
+   },
+   "review_prompt_later": {
+      "message": "나중에"
+   },
+   "review_prompt_title": {
+      "message": "Cursor Trails가 마음에 드시나요?"
+   },
+   "search": {
+      "message": "트레일 검색..."
+   },
+   "settings_accordions": {
+      "message": "컬렉션 아코디언"
+   },
+   "settings_accordions_desc": {
+      "message": "트레일 탭의 컬렉션 열림/닫힘"
+   },
+   "settings_active_allowed": {
+      "message": "허용된 사이트에서 활성"
+   },
+   "settings_add": {
+      "message": "추가"
+   },
+   "settings_already_blocked": {
+      "message": "이미 차단됨 · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "현재 사이트 차단 · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "활성화되어 있어도 이 도메인에서는 트레일이 꺼진 상태로 유지됩니다."
+   },
+   "settings_blocked_sites": {
+      "message": "차단된 사이트"
+   },
+   "settings_collection_fallback": {
+      "message": "컬렉션"
+   },
+   "settings_cursor_trails": {
+      "message": "커서 트레일"
+   },
+   "settings_domain_aria": {
+      "message": "차단할 도메인"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "일반"
+   },
+   "settings_general_desc": {
+      "message": "모든 웹사이트에서 커서 트레일을 한 번에 끕니다."
+   },
+   "settings_interface": {
+      "message": "인터페이스"
+   },
+   "settings_interface_desc": {
+      "message": "트레일은 바꾸지 않고 팝업 레이아웃을 초기화합니다."
+   },
+   "settings_library": {
+      "message": "라이브러리"
+   },
+   "settings_library_desc": {
+      "message": "이 확장 프로그램에 설치된 트레일을 검색하고 제거합니다."
+   },
+   "settings_links": {
+      "message": "링크"
+   },
+   "settings_links_desc": {
+      "message": "팝업 밖의 바로가기."
+   },
+   "settings_my_trails": {
+      "message": "내 트레일"
+   },
+   "settings_my_trails_hint": {
+      "message": "웹사이트에서 즐겨찾기 관리"
+   },
+   "settings_no_blocked": {
+      "message": "아직 차단된 사이트가 없습니다."
+   },
+   "settings_no_installed": {
+      "message": "설치된 트레일이 없습니다."
+   },
+   "settings_no_matching": {
+      "message": "일치하는 트레일이 없습니다."
+   },
+   "settings_off": {
+      "message": "꺼짐"
+   },
+   "settings_on": {
+      "message": "켜짐"
+   },
+   "settings_paused": {
+      "message": "모든 곳에서 일시 중지"
+   },
+   "settings_preview_panels": {
+      "message": "미리 보기 패널"
+   },
+   "settings_preview_panels_desc": {
+      "message": "미리 보기 열의 펼침/접힘 상태"
+   },
+   "settings_rate_extension": {
+      "message": "확장 프로그램 평가"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store 리뷰"
+   },
+   "settings_remove": {
+      "message": "제거"
+   },
+   "settings_reset": {
+      "message": "초기화"
+   },
+   "settings_search_library_aria": {
+      "message": "라이브러리 검색"
+   },
+   "settings_search_trails": {
+      "message": "트레일 검색..."
+   },
+   "settings_subtitle": {
+      "message": "전역 트레일, 차단된 사이트, 라이브러리 및 레이아웃."
+   },
+   "settings_title": {
+      "message": "설정"
+   },
+   "settings_trails_off": {
+      "message": "트레일 끄기"
+   },
+   "settings_trails_on": {
+      "message": "트레일 켜기"
+   },
+   "settings_website": {
+      "message": "웹사이트"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "공유해 주세요:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "$1$에 공유",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "지속 시간"
+   },
+   "slider_effect_size": {
+      "message": "효과 크기"
+   },
+   "slider_emoji_size": {
+      "message": "이모지 크기"
+   },
+   "slider_follow_lag": {
+      "message": "따라가기 지연"
+   },
+   "slider_follow_rate": {
+      "message": "따라가기 속도"
+   },
+   "slider_image_size": {
+      "message": "이미지 크기"
+   },
+   "slider_letter_gap": {
+      "message": "글자 간격"
+   },
+   "slider_opacity": {
+      "message": "불투명도"
+   },
+   "slider_particles": {
+      "message": "파티클"
+   },
+   "slider_segments": {
+      "message": "세그먼트"
+   },
+   "slider_shapes": {
+      "message": "도형"
+   },
+   "slider_speed": {
+      "message": "속도"
+   },
+   "slider_step": {
+      "message": "단계"
+   },
+   "slider_text_size": {
+      "message": "텍스트 크기"
+   },
+   "slider_trail_length": {
+      "message": "트레일 길이"
+   },
+   "slider_trail_size": {
+      "message": "트레일 크기"
+   },
+   "special_collection": {
+      "message": "스페셜"
+   },
+   "tabs_about": {
+      "message": "정보"
+   },
+   "tabs_cursors": {
+      "message": "커서"
+   },
+   "tabs_settings": {
+      "message": "설정"
+   },
+   "tabs_trails": {
+      "message": "트레일"
+   },
+   "unsupported_trail_options": {
+      "message": "이 트레일에는 설정할 수 있는 옵션이 없습니다"
+   }
+}

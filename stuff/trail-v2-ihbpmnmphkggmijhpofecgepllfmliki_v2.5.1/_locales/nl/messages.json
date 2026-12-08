@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails voegt speelse geanimeerde trails toe aan je muisaanwijzer - kies een stijl, pas hem aan en maak surfen wat leuker. Als je de extensie leuk vindt, helpt een korte review in de Chrome Web Store ons echt om hem te verbeteren. Bedankt voor je steun."
+   },
+   "about_cta_review": {
+      "message": "Review achterlaten"
+   },
+   "about_cta_website": {
+      "message": "Website bezoeken"
+   },
+   "about_title": {
+      "message": "Over Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Bewerken"
+   },
+   "button_search": {
+      "message": "Zoeken"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Trails schakelen"
+   },
+   "clear_turned_off": {
+      "message": "De cursor-trail is uitgeschakeld."
+   },
+   "clear_turned_on": {
+      "message": "De cursor-trail is ingeschakeld."
+   },
+   "color_add_aria": {
+      "message": "Kleur toevoegen"
+   },
+   "color_add_title": {
+      "message": "Kleur toevoegen"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Aangepast"
+   },
+   "color_gradient": {
+      "message": "Gradiënt"
+   },
+   "color_remove": {
+      "message": "Verwijderen"
+   },
+   "color_remove_aria": {
+      "message": "Kleur verwijderen"
+   },
+   "color_remove_title": {
+      "message": "Laatste kleur verwijderen"
+   },
+   "color_trail_aria": {
+      "message": "Trailkleur"
+   },
+   "common_off": {
+      "message": "Uit"
+   },
+   "common_on": {
+      "message": "Aan"
+   },
+   "cursors_badge": {
+      "message": "In ontwikkeling"
+   },
+   "cursors_body": {
+      "message": "Aangepaste cursors zijn onderweg. Dit tabblad is nog in ontwikkeling. Wil je het sneller? Laat een korte review achter in de Chrome Web Store - dat helpt ons echt om te prioriteren en sneller te leveren."
+   },
+   "cursors_cta_review": {
+      "message": "Laat een review achter om het te versnellen"
+   },
+   "cursors_title": {
+      "message": "Cursors"
+   },
+   "default_trail_text": {
+      "message": "Jouw cursor-trail"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Cursor volgen"
+   },
+   "direction_label": {
+      "message": "Richting"
+   },
+   "direction_reverse": {
+      "message": "Omkeren"
+   },
+   "emoji_add": {
+      "message": "Toevoegen"
+   },
+   "emoji_cat_fun": {
+      "message": "Plezier"
+   },
+   "emoji_cat_hearts": {
+      "message": "Harten"
+   },
+   "emoji_cat_nature": {
+      "message": "Natuur"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smileys"
+   },
+   "emoji_cat_symbols": {
+      "message": "Symbolen"
+   },
+   "emoji_choose": {
+      "message": "Symbolen kiezen"
+   },
+   "emoji_close_picker": {
+      "message": "Kiezer sluiten"
+   },
+   "emoji_remove": {
+      "message": "Verwijderen"
+   },
+   "extras_animation": {
+      "message": "Animatie"
+   },
+   "extras_burst_on_click": {
+      "message": "Uitbarsting bij klik"
+   },
+   "extras_click_burst": {
+      "message": "Klik-uitbarsting"
+   },
+   "extras_clock_colors": {
+      "message": "Klokkleuren"
+   },
+   "extras_date": {
+      "message": "Datum"
+   },
+   "extras_easing": {
+      "message": "Vloeiendheid"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Gezicht"
+   },
+   "extras_font_placeholder": {
+      "message": "Lettertype"
+   },
+   "extras_hours": {
+      "message": "Uren"
+   },
+   "extras_minutes": {
+      "message": "Minuten"
+   },
+   "extras_options": {
+      "message": "Opties"
+   },
+   "extras_pattern": {
+      "message": "Patroon"
+   },
+   "extras_seconds": {
+      "message": "Seconden"
+   },
+   "extras_symbols": {
+      "message": "Symbolen"
+   },
+   "extras_text": {
+      "message": "Tekst"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Trailtekst"
+   },
+   "extras_website_custom_images": {
+      "message": "Aangepaste afbeeldingen van de website"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>toegevoegd aan favorieten!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>verwijderd uit favorieten!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Over"
+   },
+   "footer_button_more": {
+      "message": "Meer trails"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "Veelgestelde vragen"
+   },
+   "footer_rate_us_aria": {
+      "message": "Beoordeel ons"
+   },
+   "hint_settings": {
+      "message": "Beheren"
+   },
+   "hint_size": {
+      "message": "Grootte"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "nieuw"
+   },
+   "newPacks_title": {
+      "message": "Nieuwe trails"
+   },
+   "not_found_title": {
+      "message": "Oeps, niets gevonden in de extensie"
+   },
+   "not_found_visit": {
+      "message": "bezoek onze website"
+   },
+   "notification_fallback": {
+      "message": "Melding"
+   },
+   "notifications_closeBtn": {
+      "message": "Sluiten"
+   },
+   "pack_add_favorite": {
+      "message": "Toevoegen aan favorieten"
+   },
+   "pack_applied": {
+      "message": "Cursor-trail toegepast"
+   },
+   "pack_edit": {
+      "message": "Bewerken"
+   },
+   "pack_link": {
+      "message": "Link"
+   },
+   "pack_remove": {
+      "message": "Verwijderen"
+   },
+   "pack_remove_favorite": {
+      "message": "Verwijderen uit favorieten"
+   },
+   "pack_selected": {
+      "message": "Trail geselecteerd"
+   },
+   "pack_swap": {
+      "message": "Wisselen"
+   },
+   "preview_adjust": {
+      "message": "Aanpassen"
+   },
+   "preview_color": {
+      "message": "Kleur"
+   },
+   "preview_direction": {
+      "message": "Richting"
+   },
+   "preview_move_mouse": {
+      "message": "Beweeg de muis om een voorbeeld te zien"
+   },
+   "preview_no_sliders": {
+      "message": "Geen schuifregelaars voor deze trail. Gebruik de opties hieronder."
+   },
+   "preview_open_full": {
+      "message": "Volledige pagina openen"
+   },
+   "preview_reset_button": {
+      "message": "Resetten"
+   },
+   "preview_reset_message": {
+      "message": "Trailinstellingen teruggezet naar standaard"
+   },
+   "preview_reset_title": {
+      "message": "Resetten"
+   },
+   "preview_select_trail": {
+      "message": "Selecteer een trail"
+   },
+   "preview_trail_fallback": {
+      "message": "Trailvoorbeeld"
+   },
+   "review_prompt_body": {
+      "message": "Een korte review in de Chrome Web Store helpt anderen de extensie te vinden - en helpt ons het tabblad Cursors en nieuwe trails sneller te leveren. Dank je!"
+   },
+   "review_prompt_cta": {
+      "message": "Review achterlaten"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Klein verzoek"
+   },
+   "review_prompt_later": {
+      "message": "Misschien later"
+   },
+   "review_prompt_title": {
+      "message": "Bevalt Cursor Trails?"
+   },
+   "search": {
+      "message": "Trails zoeken..."
+   },
+   "settings_accordions": {
+      "message": "Collectie-accordeons"
+   },
+   "settings_accordions_desc": {
+      "message": "Open/gesloten collecties op het tabblad Trails"
+   },
+   "settings_active_allowed": {
+      "message": "Actief op toegestane sites"
+   },
+   "settings_add": {
+      "message": "Toevoegen"
+   },
+   "settings_already_blocked": {
+      "message": "Al geblokkeerd · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Huidige blokkeren · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Trails blijven uit op deze domeinen, ook als ze zijn ingeschakeld."
+   },
+   "settings_blocked_sites": {
+      "message": "Geblokkeerde sites"
+   },
+   "settings_collection_fallback": {
+      "message": "Collectie"
+   },
+   "settings_cursor_trails": {
+      "message": "Cursor-trails"
+   },
+   "settings_domain_aria": {
+      "message": "Domein om te blokkeren"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Algemeen"
+   },
+   "settings_general_desc": {
+      "message": "Zet cursor-trails op alle websites tegelijk uit."
+   },
+   "settings_interface": {
+      "message": "Interface"
+   },
+   "settings_interface_desc": {
+      "message": "Pop-uplay-out resetten zonder je trails te wijzigen."
+   },
+   "settings_library": {
+      "message": "Bibliotheek"
+   },
+   "settings_library_desc": {
+      "message": "Zoek en verwijder geïnstalleerde trails uit deze extensie."
+   },
+   "settings_links": {
+      "message": "Links"
+   },
+   "settings_links_desc": {
+      "message": "Snelkoppelingen buiten het pop-upvenster."
+   },
+   "settings_my_trails": {
+      "message": "Mijn trails"
+   },
+   "settings_my_trails_hint": {
+      "message": "Beheer favorieten op de website"
+   },
+   "settings_no_blocked": {
+      "message": "Nog geen geblokkeerde sites."
+   },
+   "settings_no_installed": {
+      "message": "Geen trails geïnstalleerd."
+   },
+   "settings_no_matching": {
+      "message": "Geen overeenkomende trails."
+   },
+   "settings_off": {
+      "message": "uit"
+   },
+   "settings_on": {
+      "message": "aan"
+   },
+   "settings_paused": {
+      "message": "Overal gepauzeerd"
+   },
+   "settings_preview_panels": {
+      "message": "Voorbeeldvensters"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Uitgevouwen/ingevouwen status in de voorbeeldkolom"
+   },
+   "settings_rate_extension": {
+      "message": "Extensie beoordelen"
+   },
+   "settings_rate_hint": {
+      "message": "Reviews in de Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Verwijderen"
+   },
+   "settings_reset": {
+      "message": "Resetten"
+   },
+   "settings_search_library_aria": {
+      "message": "Bibliotheek doorzoeken"
+   },
+   "settings_search_trails": {
+      "message": "Trails zoeken..."
+   },
+   "settings_subtitle": {
+      "message": "Globale trails, geblokkeerde sites, bibliotheek en lay-out."
+   },
+   "settings_title": {
+      "message": "Instellingen"
+   },
+   "settings_trails_off": {
+      "message": "Trails uitschakelen"
+   },
+   "settings_trails_on": {
+      "message": "Trails inschakelen"
+   },
+   "settings_website": {
+      "message": "Website"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Deel alsjeblieft:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Delen op $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Duur"
+   },
+   "slider_effect_size": {
+      "message": "Effectgrootte"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji-grootte"
+   },
+   "slider_follow_lag": {
+      "message": "Volgvertraging"
+   },
+   "slider_follow_rate": {
+      "message": "Volgsnelheid"
+   },
+   "slider_image_size": {
+      "message": "Afbeeldingsgrootte"
+   },
+   "slider_letter_gap": {
+      "message": "Letterafstand"
+   },
+   "slider_opacity": {
+      "message": "Doorzichtigheid"
+   },
+   "slider_particles": {
+      "message": "Deeltjes"
+   },
+   "slider_segments": {
+      "message": "Segmenten"
+   },
+   "slider_shapes": {
+      "message": "Vormen"
+   },
+   "slider_speed": {
+      "message": "Snelheid"
+   },
+   "slider_step": {
+      "message": "Stap"
+   },
+   "slider_text_size": {
+      "message": "Tekstgrootte"
+   },
+   "slider_trail_length": {
+      "message": "Traillengte"
+   },
+   "slider_trail_size": {
+      "message": "Trailgrootte"
+   },
+   "special_collection": {
+      "message": "Speciaal"
+   },
+   "tabs_about": {
+      "message": "Over"
+   },
+   "tabs_cursors": {
+      "message": "Cursors"
+   },
+   "tabs_settings": {
+      "message": "Instellingen"
+   },
+   "tabs_trails": {
+      "message": "Trails"
+   },
+   "unsupported_trail_options": {
+      "message": "Deze trail heeft geen configureerbare opties"
+   }
+}

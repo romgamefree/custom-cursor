@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails huongeza njia za uhuishaji zenye furaha kwenye kielekezi chako - chagua mtindo, urekebishe, na ufanye kuvinjari kuwe na furaha kidogo zaidi. Ukifurahia kiendelezi, hakiki fupi katika Chrome Web Store inatusaidia sana kuendelea kuboresha. Asante kwa msaada wako."
+   },
+   "about_cta_review": {
+      "message": "Acha hakiki"
+   },
+   "about_cta_website": {
+      "message": "Tembelea tovuti"
+   },
+   "about_title": {
+      "message": "Kuhusu Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Hariri"
+   },
+   "button_search": {
+      "message": "Tafuta"
+   },
+   "clear_info_title": {
+      "message": "Maelezo"
+   },
+   "clear_toggle_aria": {
+      "message": "Geuza njia"
+   },
+   "clear_turned_off": {
+      "message": "Njia ya kielekezi imezimwa."
+   },
+   "clear_turned_on": {
+      "message": "Njia ya kielekezi imewashwa."
+   },
+   "color_add_aria": {
+      "message": "Ongeza rangi"
+   },
+   "color_add_title": {
+      "message": "Ongeza rangi"
+   },
+   "color_auto": {
+      "message": "Otomatiki"
+   },
+   "color_custom": {
+      "message": "Maalum"
+   },
+   "color_gradient": {
+      "message": "Mrengo"
+   },
+   "color_remove": {
+      "message": "Ondoa"
+   },
+   "color_remove_aria": {
+      "message": "Ondoa rangi"
+   },
+   "color_remove_title": {
+      "message": "Ondoa rangi ya mwisho"
+   },
+   "color_trail_aria": {
+      "message": "Rangi ya njia"
+   },
+   "common_off": {
+      "message": "Zima"
+   },
+   "common_on": {
+      "message": "Washa"
+   },
+   "cursors_badge": {
+      "message": "Inaendelezwa"
+   },
+   "cursors_body": {
+      "message": "Vihisi maalum vinakuja. Kichupo hiki bado kinaendelezwa. Unataka haraka zaidi? Acha maoni mafupi kwenye Chrome Web Store - inatusaidia sana kuweka kipaumbele na kutoa haraka zaidi."
+   },
+   "cursors_cta_review": {
+      "message": "Acha maoni ili kuharakisha"
+   },
+   "cursors_title": {
+      "message": "Vihisi"
+   },
+   "default_trail_text": {
+      "message": "Njia Yako ya Kielekezi"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Fuata kielekezi"
+   },
+   "direction_label": {
+      "message": "Mwelekeo"
+   },
+   "direction_reverse": {
+      "message": "Kinyume"
+   },
+   "emoji_add": {
+      "message": "Ongeza"
+   },
+   "emoji_cat_fun": {
+      "message": "Furaha"
+   },
+   "emoji_cat_hearts": {
+      "message": "Nyoyo"
+   },
+   "emoji_cat_nature": {
+      "message": "Asili"
+   },
+   "emoji_cat_smileys": {
+      "message": "Tabasamu"
+   },
+   "emoji_cat_symbols": {
+      "message": "Alama"
+   },
+   "emoji_choose": {
+      "message": "Chagua alama"
+   },
+   "emoji_close_picker": {
+      "message": "Funga kichaguzi"
+   },
+   "emoji_remove": {
+      "message": "Ondoa"
+   },
+   "extras_animation": {
+      "message": "Uhuishaji"
+   },
+   "extras_burst_on_click": {
+      "message": "Mlipuko unapobofya"
+   },
+   "extras_click_burst": {
+      "message": "Mlipuko wa Bofya"
+   },
+   "extras_clock_colors": {
+      "message": "Rangi za Saa"
+   },
+   "extras_date": {
+      "message": "Tarehe"
+   },
+   "extras_easing": {
+      "message": "Ulegezaji"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Uso"
+   },
+   "extras_font_placeholder": {
+      "message": "Familia ya fonti"
+   },
+   "extras_hours": {
+      "message": "Saa"
+   },
+   "extras_minutes": {
+      "message": "Dakika"
+   },
+   "extras_options": {
+      "message": "Chaguo"
+   },
+   "extras_pattern": {
+      "message": "Muundo"
+   },
+   "extras_seconds": {
+      "message": "Sekunde"
+   },
+   "extras_symbols": {
+      "message": "Alama"
+   },
+   "extras_text": {
+      "message": "Maandishi"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Maandishi ya njia"
+   },
+   "extras_website_custom_images": {
+      "message": "Picha maalum za tovuti"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>imeongezwa kwenye vipendwa!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>imeondolewa kutoka vipendwa!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Kuhusu"
+   },
+   "footer_button_more": {
+      "message": "Njia Zaidi"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "Maswali yanayoulizwa mara kwa mara"
+   },
+   "footer_rate_us_aria": {
+      "message": "Tukadirie"
+   },
+   "hint_settings": {
+      "message": "Simamia"
+   },
+   "hint_size": {
+      "message": "Ukubwa"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "mpya"
+   },
+   "newPacks_title": {
+      "message": "Njia Mpya"
+   },
+   "not_found_title": {
+      "message": "Lo, hakuna kilichopatikana katika kiendelezi"
+   },
+   "not_found_visit": {
+      "message": "tembelea tovuti yetu"
+   },
+   "notification_fallback": {
+      "message": "Arifa"
+   },
+   "notifications_closeBtn": {
+      "message": "Funga"
+   },
+   "pack_add_favorite": {
+      "message": "Ongeza kwenye vipendwa"
+   },
+   "pack_applied": {
+      "message": "Njia ya kielekezi imetumika"
+   },
+   "pack_edit": {
+      "message": "Hariri"
+   },
+   "pack_link": {
+      "message": "Kiungo"
+   },
+   "pack_remove": {
+      "message": "Ondoa"
+   },
+   "pack_remove_favorite": {
+      "message": "Ondoa kutoka vipendwa"
+   },
+   "pack_selected": {
+      "message": "Njia imechaguliwa"
+   },
+   "pack_swap": {
+      "message": "Badilisha"
+   },
+   "preview_adjust": {
+      "message": "Rekebisha"
+   },
+   "preview_color": {
+      "message": "Rangi"
+   },
+   "preview_direction": {
+      "message": "Mwelekeo"
+   },
+   "preview_move_mouse": {
+      "message": "Sogeza kipanya kwa onyesho"
+   },
+   "preview_no_sliders": {
+      "message": "Hakuna telezo kwa njia hii. Tumia chaguo hapa chini."
+   },
+   "preview_open_full": {
+      "message": "Fungua ukurasa kamili"
+   },
+   "preview_reset_button": {
+      "message": "Weka upya"
+   },
+   "preview_reset_message": {
+      "message": "Mipangilio ya njia imerejeshwa kwa chaguo-msingi"
+   },
+   "preview_reset_title": {
+      "message": "Weka upya"
+   },
+   "preview_select_trail": {
+      "message": "Chagua njia"
+   },
+   "preview_trail_fallback": {
+      "message": "Onyesho la njia"
+   },
+   "review_prompt_body": {
+      "message": "Maoni mafupi kwenye Chrome Web Store yanasaidia wengine kupata kiendelezi - na yanatusaidia kutoa kichupo cha Cursors na nyayo mpya haraka zaidi. Asante!"
+   },
+   "review_prompt_cta": {
+      "message": "Acha maoni"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Ombi dogo"
+   },
+   "review_prompt_later": {
+      "message": "Labda baadaye"
+   },
+   "review_prompt_title": {
+      "message": "Unafurahia Cursor Trails?"
+   },
+   "search": {
+      "message": "Tafuta njia..."
+   },
+   "settings_accordions": {
+      "message": "Akordioni za mkusanyiko"
+   },
+   "settings_accordions_desc": {
+      "message": "Mikusanyiko wazi/waliofungwa kwenye kichupo cha Njia"
+   },
+   "settings_active_allowed": {
+      "message": "Hai kwenye tovuti zinazoruhusiwa"
+   },
+   "settings_add": {
+      "message": "Ongeza"
+   },
+   "settings_already_blocked": {
+      "message": "Tayari imezuiwa · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Zuia ya sasa · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Njia hubaki zimezimwa kwenye vikoa hivi hata zikiwashwa."
+   },
+   "settings_blocked_sites": {
+      "message": "Tovuti zilizozuiwa"
+   },
+   "settings_collection_fallback": {
+      "message": "Mkusanyiko"
+   },
+   "settings_cursor_trails": {
+      "message": "Njia za kielekezi"
+   },
+   "settings_domain_aria": {
+      "message": "Kikoa cha kuzuia"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Jumla"
+   },
+   "settings_general_desc": {
+      "message": "Zima njia za kielekezi kwa kila tovuti mara moja."
+   },
+   "settings_interface": {
+      "message": "Kiolesura"
+   },
+   "settings_interface_desc": {
+      "message": "Weka upya mpangilio wa dirisha bila kubadilisha njia zako."
+   },
+   "settings_library": {
+      "message": "Maktaba"
+   },
+   "settings_library_desc": {
+      "message": "Tafuta na ondoa njia zilizosakinishwa kutoka kiendelezi hiki."
+   },
+   "settings_links": {
+      "message": "Viungo"
+   },
+   "settings_links_desc": {
+      "message": "Njia za mkato nje ya dirisha."
+   },
+   "settings_my_trails": {
+      "message": "Njia Zangu"
+   },
+   "settings_my_trails_hint": {
+      "message": "Simamia vipendwa kwenye tovuti"
+   },
+   "settings_no_blocked": {
+      "message": "Hakuna tovuti zilizozuiwa bado."
+   },
+   "settings_no_installed": {
+      "message": "Hakuna njia zilizosakinishwa."
+   },
+   "settings_no_matching": {
+      "message": "Hakuna njia zinazolingana."
+   },
+   "settings_off": {
+      "message": "zima"
+   },
+   "settings_on": {
+      "message": "washa"
+   },
+   "settings_paused": {
+      "message": "Imesimamishwa kila mahali"
+   },
+   "settings_preview_panels": {
+      "message": "Paneli za onyesho"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Hali ya kupanua/kukunja katika safu ya onyesho"
+   },
+   "settings_rate_extension": {
+      "message": "Kadiria kiendelezi"
+   },
+   "settings_rate_hint": {
+      "message": "Hakiki za Chrome Web Store"
+   },
+   "settings_remove": {
+      "message": "Ondoa"
+   },
+   "settings_reset": {
+      "message": "Weka upya"
+   },
+   "settings_search_library_aria": {
+      "message": "Tafuta katika maktaba"
+   },
+   "settings_search_trails": {
+      "message": "Tafuta njia..."
+   },
+   "settings_subtitle": {
+      "message": "Njia za kimataifa, tovuti zilizozuiwa, maktaba, na mpangilio."
+   },
+   "settings_title": {
+      "message": "Mipangilio"
+   },
+   "settings_trails_off": {
+      "message": "Zima njia"
+   },
+   "settings_trails_on": {
+      "message": "Washa njia"
+   },
+   "settings_website": {
+      "message": "Tovuti"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Tafadhali shiriki:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Shiriki kwenye $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Muda"
+   },
+   "slider_effect_size": {
+      "message": "Ukubwa wa Athari"
+   },
+   "slider_emoji_size": {
+      "message": "Ukubwa wa Emoji"
+   },
+   "slider_follow_lag": {
+      "message": "Ucheleweshaji wa Kufuata"
+   },
+   "slider_follow_rate": {
+      "message": "Kiwango cha Kufuata"
+   },
+   "slider_image_size": {
+      "message": "Ukubwa wa Picha"
+   },
+   "slider_letter_gap": {
+      "message": "Pengo la Herufi"
+   },
+   "slider_opacity": {
+      "message": "Uwazi"
+   },
+   "slider_particles": {
+      "message": "Chembe"
+   },
+   "slider_segments": {
+      "message": "Sehemu"
+   },
+   "slider_shapes": {
+      "message": "Maumbo"
+   },
+   "slider_speed": {
+      "message": "Kasi"
+   },
+   "slider_step": {
+      "message": "Hatua"
+   },
+   "slider_text_size": {
+      "message": "Ukubwa wa Maandishi"
+   },
+   "slider_trail_length": {
+      "message": "Urefu wa Njia"
+   },
+   "slider_trail_size": {
+      "message": "Ukubwa wa Njia"
+   },
+   "special_collection": {
+      "message": "Maalum"
+   },
+   "tabs_about": {
+      "message": "Kuhusu"
+   },
+   "tabs_cursors": {
+      "message": "Vihisi"
+   },
+   "tabs_settings": {
+      "message": "Mipangilio"
+   },
+   "tabs_trails": {
+      "message": "Njia"
+   },
+   "unsupported_trail_options": {
+      "message": "Njia hii haina chaguo zinazoweza kusanidiwa"
+   }
+}

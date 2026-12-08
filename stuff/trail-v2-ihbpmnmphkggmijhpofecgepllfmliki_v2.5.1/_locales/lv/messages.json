@@ -1,0 +1,534 @@
+{
+   "about_body": {
+      "message": "Cursor Trails pievieno jautrus animētus celiņus jūsu kursoram - izvēlieties stilu, pielāgojiet to un padariet pārlūkošanu mazliet jautrāku. Ja jums patīk paplašinājums, īsa atsauksme Chrome Web Store patiešām palīdz mums to uzlabot. Paldies par atbalstu."
+   },
+   "about_cta_review": {
+      "message": "Atstāt atsauksmi"
+   },
+   "about_cta_website": {
+      "message": "Apmeklēt vietni"
+   },
+   "about_title": {
+      "message": "Par Cursor Trails"
+   },
+   "brand_name": {
+      "message": "Cursor Trails"
+   },
+   "buttonEdit": {
+      "message": "Rediģēt"
+   },
+   "button_search": {
+      "message": "Meklēt"
+   },
+   "clear_info_title": {
+      "message": "Info"
+   },
+   "clear_toggle_aria": {
+      "message": "Pārslēgt celiņus"
+   },
+   "clear_turned_off": {
+      "message": "Kursora celiņš ir izslēgts."
+   },
+   "clear_turned_on": {
+      "message": "Kursora celiņš ir ieslēgts."
+   },
+   "color_add_aria": {
+      "message": "Pievienot krāsu"
+   },
+   "color_add_title": {
+      "message": "Pievienot krāsu"
+   },
+   "color_auto": {
+      "message": "Auto"
+   },
+   "color_custom": {
+      "message": "Pielāgots"
+   },
+   "color_gradient": {
+      "message": "Gradients"
+   },
+   "color_remove": {
+      "message": "Noņemt"
+   },
+   "color_remove_aria": {
+      "message": "Noņemt krāsu"
+   },
+   "color_remove_title": {
+      "message": "Noņemt pēdējo krāsu"
+   },
+   "color_trail_aria": {
+      "message": "Celiņa krāsa"
+   },
+   "common_off": {
+      "message": "Izslēgts"
+   },
+   "common_on": {
+      "message": "Ieslēgts"
+   },
+   "cursors_badge": {
+      "message": "Izstrādē"
+   },
+   "cursors_body": {
+      "message": "Pielāgoti kursori ir ceļā. Šī cilne vēl ir izstrādē. Vēlaties ātrāk? Atstājiet īsu atsauksmi Chrome Web Store - tas tiešām palīdz mums noteikt prioritātes un izlaist ātrāk."
+   },
+   "cursors_cta_review": {
+      "message": "Atstājiet atsauksmi, lai paātrinātu"
+   },
+   "cursors_title": {
+      "message": "Kursori"
+   },
+   "default_trail_text": {
+      "message": "Jūsu kursora celiņš"
+   },
+   "description": {
+      "message": "Fill your browsing experience with bright sparkling stars following your cursor on the screen"
+   },
+   "direction_follow": {
+      "message": "Sekot kursoram"
+   },
+   "direction_label": {
+      "message": "Virziens"
+   },
+   "direction_reverse": {
+      "message": "Apgriezts"
+   },
+   "emoji_add": {
+      "message": "Pievienot"
+   },
+   "emoji_cat_fun": {
+      "message": "Jautri"
+   },
+   "emoji_cat_hearts": {
+      "message": "Sirdis"
+   },
+   "emoji_cat_nature": {
+      "message": "Daba"
+   },
+   "emoji_cat_smileys": {
+      "message": "Smaidiņi"
+   },
+   "emoji_cat_symbols": {
+      "message": "Simboli"
+   },
+   "emoji_choose": {
+      "message": "Izvēlēties simbolus"
+   },
+   "emoji_close_picker": {
+      "message": "Aizvērt izvēlni"
+   },
+   "emoji_remove": {
+      "message": "Noņemt"
+   },
+   "extras_animation": {
+      "message": "Animācija"
+   },
+   "extras_burst_on_click": {
+      "message": "Uzliesmojums klikšķī"
+   },
+   "extras_click_burst": {
+      "message": "Klikšķa uzliesmojums"
+   },
+   "extras_clock_colors": {
+      "message": "Pulksteņa krāsas"
+   },
+   "extras_date": {
+      "message": "Datums"
+   },
+   "extras_easing": {
+      "message": "Iešana"
+   },
+   "extras_emoji": {
+      "message": "Emoji"
+   },
+   "extras_face": {
+      "message": "Seja"
+   },
+   "extras_font_placeholder": {
+      "message": "Fonta saime"
+   },
+   "extras_hours": {
+      "message": "Stundas"
+   },
+   "extras_minutes": {
+      "message": "Minūtes"
+   },
+   "extras_options": {
+      "message": "Opcijas"
+   },
+   "extras_pattern": {
+      "message": "Raksts"
+   },
+   "extras_seconds": {
+      "message": "Sekundes"
+   },
+   "extras_symbols": {
+      "message": "Simboli"
+   },
+   "extras_text": {
+      "message": "Teksts"
+   },
+   "extras_trail_text_placeholder": {
+      "message": "Celiņa teksts"
+   },
+   "extras_website_custom_images": {
+      "message": "Vietnes pielāgotie attēli"
+   },
+   "favorite_added_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>pievienots favorītiem!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "favorite_removed_html": {
+      "message": "<strong>$1$ Cursor Trail:</strong> <p>noņemts no favorītiem!</p>",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "footer_about": {
+      "message": "Par"
+   },
+   "footer_button_more": {
+      "message": "Vairāk celiņu"
+   },
+   "footer_button_more_tooltip": {
+      "message": "View more trails"
+   },
+   "footer_button_rateUs_tooltip": {
+      "message": "Rate Us"
+   },
+   "footer_button_settings": {
+      "message": "Settings"
+   },
+   "footer_faq": {
+      "message": "BUJ"
+   },
+   "footer_rate_us_aria": {
+      "message": "Novērtē mūs"
+   },
+   "hint_settings": {
+      "message": "Pārvaldīt"
+   },
+   "hint_size": {
+      "message": "Izmērs"
+   },
+   "logo_alt": {
+      "message": "Cursor Trails"
+   },
+   "name": {
+      "message": "Cursor Trails - Custom Cursor Trails"
+   },
+   "newPacks_badge": {
+      "message": "jauns"
+   },
+   "newPacks_title": {
+      "message": "Jauni celiņi"
+   },
+   "not_found_title": {
+      "message": "Ups, paplašinājumā nekas nav atrasts"
+   },
+   "not_found_visit": {
+      "message": "apmeklējiet mūsu vietni"
+   },
+   "notification_fallback": {
+      "message": "Paziņojums"
+   },
+   "notifications_closeBtn": {
+      "message": "Aizvērt"
+   },
+   "pack_add_favorite": {
+      "message": "Pievienot favorītiem"
+   },
+   "pack_applied": {
+      "message": "Kursora celiņš lietots"
+   },
+   "pack_edit": {
+      "message": "Rediģēt"
+   },
+   "pack_link": {
+      "message": "Saite"
+   },
+   "pack_remove": {
+      "message": "Noņemt"
+   },
+   "pack_remove_favorite": {
+      "message": "Noņemt no favorītiem"
+   },
+   "pack_selected": {
+      "message": "Celiņš izvēlēts"
+   },
+   "pack_swap": {
+      "message": "Apmainīt"
+   },
+   "preview_adjust": {
+      "message": "Pielāgot"
+   },
+   "preview_color": {
+      "message": "Krāsa"
+   },
+   "preview_direction": {
+      "message": "Virziens"
+   },
+   "preview_move_mouse": {
+      "message": "Kustiniet peli priekšskatījumam"
+   },
+   "preview_no_sliders": {
+      "message": "Šim celiņam nav slīdņu. Izmantojiet opcijas zemāk."
+   },
+   "preview_open_full": {
+      "message": "Atvērt pilnu lapu"
+   },
+   "preview_reset_button": {
+      "message": "Atiestatīt"
+   },
+   "preview_reset_message": {
+      "message": "Celiņa iestatījumi atjaunoti uz noklusējumu"
+   },
+   "preview_reset_title": {
+      "message": "Atiestatīt"
+   },
+   "preview_select_trail": {
+      "message": "Izvēlēties celiņu"
+   },
+   "preview_trail_fallback": {
+      "message": "Celiņa priekšskatījums"
+   },
+   "review_prompt_body": {
+      "message": "Īsa atsauksme Chrome Web Store palīdz citiem atrast paplašinājumu - un mums ātrāk izlaist cilni Cursors un jaunas pēdas. Paldies!"
+   },
+   "review_prompt_cta": {
+      "message": "Atstāt atsauksmi"
+   },
+   "review_prompt_eyebrow": {
+      "message": "Neliels lūgums"
+   },
+   "review_prompt_later": {
+      "message": "Varbūt vēlāk"
+   },
+   "review_prompt_title": {
+      "message": "Vai jums patīk Cursor Trails?"
+   },
+   "search": {
+      "message": "Meklēt celiņus..."
+   },
+   "settings_accordions": {
+      "message": "Kolekciju akordeoni"
+   },
+   "settings_accordions_desc": {
+      "message": "Atvērtas/aizvērtas kolekcijas cilnē Celiņi"
+   },
+   "settings_active_allowed": {
+      "message": "Aktīvs atļautajās vietnēs"
+   },
+   "settings_add": {
+      "message": "Pievienot"
+   },
+   "settings_already_blocked": {
+      "message": "Jau bloķēts · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_block_current": {
+      "message": "Bloķēt pašreizējo · $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "settings_blocked_desc": {
+      "message": "Celiņi šajos domēnos paliek izslēgti pat ja ir iespējoti."
+   },
+   "settings_blocked_sites": {
+      "message": "Bloķētās vietnes"
+   },
+   "settings_collection_fallback": {
+      "message": "Kolekcija"
+   },
+   "settings_cursor_trails": {
+      "message": "Kursora celiņi"
+   },
+   "settings_domain_aria": {
+      "message": "Bloķējamais domēns"
+   },
+   "settings_domain_placeholder": {
+      "message": "example.com"
+   },
+   "settings_general": {
+      "message": "Vispārīgi"
+   },
+   "settings_general_desc": {
+      "message": "Izslēgt kursora celiņus visām vietnēm uzreiz."
+   },
+   "settings_interface": {
+      "message": "Saskarne"
+   },
+   "settings_interface_desc": {
+      "message": "Atiestatīt uznirstošā loga izkārtojumu nemainot celiņus."
+   },
+   "settings_library": {
+      "message": "Bibliotēka"
+   },
+   "settings_library_desc": {
+      "message": "Meklējiet un noņemiet instalētos celiņus no šī paplašinājuma."
+   },
+   "settings_links": {
+      "message": "Saites"
+   },
+   "settings_links_desc": {
+      "message": "Saīsnes ārpus uznirstošā loga."
+   },
+   "settings_my_trails": {
+      "message": "Mani celiņi"
+   },
+   "settings_my_trails_hint": {
+      "message": "Pārvaldiet favorītus vietnē"
+   },
+   "settings_no_blocked": {
+      "message": "Vēl nav bloķētu vietņu."
+   },
+   "settings_no_installed": {
+      "message": "Nav instalētu celiņu."
+   },
+   "settings_no_matching": {
+      "message": "Nav atbilstošu celiņu."
+   },
+   "settings_off": {
+      "message": "izsl."
+   },
+   "settings_on": {
+      "message": "iesl."
+   },
+   "settings_paused": {
+      "message": "Pauzēts visur"
+   },
+   "settings_preview_panels": {
+      "message": "Priekšskatījuma paneļi"
+   },
+   "settings_preview_panels_desc": {
+      "message": "Izvērst/sakļaut stāvoklis priekšskatījuma kolonnā"
+   },
+   "settings_rate_extension": {
+      "message": "Novērtēt paplašinājumu"
+   },
+   "settings_rate_hint": {
+      "message": "Chrome Web Store atsauksmes"
+   },
+   "settings_remove": {
+      "message": "Noņemt"
+   },
+   "settings_reset": {
+      "message": "Atiestatīt"
+   },
+   "settings_search_library_aria": {
+      "message": "Meklēt bibliotēkā"
+   },
+   "settings_search_trails": {
+      "message": "Meklēt celiņus..."
+   },
+   "settings_subtitle": {
+      "message": "Globālie celiņi, bloķētās vietnes, bibliotēka un izkārtojums."
+   },
+   "settings_title": {
+      "message": "Iestatījumi"
+   },
+   "settings_trails_off": {
+      "message": "Izslēgt celiņus"
+   },
+   "settings_trails_on": {
+      "message": "Ieslēgt celiņus"
+   },
+   "settings_website": {
+      "message": "Vietne"
+   },
+   "settings_website_hint": {
+      "message": "cursor-trails.com"
+   },
+   "sharing_please": {
+      "message": "Lūdzu, dalieties:"
+   },
+   "short_name": {
+      "message": "Cursor Sparkles"
+   },
+   "sideBarSharing": {
+      "message": "Dalīties $1$",
+      "placeholders": {
+         "1": {
+            "content": "$1"
+         }
+      }
+   },
+   "slider_duration": {
+      "message": "Ilgums"
+   },
+   "slider_effect_size": {
+      "message": "Efekta izmērs"
+   },
+   "slider_emoji_size": {
+      "message": "Emoji izmērs"
+   },
+   "slider_follow_lag": {
+      "message": "Sekošanas aizture"
+   },
+   "slider_follow_rate": {
+      "message": "Sekošanas ātrums"
+   },
+   "slider_image_size": {
+      "message": "Attēla izmērs"
+   },
+   "slider_letter_gap": {
+      "message": "Atstarpe starp burtiem"
+   },
+   "slider_opacity": {
+      "message": "Neaustspīdība"
+   },
+   "slider_particles": {
+      "message": "Daļiņas"
+   },
+   "slider_segments": {
+      "message": "Segmenti"
+   },
+   "slider_shapes": {
+      "message": "Formas"
+   },
+   "slider_speed": {
+      "message": "Ātrums"
+   },
+   "slider_step": {
+      "message": "Solis"
+   },
+   "slider_text_size": {
+      "message": "Teksta izmērs"
+   },
+   "slider_trail_length": {
+      "message": "Celiņa garums"
+   },
+   "slider_trail_size": {
+      "message": "Celiņa izmērs"
+   },
+   "special_collection": {
+      "message": "Īpašs"
+   },
+   "tabs_about": {
+      "message": "Par"
+   },
+   "tabs_cursors": {
+      "message": "Kursori"
+   },
+   "tabs_settings": {
+      "message": "Iestatījumi"
+   },
+   "tabs_trails": {
+      "message": "Celiņi"
+   },
+   "unsupported_trail_options": {
+      "message": "Šim celiņam nav konfigurējamu opciju"
+   }
+}
