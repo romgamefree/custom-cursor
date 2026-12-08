@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn any picture into a custom cursor, right in your browser.">
+  <title>Create your cursor</title>
+  <link rel="stylesheet" href="create.css">
+</head>
+<body>
+  <main class="creator">
+    <header class="creator-head">
+      <div>
+        <p class="eyebrow">CUSTOM CURSOR</p>
+        <h1>Create your cursor</h1>
+        <p class="intro">Turn any picture into a cursor. Everything happens in your browser: the picture is never uploaded.</p>
+      </div>
+      <div class="extension-state" id="extension-state" data-state="checking">Checking extension…</div>
+    </header>
+
+    <div class="workspace">
+      <section class="panel" aria-label="Picture">
+        <div class="tabs" role="tablist" aria-label="Which image to edit">
+          <button type="button" role="tab" data-slot="cursor" aria-selected="true">Cursor</button>
+          <button type="button" role="tab" data-slot="pointer" aria-selected="false">Pointer <small>optional</small></button>
+        </div>
+
+        <label class="dropzone" id="dropzone">
+          <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp">
+          <strong>Drop a picture here, paste one, or choose a file</strong>
+          <span id="dropzone-hint"></span>
+        </label>
+
+        <div id="editor" hidden>
+          <canvas id="source-canvas" class="checker" title="Click an area to erase it"></canvas>
+
+          <fieldset>
+            <legend>Background</legend>
+            <label class="check"><input id="plain-input" type="checkbox"> Remove plain background</label>
+            <label class="slider">Tolerance <input id="tolerance-input" type="range" min="1" max="60" value="18"></label>
+            <p class="hint">Click the picture to erase another area of the same colour.</p>
+            <div class="buttons">
+              <button type="button" id="undo-button">Undo click</button>
+              <button type="button" id="ai-button" hidden>Remove background with AI</button>
+              <a id="ai-link" class="button" target="_blank" rel="noopener" hidden>Remove background with AI on the website</a>
+              <button type="button" id="original-button">Use original</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Fit</legend>
+            <label class="slider">Zoom <input id="zoom-input" type="range" min="40" max="250" value="100"></label>
+            <label class="check"><input id="outline-input" type="checkbox"> Sticker outline</label>
+            <div class="buttons">
+              <button type="button" id="center-button">Re-centre</button>
+              <button type="button" id="replace-button">Replace picture</button>
+              <button type="button" id="discard-button">Remove picture</button>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="panel" aria-label="Result">
+        <div class="stage checker" id="stage">
+          <canvas id="art-canvas" width="128" height="128"></canvas>
+          <i id="hotspot-marker" hidden></i>
+        </div>
+        <p class="hint" id="stage-hint"></p>
+        <div class="buttons"><button type="button" id="auto-hotspot-button">Auto click point</button></div>
+
+        <div class="chips" aria-label="Actual size preview">
+          <span class="chip light"><img id="chip-cursor-light" alt="Cursor at 32px on a light page" width="32" height="32"><img id="chip-pointer-light" alt="Pointer at 32px on a light page" width="32" height="32"></span>
+          <span class="chip dark"><img id="chip-cursor-dark" alt="Cursor at 32px on a dark page" width="32" height="32"><img id="chip-pointer-dark" alt="Pointer at 32px on a dark page" width="32" height="32"></span>
+        </div>
+
+        <div class="try" id="try-area">
+          <p>Move the mouse here to try it.</p>
+          <p><a href="#" id="try-link">A link</a> <button type="button" id="try-button">A button</button></p>
+        </div>
+
+        <label class="name-field">Name <input id="name-input" type="text" maxlength="40" placeholder="My cursor" autocomplete="off"></label>
+        <div class="buttons">
+          <button type="button" id="add-button" class="primary" disabled>Add to extension</button>
+          <button type="button" id="download-button" disabled>Download PNG</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+    </div>
+
+    <section class="panel mine" aria-labelledby="mine-title">
+      <h2 id="mine-title">My cursors</h2>
+      <p class="hint" id="mine-empty">Cursors you add appear here and in the extension popup.</p>
+      <ul id="mine-list"></ul>
+    </section>
+  </main>
+  <script src="libs/cursor-maker.js"></script>
+  <script src="create.js"></script>
+</body>
+</html>

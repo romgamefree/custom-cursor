@@ -46,7 +46,8 @@ const context = await chromium.launchPersistentContext(profile, {
 async function cursorOf(page, selector) {
   return page.evaluate(async selector => {
     const value = getComputedStyle(document.querySelector(selector)).cursor
-    const match = value.match(/^url\("(data:image\/png;base64,[^"]+)"\) (\d+) (\d+), (\w+)$/)
+    // A cursor is a pair of images: this reads the standard one. The second, sharper one is for high-density screens.
+    const match = value.match(/^(?:image-set\()?url\("(data:image\/png;base64,[^"]+)"\)(?: 1dppx, url\("[^"]+"\) [\d.]+dppx\))? (\d+) (\d+), (\w+)$/)
     if (!match) return { value: value.slice(0, 80) }
     const image = new Image()
     image.src = match[1]
@@ -55,7 +56,7 @@ async function cursorOf(page, selector) {
   }, selector)
 }
 
-const cursorImage = (page, selector) => page.evaluate(selector => getComputedStyle(document.querySelector(selector)).cursor.match(/^url\("([^"]+)"\)/)?.[1], selector)
+const cursorImage = (page, selector) => page.evaluate(selector => getComputedStyle(document.querySelector(selector)).cursor.match(/^(?:image-set\()?url\("([^"]+)"\)/)?.[1], selector)
 
 // How much the effects canvas is showing: -1 when there is no canvas at all.
 const paintedPixels = page => page.evaluate(() => {

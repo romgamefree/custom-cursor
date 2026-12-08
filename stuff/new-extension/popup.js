@@ -8,6 +8,7 @@ const elements = {
   output: document.querySelector('#size-output'),
   status: document.querySelector('#status'),
   effects: document.querySelector('#effects-input'),
+  create: document.querySelector('#create-button'),
   clear: document.querySelector('#clear-button')
 };
 
@@ -38,9 +39,11 @@ async function clearCursor() {
 }
 
 // Storage returns collections in key order, so catalog groups carry an explicit
-// `order`; collections installed from a web page follow them.
+// `order`; collections installed from a web page follow them. The cursors
+// people made themselves come first.
 function allPacks() {
-  const ordered = Object.values(state.collections).sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity));
+  const rank = group => group.slug === USER_COLLECTION.slug ? -1 : group.order ?? Infinity;
+  const ordered = Object.values(state.collections).sort((a, b) => rank(a) - rank(b));
   return ordered.flatMap(collection =>
     (collection.items || []).map(pack => ({ pack, collection: collection.name }))
   );
@@ -134,6 +137,8 @@ elements.effects.addEventListener('change', async () => {
   setStatus(elements.effects.checked ? 'Effects on' : 'Effects off');
 });
 elements.clear.addEventListener('click', clearCursor);
+// The creator opens in a tab: a popup closes as soon as a file dialog opens.
+elements.create.addEventListener('click', () => chrome.tabs.create({ url: chrome.runtime.getURL('create.html') }));
 storage.onChanged.addListener(changes => {
   if (changes.collection) {
     const previousNames = new Set(Object.values(state.collections).map(group => group.name));

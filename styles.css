@@ -7,6 +7,9 @@ button, input, select { font: inherit; }
 .eyebrow { margin: 0 0 8px; color: var(--purple); font-size: 11px; font-weight: 800; letter-spacing: .18em; }
 h1 { margin: 0; font-size: clamp(32px, 4vw, 52px); letter-spacing: -.045em; }
 .intro { margin: 9px 0 0; color: var(--muted); }
+.topbar-actions { display: flex; align-items: center; gap: 10px; }
+.create-link { padding: 9px 14px; border-radius: 999px; color: #fff; background: var(--blue); font-weight: 750; text-decoration: none; white-space: nowrap; }
+.create-link:hover { background: #0f79c6; }
 .extension-state { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: var(--panel); white-space: nowrap; }
 .extension-state[data-state="ready"] { color: var(--green); border-color: #9bd8bc; background: #f1fff8; }
 .extension-state[data-state="error"] { color: var(--red); border-color: #efbdc7; background: #fff7f8; }
@@ -46,4 +49,4 @@ tbody tr:hover { background: #fbfdff; }
 code { padding: 2px 5px; border-radius: 4px; background: #e8f0f2; }
 .toast { position: fixed; right: 22px; bottom: 22px; z-index: 4; max-width: min(420px, calc(100% - 44px)); padding: 12px 15px; border-radius: 9px; color: white; background: #1e2c31; box-shadow: 0 12px 30px #15252a38; opacity: 0; pointer-events: none; transform: translateY(8px); transition: .2s ease; }
 .toast.show { opacity: 1; transform: translateY(0); }
-@media (max-width: 800px) { .page-shell { width: min(100% - 24px, 1480px); padding-top: 22px; }.topbar, .toolbar { align-items: stretch; flex-direction: column; }.extension-state { align-self: flex-start; }.filter-field { width: 100%; }.result-count { margin-left: 0; padding-bottom: 0; }.table-wrap { overflow-x: auto; } table { min-width: 920px; } }
+@media (max-width: 800px) { .page-shell { width: min(100% - 24px, 1480px); padding-top: 22px; }.topbar, .toolbar { align-items: stretch; flex-direction: column; }.topbar-actions { flex-wrap: wrap; }.filter-field { width: 100%; }.result-count { margin-left: 0; padding-bottom: 0; }.table-wrap { overflow-x: auto; } table { min-width: 920px; } }
