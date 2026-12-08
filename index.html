@@ -5,9 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A compact custom cursor collection browser.">
   <title>Cursor Library</title>
+  <link rel="stylesheet" href="./site.css">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="site-brand" href="./index.html">Custom Cursor</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html" aria-current="page">Library</a>
+      <a href="./create.html">Create cursor</a>
+    </nav>
+  </header>
+
   <main class="page-shell">
     <header class="topbar">
       <div>
@@ -37,6 +46,12 @@
 
     <p class="page-note" id="pageNote">Data is loaded from <code>libs/collections.json</code>.</p>
   </main>
+
+  <footer class="site-footer">
+    <p>Make your cursor feel like yours.</p>
+    <a href="./create.html">Create a cursor</a>
+  </footer>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script type="module" src="./app.js"></script>
 </body>

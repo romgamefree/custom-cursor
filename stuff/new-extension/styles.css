@@ -14,8 +14,8 @@ button, input { font: inherit; }
 .topbar { display: flex; align-items: center; gap: 8px; margin-bottom: 9px; }
 .eyebrow { margin: 0 0 2px; color: var(--blue); font-size: 9px; font-weight: 800; letter-spacing: .14em; }
 h1 { margin: 0; font-size: 18px; letter-spacing: -.03em; }
-.icon-button { display: grid; width: 28px; height: 28px; place-items: center; border: 0; border-radius: 50%; background: #fff; color: #37a1ed; cursor: pointer; font-size: 19px; line-height: 1; box-shadow: 0 1px 4px #16324d16; }
-.icon-button svg { width: 19px; height: 19px; }
+.icon-button { display: inline-grid; width: 28px; height: 28px; place-items: center; padding: 0; border: 0; border-radius: 50%; background: #fff; color: #37a1ed; cursor: pointer; font-size: 19px; line-height: 1; box-shadow: 0 1px 4px #16324d16; }
+.icon-button svg { display: block; width: 18px; height: 18px; flex: 0 0 18px; }
 .icon-button:hover { background: var(--blue-soft); color: #1679c5; }
 .search-wrap { display: flex; min-width: 0; flex: 1; align-items: center; gap: 7px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--muted); }
 .search-icon { flex: 0 0 20px; }

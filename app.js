@@ -2,7 +2,7 @@
 const params = new URLSearchParams(location.search)
 const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname)
 const localExtensionId = isLocal ? params.get('extensionId') : null
-const defaultExtensionId = isLocal ? 'jdmjkpkkhbepkcpeepojhpfbgncopflb' : EXTENSION_ID
+const defaultExtensionId = isLocal ? 'eeckgimlnpbnoekeafcgndpoobchhlai' : EXTENSION_ID
 const extensionIdAttribute = 'data-custom-cursor-extension-id'
 const state = { items: [], config: null, query: params.get('q') || '', category: 'all', readyOnly: false, pending: null }
 const rows = document.querySelector('#cursorRows')
