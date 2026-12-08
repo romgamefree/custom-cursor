@@ -43,6 +43,7 @@ legend { padding: 0 6px; color: var(--muted); font-size: 11px; font-weight: 800;
 .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
 button, .button { padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: #fbfdfe; font-size: 13px; font-weight: 600; text-decoration: none; cursor: pointer; }
 button:hover:not(:disabled), .button:hover { border-color: var(--blue); color: var(--blue); }
+.tabs button[aria-selected="true"]:hover { color: #fff; border-color: #0f79c6; background: #0f79c6; }
 button:disabled { color: #9aa8ad; background: #eef3f4; cursor: not-allowed; }
 button.primary { color: #fff; border-color: var(--blue); background: var(--blue); }
 button.primary:hover:not(:disabled) { color: #fff; background: #0f79c6; }
