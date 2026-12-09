@@ -1,4 +1,6 @@
-// Standalone versions of selected effects from the bundled cursor packs.
+// The trails and click effects the bundled cursor packs were designed with,
+// offered as separate choices: a trail in effect-catalog.ts and a click effect
+// in click-effects.ts. Choosing a cursor does not switch either of them on.
 export const CURSOR_PACK_EFFECTS = [
   {id: 'pack-sunset', name: 'Sunset', click: 'ripple', colors: ['#ffb347', '#ff2d78'], trail: 'fade'},
   {id: 'pack-ocean', name: 'Ocean', click: 'ripple', colors: ['#22d3ee', '#1d4ed8'], trail: 'fade'},

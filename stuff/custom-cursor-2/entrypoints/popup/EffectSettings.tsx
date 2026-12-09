@@ -1,39 +1,38 @@
 import type { SliderEvents } from './useSliderWrites.ts';
 
+// Opacity and size of one effect. The trail and the click effect each have
+// their own; `name` tells the two panels apart.
 interface EffectSettingsProps {
+  name: 'trail' | 'click';
+  title: string;
   opacity: number;
   effectSize: number;
-  clickBurst: boolean;
   disabled: boolean;
   opacitySlider: SliderEvents;
   effectSizeSlider: SliderEvents;
-  onToggleClickBurst: (enabled: boolean) => void;
 }
 
 export default function EffectSettings({
-  opacity, effectSize, clickBurst, disabled, opacitySlider, effectSizeSlider, onToggleClickBurst,
+  name, title, opacity, effectSize, disabled, opacitySlider, effectSizeSlider,
 }: EffectSettingsProps) {
+  const opacityId = name + '-opacity';
+  const sizeId = name + '-size';
   return (
     <details className="effect-panel" open>
-        <summary>Adjust effect</summary>
+        <summary>{title}</summary>
         <div className="effect-fields">
           <div className="size-row">
-            <label htmlFor="effect-opacity">Opacity</label>
-            <output htmlFor="effect-opacity">{opacity}%</output>
+            <label htmlFor={opacityId}>Opacity</label>
+            <output htmlFor={opacityId}>{opacity}%</output>
           </div>
-          <input id="effect-opacity" type="range" min="0" max="100" value={opacity} disabled={disabled}
+          <input id={opacityId} type="range" min="0" max="100" value={opacity} disabled={disabled}
             {...opacitySlider} />
           <div className="size-row effect-size-row">
-            <label htmlFor="effect-size">Effect size</label>
-            <output htmlFor="effect-size">{effectSize}</output>
+            <label htmlFor={sizeId}>Size</label>
+            <output htmlFor={sizeId}>{effectSize}</output>
           </div>
-          <input id="effect-size" type="range" min="25" max="100" value={effectSize} disabled={disabled}
+          <input id={sizeId} type="range" min="25" max="100" value={effectSize} disabled={disabled}
             {...effectSizeSlider} />
-          <label className="burst-label">
-            <span>Burst on click</span>
-            <input type="checkbox" checked={clickBurst} disabled={disabled}
-              onChange={event => onToggleClickBurst(event.target.checked)} />
-          </label>
         </div>
     </details>
   );

@@ -19,20 +19,20 @@ export default function EffectInspector({
 }: EffectInspectorProps) {
   const preset = findEffectPreset(selectedEffect);
   return (
-    <aside className="settings" aria-label="Effect settings">
+    <aside className="settings" aria-label="Trail settings">
       <section className="effect-inspector">
         <span className="effect-inspector-icon" aria-hidden="true" style={{ color: preset?.colors[0] }}>
           {preset?.kind === 'svg' ? <img src={preset.sprite} alt="" /> : preset?.symbol ?? '\u25CE'}
         </span>
         <div className="effect-inspector-label">
-          <h2>Active effect</h2>
-          <p>{preset?.name ?? "Cursor's effect"}</p>
+          <h2>Active trail</h2>
+          <p>{preset?.name ?? 'No trail'}</p>
         </div>
       </section>
       <AnimationList selectedEffect={selectedEffect} selectedMotion={selectedMotion} ready={ready} disabled={disabled} query={query}
         onSelect={onSelect} onSelectMotion={onSelectMotion} />
       {children}
-      <button className="reset-button" type="button" disabled={disabled} onClick={onReset}>Reset effects</button>
+      <button className="reset-button" type="button" disabled={disabled} onClick={onReset}>Reset trail</button>
     </aside>
   );
 }

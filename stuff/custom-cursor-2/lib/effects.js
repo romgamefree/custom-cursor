@@ -4,20 +4,26 @@ export function initializeEffects() {
   // canvas is created on first use and the drawing loop only runs while something
   // is on screen.
   //
-  // A pack's `effect` picks what to draw:
-  //   { click: 'ripple', trail: 'fade', colors: ['#ff7a18', '#ff2d78'], origin: [dx, dy] }
-  // `origin` is where trails start, measured from the hotspot in 128px art units.
+  // The trail and the click burst are two independent parts, each with its own
+  // kind, colours, opacity and scale. Either may be absent:
+  //   { size: 32,
+  //     trail: { type: 'fade', colors: ['#ff7a18', '#ff2d78'], sprite, motion, origin: [dx, dy], opacity: 1, scale: 1 },
+  //     click: { type: 'ripple', colors: ['#3b82f6'], opacity: 1, scale: 1 } }
+  // `size` is the cursor's size in pixels: both parts grow with it. `origin` is
+  // where the trail leaves the cursor's picture (a rocket's exhaust), measured
+  // from the hotspot in 128px art units.
 
   globalThis.CursorEffects ||= (() => {
     const POINTER_TARGETS = 'a, button, [role="button"], input, textarea, select';
+    const DEFAULT_COLORS = ['#3b82f6'];
     const MAX_PARTICLES = 320;
     const TAU = Math.PI * 2;
     const random = (min, max) => min + Math.random() * (max - min);
     const pick = list => list[Math.floor(Math.random() * list.length)];
 
-    let config = null;
+    let config = null;  // { trail, click }, or null while there is nothing to draw
+    let source = null;  // the part whose particles are being emitted
     let sprite = null;
-    let scale = 1;
     let canvas = null;
     let context = null;
     let particles = [];
@@ -120,7 +126,7 @@ export function initializeEffects() {
     function emit(particle) {
       ensureCanvas();
       if (particles.length >= MAX_PARTICLES) particles.shift();
-      particles.push({ vx: 0, vy: 0, angle: 0, ...particle, age: -(particle.delay || 0) });
+      particles.push({ vx: 0, vy: 0, angle: 0, opacity: source.opacity, motion: source.motion, ...particle, age: -(particle.delay || 0) });
       if (!frame) {
         previous = performance.now();
         frame = requestAnimationFrame(tick);
@@ -128,7 +134,7 @@ export function initializeEffects() {
     }
 
     function applyParticleMotion(particle, progress) {
-      const motion = config.motion;
+      const motion = particle.motion;
       if (!motion) return 1;
       const seconds = particle.age / 1000;
       const phase = seconds * (motion.frequency ?? 0) * TAU;
@@ -159,7 +165,7 @@ export function initializeEffects() {
         p.angle += (p.spin || 0) * seconds;
         context.save();
         const motionAlpha = applyParticleMotion(p, t);
-        context.globalAlpha = (p.alpha ?? 1) * (1 - t) * (config.opacity ?? 1) * motionAlpha;
+        context.globalAlpha = (p.alpha ?? 1) * (1 - t) * p.opacity * motionAlpha;
         context.fillStyle = context.strokeStyle = p.color;
         context.lineCap = 'round';
         if (p.glow) {
@@ -273,19 +279,20 @@ export function initializeEffects() {
 
     // --------------------------------------------------------------- events
 
-    // Trails start at the pack's tail (a rocket's exhaust) while the arrow is
+    // Trails start at the cursor's tail (a rocket's exhaust) while the arrow is
     // showing, and at the hotspot over anything that shows the pointer instead.
-    function trailStart(event) {
-      const [dx, dy] = config.origin && !event.target?.closest?.(POINTER_TARGETS) ? config.origin : [0, 0];
-      const unit = config.size / 128;
+    function trailStart(event, part) {
+      const [dx, dy] = part.origin && !event.target?.closest?.(POINTER_TARGETS) ? part.origin : [0, 0];
+      const unit = part.size / 128;
       return { x: event.clientX + dx * unit, y: event.clientY + dy * unit, time: event.timeStamp };
     }
 
     function onMove(event) {
-      if (!config || event.pointerType !== 'mouse') return;
-      const trail = trails[config.trail];
+      const part = config?.trail;
+      if (!part || event.pointerType !== 'mouse') return;
+      const trail = trails[part.type];
       if (!trail) return;
-      const point = trailStart(event);
+      const point = trailStart(event, part);
       if (last) {
         const distance = Math.hypot(point.x - last.x, point.y - last.y);
         const speed = distance / Math.max(point.time - last.time, 1);
@@ -295,30 +302,44 @@ export function initializeEffects() {
           const count = Math.floor(travel / trail.step);
           travel -= count * trail.step;
           const along = fraction => ({ x: last.x + (point.x - last.x) * fraction, y: last.y + (point.y - last.y) * fraction });
-          for (let index = 0; index < count; index++) trail.spawn(along(index / count), along((index + 1) / count), config.colors, scale, serial++);
+          source = part;
+          for (let index = 0; index < count; index++) trail.spawn(along(index / count), along((index + 1) / count), part.colors, part.scale, serial++);
         }
       }
       last = point;
     }
 
     function onDown(event) {
-      if (!config || event.pointerType !== 'mouse' || event.button !== 0) return;
-      clicks[config.click]?.(event.clientX, event.clientY, config.clickColors ?? config.colors, scale);
+      const part = config?.click;
+      if (!part || event.pointerType !== 'mouse' || event.button !== 0) return;
+      source = part;
+      clicks[part.type]?.(event.clientX, event.clientY, part.colors, part.scale);
     }
 
     addEventListener('pointermove', onMove, { capture: true, passive: true });
     addEventListener('pointerdown', onDown, { capture: true, passive: true });
     addEventListener('resize', resize, { passive: true });
 
-    // Pass a pack's effect (plus the cursor `size`) to switch effects on, or
-    // nothing to switch them off and remove the canvas.
+    // Pass the parts to draw (see the top of this file), or nothing to switch
+    // effects off and remove the canvas. A part without a type, or with no
+    // opacity, is off.
     function set(effect) {
-      config = (effect?.click || effect?.trail) && effect.opacity !== 0 ? { colors: ['#3b82f6'], size: 32, ...effect } : null;
-      if (config?.sprite !== sprite?.src) {
-        sprite = config?.sprite ? new Image() : null;
-        if (sprite) sprite.src = config.sprite;
+      const size = effect?.size || 32;
+      const cursorScale = Math.min(2.2, Math.max(0.8, size / 32));
+      const part = settings => settings?.type && settings.opacity !== 0 ? {
+        ...settings,
+        size,
+        colors: settings.colors?.length ? settings.colors : DEFAULT_COLORS,
+        opacity: settings.opacity ?? 1,
+        scale: cursorScale * (settings.scale ?? 1)
+      } : null;
+      const trail = part(effect?.trail);
+      const click = part(effect?.click);
+      config = trail || click ? { trail, click } : null;
+      if (trail?.sprite !== sprite?.src) {
+        sprite = trail?.sprite ? new Image() : null;
+        if (sprite) sprite.src = trail.sprite;
       }
-      scale = config ? Math.min(2.2, Math.max(0.8, config.size / 32)) * (config.effectSize ?? 1) : 1;
       last = null;
       travel = 0;
       if (config) return;

@@ -12,10 +12,11 @@ export const CLICK_EFFECTS = [
 
 type Burst = typeof CLICK_EFFECTS[number]['id'];
 type PackEffectId = typeof CURSOR_PACK_EFFECTS[number]['id'];
-export type ClickEffectChoice = Burst | PackEffectId | 'automatic';
+export const NO_CLICK_EFFECT = 'none';
+export type ClickEffectChoice = Burst | PackEffectId | typeof NO_CLICK_EFFECT;
 
 interface ClickPreset {
-  id: Exclude<ClickEffectChoice, 'automatic'>;
+  id: Exclude<ClickEffectChoice, typeof NO_CLICK_EFFECT>;
   name: string;
   symbol: string;
   burst: Burst;

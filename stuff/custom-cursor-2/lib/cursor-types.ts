@@ -38,12 +38,15 @@ export interface CursorStorage {
   size: number | string;
   effects: boolean;
   enabled: boolean;
+  // The cursor (`selected`), the trail and the click effect are chosen
+  // independently; each of the two effects has its own opacity and size.
+  selectedEffect: string;        // trail id, or NO_TRAIL
+  selectedMotion: string;        // how the trail's particles move
   effectOpacity: number;
   effectSize: number;
-  clickBurst: boolean;
   selectedClickEffect: ClickEffectChoice;
-  selectedEffect: string;
-  selectedMotion: string;
+  clickOpacity: number;
+  clickSize: number;
 }
 
 export type CursorStorageChanges = {

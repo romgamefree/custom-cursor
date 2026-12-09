@@ -1,7 +1,7 @@
 import type { InputHTMLAttributes, PointerEvent } from 'react';
 import { useEffect, useRef } from 'react';
 
-type SliderKey = 'size' | 'effectOpacity' | 'effectSize';
+type SliderKey = 'size' | 'effectOpacity' | 'effectSize' | 'clickOpacity' | 'clickSize';
 interface SliderWrite {
   write: () => Promise<void>;
   timer?: ReturnType<typeof setTimeout>;

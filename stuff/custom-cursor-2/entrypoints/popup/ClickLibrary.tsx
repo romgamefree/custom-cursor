@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { ReactNode } from 'react';
-import { CLICK_EFFECT_COLLECTIONS, findClickEffect } from '../../lib/click-effects.ts';
+import { CLICK_EFFECT_COLLECTIONS, NO_CLICK_EFFECT, findClickEffect } from '../../lib/click-effects.ts';
 import type { ClickEffectChoice } from '../../lib/click-effects.ts';
 import SearchField from './SearchField.tsx';
 
@@ -9,20 +9,21 @@ interface ClickLibraryProps {
   enabled: boolean;
   disabled: boolean;
   onSelect: (choice: ClickEffectChoice) => void;
+  onReset: () => void;
   children: ReactNode;
 }
 
-export default function ClickLibrary({ choice, enabled, disabled, onSelect, children }: ClickLibraryProps) {
+export default function ClickLibrary({ choice, enabled, disabled, onSelect, onReset, children }: ClickLibraryProps) {
   const [query, setQuery] = useState('');
   const search = query.trim().toLowerCase();
-  const automaticLabel = 'Follow trail or cursor';
-  const automaticMatches = automaticLabel.toLowerCase().includes(search);
+  const noneLabel = 'No click effect';
+  const noneMatches = noneLabel.toLowerCase().includes(search);
+  const current = findClickEffect(choice);
   const collections = CLICK_EFFECT_COLLECTIONS.map(collection => ({
     ...collection,
     presets: collection.presets.filter(effect =>
       (effect.name + ' ' + collection.name).toLowerCase().includes(search)),
   })).filter(collection => collection.presets.length > 0);
-  const active = choice === 'automatic' ? automaticLabel : findClickEffect(choice)?.name;
   return (
     <>
       <section className="library click-library" aria-label="Click effect library">
@@ -30,11 +31,11 @@ export default function ClickLibrary({ choice, enabled, disabled, onSelect, chil
           <SearchField id="click-search" label="Search click effects" value={query} onChange={setQuery} />
         </div>
         <div className="collections">
-          {automaticMatches && <button className="workspace-button click-auto" type="button" disabled={disabled}
-            aria-pressed={enabled && choice === 'automatic'} onClick={() => onSelect('automatic')}>
-            {automaticLabel}
+          {noneMatches && <button className="workspace-button click-none" type="button" disabled={disabled}
+            aria-pressed={enabled && !current} onClick={() => onSelect(NO_CLICK_EFFECT)}>
+            {noneLabel}
           </button>}
-          {!automaticMatches && !collections.length && <p className="empty">No click effects found.</p>}
+          {!noneMatches && !collections.length && <p className="empty">No click effects found.</p>}
           {collections.map(collection => (
             <details className="effect-collection" key={collection.name + Boolean(search)} open>
               <summary className="effect-collection-title">
@@ -60,13 +61,14 @@ export default function ClickLibrary({ choice, enabled, disabled, onSelect, chil
       </section>
       <aside className="settings" aria-label="Click settings">
         <section className="effect-inspector">
-          <span className="effect-inspector-icon" aria-hidden="true">{findClickEffect(choice)?.symbol ?? '\u25CE'}</span>
+          <span className="effect-inspector-icon" aria-hidden="true" style={{ color: current?.colors?.[0] }}>{current?.symbol ?? '\u25CE'}</span>
           <div className="effect-inspector-label">
             <h2>Active click effect</h2>
-            <p>{enabled ? active : 'Off'}</p>
+            <p>{enabled ? current?.name ?? noneLabel : 'Off'}</p>
           </div>
         </section>
         {children}
+        <button className="reset-button" type="button" disabled={disabled} onClick={onReset}>Reset click effect</button>
       </aside>
     </>
   );

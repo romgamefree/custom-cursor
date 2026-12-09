@@ -96,44 +96,51 @@ export function initializeCursor() {
     if (root) stopFrames = animateFrames(root, [['--vcc-cursor', pack.cursor, 'auto'], ['--vcc-pointer', pack.pointer, 'pointer']], pack.fps || DEFAULT_FPS);
   }
 
-  function applyEffects(pack, presetId, settings) {
-    if (!settings.effects || reducedMotion.matches) return;
-    const motion = findParticleMotion(settings.selectedMotion);
-    const preset = findEffectPreset(presetId) ?? pack?.effect ?? (motion ? { trail: 'fade', click: 'ripple' } : null);
-    const clickPreset = settings.clickBurst ? findClickEffect(settings.selectedClickEffect) : undefined;
-    const click = settings.clickBurst ? clickPreset?.burst ?? preset?.click : null;
-    if (!preset && !click) return;
+  // The cursor, the trail and the click effect are three separate choices: a
+  // trail or click effect shows with any cursor, including the browser's own.
+  const WATCHED = ['enabled', 'selected', 'effects', 'selectedEffect', 'selectedMotion', 'effectOpacity', 'effectSize', 'selectedClickEffect', 'clickOpacity', 'clickSize'];
+  const opacity = (percent = 100) => Math.max(0, Math.min(100, percent)) / 100;
+  const scale = (value = 50) => Math.max(25, Math.min(100, value)) / 50;
+
+  function applyEffects(saved) {
+    if (saved.effects === false || reducedMotion.matches) return;
+    const trail = findEffectPreset(saved.selectedEffect);
+    const click = findClickEffect(saved.selectedClickEffect);
+    if (!trail && !click) return;
     globalThis.CursorEffects.set({
-      ...preset,
-      motion,
-      click,
-      clickColors: clickPreset?.colors,
-      opacity: settings.opacity,
-      effectSize: settings.effectSize,
-      size: pack?.size || 32
+      size: saved.selected?.size || 32,
+      trail: trail && {
+        type: trail.trail,
+        colors: trail.colors,
+        sprite: trail.sprite,
+        motion: findParticleMotion(saved.selectedMotion),
+        // Where a trail leaves the picture belongs to the cursor, not to the trail.
+        origin: saved.selected?.effect?.origin,
+        opacity: opacity(saved.effectOpacity),
+        scale: scale(saved.effectSize)
+      },
+      click: click && {
+        type: click.burst,
+        colors: click.colors,
+        opacity: opacity(saved.clickOpacity),
+        scale: scale(saved.clickSize)
+      }
     });
   }
 
   let refreshVersion = 0;
   async function refresh() {
     const version = ++refreshVersion;
-    const { enabled = true, selected, effects = true, effectOpacity = 100, effectSize = 50, clickBurst = false, selectedClickEffect, selectedEffect, selectedMotion } = await chrome.storage.local.get(['enabled', 'selected', 'effects', 'effectOpacity', 'effectSize', 'clickBurst', 'selectedClickEffect', 'selectedEffect', 'selectedMotion']);
+    const saved = await chrome.storage.local.get(WATCHED);
     if (version !== refreshVersion) return;
     removeCursorStyle();
-    if (!enabled) return;
-    applyCursor(selected);
-    applyEffects(selected, selectedEffect, {
-      effects,
-      clickBurst,
-      selectedClickEffect,
-      selectedMotion,
-      opacity: Math.max(0, Math.min(100, effectOpacity)) / 100,
-      effectSize: Math.max(25, Math.min(100, effectSize)) / 50
-    });
+    if (saved.enabled === false) return;
+    applyCursor(saved.selected);
+    applyEffects(saved);
   }
 
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area === 'local' && (changes.enabled || changes.selected || changes.effects || changes.effectOpacity || changes.effectSize || changes.clickBurst || changes.selectedClickEffect || changes.selectedEffect || changes.selectedMotion)) refresh();
+    if (area === 'local' && WATCHED.some(key => changes[key])) refresh();
   });
   reducedMotion.addEventListener('change', refresh);
   addEventListener('pageshow', refresh);

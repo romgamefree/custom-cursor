@@ -12,19 +12,19 @@ export const generatedTrailCollections = [
   {
     name: "Celestial Gold",
     presets: [
-      { id: "solar-charm", name: "Solar Charm", colors: ["#ffd970","#af641e"], click: "stars", svg: trail0 },
-      { id: "honey-crescent", name: "Honey Crescent", colors: ["#ffde7c","#d2872e"], click: "glow", svg: trail1 },
-      { id: "gilded-dust", name: "Gilded Dust", colors: ["#ffdf78","#e89634"], click: "sparks", svg: trail2 },
-      { id: "dawn-comet", name: "Dawn Comet", colors: ["#ffdb83","#dc7858"], click: "sparks", svg: trail3 },
+      { id: "solar-charm", name: "Solar Charm", colors: ["#ffd970","#af641e"], svg: trail0 },
+      { id: "honey-crescent", name: "Honey Crescent", colors: ["#ffde7c","#d2872e"], svg: trail1 },
+      { id: "gilded-dust", name: "Gilded Dust", colors: ["#ffdf78","#e89634"], svg: trail2 },
+      { id: "dawn-comet", name: "Dawn Comet", colors: ["#ffdb83","#dc7858"], svg: trail3 },
     ],
   },
   {
     name: "Neon Constellations",
     presets: [
-      { id: "rose-voltage", name: "Rose Voltage", colors: ["#ff83cb","#ad40bd"], click: "glow", svg: trail4 },
-      { id: "iris-spiral", name: "Iris Spiral", colors: ["#b68cff","#ee78c1"], click: "stars", svg: trail5 },
-      { id: "mint-beacon", name: "Mint Beacon", colors: ["#7df5d0","#278f91"], click: "glow", svg: trail6 },
-      { id: "violet-prism", name: "Violet Prism", colors: ["#d5a5ff","#7753df"], click: "ripple", svg: trail7 },
+      { id: "rose-voltage", name: "Rose Voltage", colors: ["#ff83cb","#ad40bd"], svg: trail4 },
+      { id: "iris-spiral", name: "Iris Spiral", colors: ["#b68cff","#ee78c1"], svg: trail5 },
+      { id: "mint-beacon", name: "Mint Beacon", colors: ["#7df5d0","#278f91"], svg: trail6 },
+      { id: "violet-prism", name: "Violet Prism", colors: ["#d5a5ff","#7753df"], svg: trail7 },
     ],
   },
 ] as const;

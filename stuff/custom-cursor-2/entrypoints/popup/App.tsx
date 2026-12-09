@@ -19,8 +19,8 @@ export default function App({ expanded = false }) {
   });
   const [effectQuery, setEffectQuery] = useState('');
   const {
-    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickBurst, selectedClickEffect, selectedEffect, selectedMotion, ready, status, sliders,
-    selectCursor, selectClickEffect, selectEffect, selectMotion, resetEffectSettings, resetCursor, toggleEnabled, toggleClickBurst, showError,
+    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickOpacity, clickSize, selectedClickEffect, selectedEffect, selectedMotion, ready, status, sliders,
+    selectCursor, selectClickEffect, selectEffect, selectMotion, resetTrail, resetClickEffect, resetCursor, toggleEnabled, showError,
   } = useCursorWorkspace();
 
   const expandWorkspace = () => {
@@ -29,9 +29,6 @@ export default function App({ expanded = false }) {
     browser.tabs.create({ url: url.href }).catch(showError);
   };
   const canCustomize = ready && enabled && !powerChanging;
-  const effectSettings = <EffectSettings opacity={opacity} effectSize={effectSize} clickBurst={clickBurst}
-    disabled={!canCustomize || !effects} opacitySlider={sliders.opacity} effectSizeSlider={sliders.effectSize}
-    onToggleClickBurst={toggleClickBurst} />;
 
   return <main className={expanded ? 'popup expanded' : 'popup'}>
     <WorkspaceHeader activeTab={activeTab} onTabChange={setActiveTab} enabled={enabled} ready={ready && !powerChanging} onToggleEnabled={toggleEnabled} />
@@ -39,14 +36,16 @@ export default function App({ expanded = false }) {
       <CursorLibrary collections={collections} hidden={activeTab !== 'cursors'} selected={selected} ready={ready} disabled={!canCustomize} onSelect={selectCursor} />
       {activeTab === 'trails' && <EffectLibrary selectedEffect={selectedEffect} ready={ready} disabled={!canCustomize} query={effectQuery} onQueryChange={setEffectQuery} onSelect={selectEffect} />}
       {activeTab === 'clicks' && (
-        <ClickLibrary choice={selectedClickEffect} enabled={enabled && effects && clickBurst} disabled={!canCustomize} onSelect={selectClickEffect}>
-          {effectSettings}
+        <ClickLibrary choice={selectedClickEffect} enabled={enabled && effects} disabled={!canCustomize} onSelect={selectClickEffect} onReset={resetClickEffect}>
+          <EffectSettings name="click" title="Adjust click effect" opacity={clickOpacity} effectSize={clickSize}
+            disabled={!canCustomize || !effects} opacitySlider={sliders.clickOpacity} effectSizeSlider={sliders.clickSize} />
         </ClickLibrary>
       )}
       {activeTab === 'trails' && (
         <EffectInspector selectedEffect={selectedEffect} selectedMotion={selectedMotion} ready={ready} disabled={!canCustomize} query={effectQuery}
-          onReset={resetEffectSettings} onSelect={selectEffect} onSelectMotion={selectMotion}>
-          {effectSettings}
+          onReset={resetTrail} onSelect={selectEffect} onSelectMotion={selectMotion}>
+          <EffectSettings name="trail" title="Adjust trail" opacity={opacity} effectSize={effectSize}
+            disabled={!canCustomize || !effects} opacitySlider={sliders.opacity} effectSizeSlider={sliders.effectSize} />
         </EffectInspector>
       )}
       {activeTab === 'cursors' && (
