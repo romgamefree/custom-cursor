@@ -9,6 +9,7 @@ const elements = {
   status: document.querySelector('#status'),
   effects: document.querySelector('#effects-input'),
   create: document.querySelector('#create-button'),
+  more: document.querySelector('#more-button'),
   clear: document.querySelector('#clear-button')
 };
 
@@ -137,8 +138,9 @@ elements.effects.addEventListener('change', async () => {
   setStatus(elements.effects.checked ? 'Effects on' : 'Effects off');
 });
 elements.clear.addEventListener('click', clearCursor);
-// The creator opens in a tab: a popup closes as soon as a file dialog opens.
-elements.create.addEventListener('click', () => chrome.tabs.create({ url: chrome.runtime.getURL('create.html') }));
+// Creating a cursor and browsing for more both happen on the website.
+elements.create.addEventListener('click', () => chrome.tabs.create({ url: new URL('create', CURSOR_SITE_URL).href }));
+elements.more.addEventListener('click', () => chrome.tabs.create({ url: CURSOR_SITE_URL }));
 storage.onChanged.addListener(changes => {
   if (changes.collection) {
     const previousNames = new Set(Object.values(state.collections).map(group => group.name));

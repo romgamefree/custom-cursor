@@ -14,7 +14,7 @@ For **Add**, deploy the updated `app.js` to the website, reload the unpacked ext
 
 ## Create your cursor
 
-`create.html` turns a picture into a cursor: upload, remove the background, fit it to the 128×128 canvas, set the click point, then **Add to extension**. The picture is processed in the browser and never uploaded. The same page ships inside the extension (the **+** button in the popup opens it), so it also works offline.
+`create.html` turns a picture into a cursor: upload, remove the background, fit it to the 128×128 canvas, set the click point, then **Add to extension**. The picture is processed in the browser and never uploaded. The **+** button in the extension's popup opens the website's page, and **More cursors** opens the library. A copy of the page also ships inside the extension (`create.html` in `stuff/new-extension`), which works offline but is not linked from the popup.
 
 | File | Role |
 | --- | --- |
@@ -22,7 +22,7 @@ For **Add**, deploy the updated `app.js` to the website, reload the unpacked ext
 | `create.html`, `create.css`, `create.js` | The page |
 | `create-ai.js` | AI background removal. Website only |
 
-The website's files are the originals. The extension cannot load code from a website, so it keeps copies in `stuff/new-extension`. After editing any of them, run `npm run sync:creator` in `stuff/generator`; `npm run test:creator` fails when the copies differ.
+The website's files are the originals. The extension cannot load code from a website, so it keeps copies in `stuff/new-extension`. After editing any of them, run `npm run sync:creator` in `stuff/generator` (it leaves out the site's header, footer and AI script); `npm run test:creator` fails when the copies differ.
 
 Cursors made here are stored in the extension as the `my-cursors` collection, with their images inlined as PNG data. The extension accepts at most 30 of them, 256 KB each, and derives the pressed image itself.
 

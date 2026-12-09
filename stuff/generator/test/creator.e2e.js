@@ -24,6 +24,7 @@ const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = resolve(HERE, '../../..')
 const EXTENSION = resolve(ROOT, 'stuff/new-extension')
 const PREVIEW = resolve(HERE, '../preview')
+const SITE = 'https://custom-cursor-4tf.pages.dev/'
 const PAGE = '<!doctype html><title>Test page</title><style>html, body { height: 100%; margin: 0 } p { margin: 0; padding: 8px }</style><p id="text">Plain text</p><a id="link" href="#">A link</a> <button id="button">A button</button>'
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png' }
 
@@ -295,7 +296,7 @@ try {
   assert.ok(await site.evaluate(pressed => document.querySelector('#vanilla-custom-cursor').textContent.includes(pressed), selected.cursor.pressed), 'pressed image used while the mouse button is down')
   console.log('ok  Add stores the cursor, switches it on and applies it to a web page, with a derived pressed image')
 
-  // 6. Popup: listed first, resizable, re-appliable; the + button opens the creator.
+  // 6. Popup: listed first, resizable, re-appliable; its buttons open the website.
   const popup = await context.newPage()
   await popup.goto(`chrome-extension://${id}/index.html`)
   await popup.waitForSelector('.cursor-card')
@@ -315,10 +316,14 @@ try {
   await site.waitForSelector('#vanilla-custom-cursor', { state: 'attached' })
   assert.equal((await stored('selected')).selected.id, pack.id)
   await popup.screenshot({ path: join(PREVIEW, 'creator-popup.png') })
-  const [opened] = await Promise.all([context.waitForEvent('page'), popup.locator('#create-button').click()])
-  assert.equal(opened.url(), `chrome-extension://${id}/create.html`, 'popup button opens the creator')
-  await opened.close()
-  console.log('ok  popup lists My cursors first, resizes and re-applies it, and opens the creator')
+  for (const [button, address] of [['#create-button', `${SITE}create`], ['#more-button', SITE]]) {
+    await context.route(address, route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>site</title>' }))
+    const [opened] = await Promise.all([context.waitForEvent('page'), popup.locator(button).click()])
+    await opened.waitForURL(address)
+    await opened.close()
+    await context.unroute(address)
+  }
+  console.log('ok  popup lists My cursors first, resizes and re-applies it, and opens the website to create or find more')
 
   // 7. A catalog sync keeps user-made cursors.
   await worker.evaluate(() => syncSiteCollections())
