@@ -2,6 +2,7 @@ import { browser } from 'wxt/browser';
 import { useState } from 'react';
 import WorkspaceHeader from './WorkspaceHeader.tsx';
 import type { WorkspaceTab } from './WorkspaceHeader.tsx';
+import ClickLibrary from './ClickLibrary.tsx';
 import EffectInspector from './EffectInspector.tsx';
 import EffectLibrary from './EffectLibrary.tsx';
 import EffectSettings from './EffectSettings.tsx';
@@ -11,43 +12,58 @@ import { useCursorWorkspace } from './useCursorWorkspace.ts';
 import './style.css';
 
 export default function App({ expanded = false }) {
-  const [activeTab, setActiveTab] = useState<WorkspaceTab>(() => expanded && new URLSearchParams(location.search).get('view') === 'effects' ? 'effects' : 'cursors');
+  const [activeTab, setActiveTab] = useState<WorkspaceTab>(() => {
+    const view = new URLSearchParams(location.search).get('view');
+    if (expanded && view === 'clicks') return 'clicks';
+    return expanded && (view === 'trails' || view === 'effects') ? 'trails' : 'cursors';
+  });
   const [effectQuery, setEffectQuery] = useState('');
   const {
-    collections, selected, size, effects, opacity, effectSize, clickBurst, selectedEffect, selectedMotion, ready, status, sliders,
-    selectCursor, selectEffect, selectMotion, resetEffectSettings, resetCursor, toggleEffects, toggleClickBurst, showError,
+    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickBurst, selectedClickEffect, selectedEffect, selectedMotion, ready, status, sliders,
+    selectCursor, selectClickEffect, selectEffect, selectMotion, resetEffectSettings, resetCursor, toggleEnabled, toggleClickBurst, showError,
   } = useCursorWorkspace();
 
   const expandWorkspace = () => {
     const url = new URL(browser.runtime.getURL('/options.html'));
-    if (activeTab === 'effects') url.searchParams.set('view', 'effects');
+    if (activeTab !== 'cursors') url.searchParams.set('view', activeTab);
     browser.tabs.create({ url: url.href }).catch(showError);
   };
+  const canCustomize = ready && enabled && !powerChanging;
   const effectSettings = <EffectSettings opacity={opacity} effectSize={effectSize} clickBurst={clickBurst}
-    disabled={!ready || !effects} opacitySlider={sliders.opacity} effectSizeSlider={sliders.effectSize}
+    disabled={!canCustomize || !effects} opacitySlider={sliders.opacity} effectSizeSlider={sliders.effectSize}
     onToggleClickBurst={toggleClickBurst} />;
 
   return <main className={expanded ? 'popup expanded' : 'popup'}>
-    <WorkspaceHeader activeTab={activeTab} onTabChange={setActiveTab} effects={effects} ready={ready} onToggleEffects={toggleEffects} />
+    <WorkspaceHeader activeTab={activeTab} onTabChange={setActiveTab} enabled={enabled} ready={ready && !powerChanging} onToggleEnabled={toggleEnabled} />
     <div className="workspace">
-      <CursorLibrary collections={collections} hidden={activeTab !== 'cursors'} selected={selected} ready={ready} onSelect={selectCursor} />
-      {activeTab === 'effects' && <EffectLibrary selectedEffect={selectedEffect} ready={ready} query={effectQuery} onQueryChange={setEffectQuery} onSelect={selectEffect} />}
-      {activeTab === 'effects' ? (
-        <EffectInspector selectedEffect={selectedEffect} selectedMotion={selectedMotion} ready={ready} query={effectQuery} expanded={expanded}
-          onExpand={expandWorkspace} onReset={resetEffectSettings} onSelect={selectEffect} onSelectMotion={selectMotion}>
+      <CursorLibrary collections={collections} hidden={activeTab !== 'cursors'} selected={selected} ready={ready} disabled={!canCustomize} onSelect={selectCursor} />
+      {activeTab === 'trails' && <EffectLibrary selectedEffect={selectedEffect} ready={ready} disabled={!canCustomize} query={effectQuery} onQueryChange={setEffectQuery} onSelect={selectEffect} />}
+      {activeTab === 'clicks' && (
+        <ClickLibrary choice={selectedClickEffect} enabled={enabled && effects && clickBurst} disabled={!canCustomize} onSelect={selectClickEffect}>
+          {effectSettings}
+        </ClickLibrary>
+      )}
+      {activeTab === 'trails' && (
+        <EffectInspector selectedEffect={selectedEffect} selectedMotion={selectedMotion} ready={ready} disabled={!canCustomize} query={effectQuery}
+          onReset={resetEffectSettings} onSelect={selectEffect} onSelectMotion={selectMotion}>
           {effectSettings}
         </EffectInspector>
-      ) : (
-        <CursorSettings expanded={expanded} selected={selected} size={size} ready={ready} sizeSlider={sliders.size}
-          effectSettings={effectSettings} onExpand={expandWorkspace} onReset={resetCursor} />
+      )}
+      {activeTab === 'cursors' && (
+        <CursorSettings selected={selected} size={size} disabled={!canCustomize} sizeSlider={sliders.size}
+          onReset={resetCursor} />
       )}
     </div>
 
     <footer className="popup-footer">
       <p className="status" role="status" data-state={status.type}>{status.text}</p>
-      <button className="create-button" type="button" onClick={() => browser.tabs.create({ url: browser.runtime.getURL('/create.html') }).catch(showError)}>
+      <div className="footer-actions">
+        <a className="rate-link" href={`https://chromewebstore.google.com/detail/${browser.runtime.id}/reviews`} target="_blank" rel="noopener noreferrer">Rate us</a>
+        {!expanded && <button type="button" className="workspace-button" onClick={expandWorkspace}>Open workspace <span aria-hidden="true">&#8599;</span></button>}
+        <button className="create-button" type="button" onClick={() => browser.tabs.create({ url: browser.runtime.getURL('/create.html') }).catch(showError)}>
         <span aria-hidden="true">+</span> Create cursor
-      </button>
+        </button>
+      </div>
     </footer>
   </main>;
 }

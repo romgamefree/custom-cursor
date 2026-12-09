@@ -6,7 +6,8 @@
     "generate": "node src/index.js",
     "test:extension": "node test/extension.e2e.js",
     "sync:creator": "node src/sync-creator.js",
-    "test:creator": "node test/creator.e2e.js"
+    "test:creator": "node test/creator.e2e.js",
+    "generate:trails": "node src/generate-trails.js"
   },
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2"

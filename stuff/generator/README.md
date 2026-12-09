@@ -52,3 +52,7 @@ The **Effects & animation** switch in the popup turns all four off. When the ope
 - `preview/<collection>.png` — each pack on a light and a dark background with the hotspot marked in magenta, then the real 32px size, the pressed images and the next animation frame.
 - `preview/effects.png` — effects captured mid-flight, written by `npm run test:extension`.
 - `preview/creator-*.png` — the create-your-cursor page in the extension and on the website, written by `npm run test:creator`.
+
+## Trail collections
+
+Run `npm run generate:trails` from this directory to regenerate the SVG sprites and catalog used by the **Trails** tab in `custom-cursor-2`. Edit `src/generate-trails.js` to add a design or collection. Keep trail IDs stable so saved selections continue to work.

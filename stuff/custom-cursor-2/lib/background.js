@@ -21,8 +21,8 @@ export function initializeBackground() {
     if (!nextPack) return;
     const nextSelected = await scalePack(nextPack, size);
     await updateCursorCatalog(async () => {
-      const latest = await chrome.storage.local.get(['selected', 'favorites']);
-      if (latest.selected?.id !== selected?.id || !latest.favorites?.includes(nextId)) return;
+      const latest = await chrome.storage.local.get(['enabled', 'selected', 'favorites']);
+      if (latest.enabled === false || latest.selected?.id !== selected?.id || !latest.favorites?.includes(nextId)) return;
       await chrome.storage.local.set({ selected: nextSelected });
     });
   }

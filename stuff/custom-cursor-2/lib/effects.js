@@ -303,7 +303,7 @@ export function initializeEffects() {
 
     function onDown(event) {
       if (!config || event.pointerType !== 'mouse' || event.button !== 0) return;
-      clicks[config.click]?.(event.clientX, event.clientY, config.colors, scale);
+      clicks[config.click]?.(event.clientX, event.clientY, config.clickColors ?? config.colors, scale);
     }
 
     addEventListener('pointermove', onMove, { capture: true, passive: true });

@@ -1,3 +1,5 @@
+import type { ClickEffectChoice } from './click-effects.ts';
+
 export type CursorId = string | number;
 export interface CursorAsset {
   path: string;
@@ -35,9 +37,11 @@ export interface CursorStorage {
   selected: CursorPack | null;
   size: number | string;
   effects: boolean;
+  enabled: boolean;
   effectOpacity: number;
   effectSize: number;
   clickBurst: boolean;
+  selectedClickEffect: ClickEffectChoice;
   selectedEffect: string;
   selectedMotion: string;
 }

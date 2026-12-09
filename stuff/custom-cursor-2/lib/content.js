@@ -1,3 +1,4 @@
+import { findClickEffect } from './click-effects.ts';
 import { findParticleMotion } from './effect-motion.ts';
 import { findEffectPreset } from './effect-catalog.ts';
 
@@ -73,7 +74,7 @@ export function initializeCursor() {
     };
   }
 
-  function applyCursor(pack, effects) {
+  function applyCursor(pack) {
     const hasCursor = pack?.cursor?.path && pack?.pointer?.path;
     if (!hasCursor) return;
     const targets = state => POINTER_TARGETS.map(target => `body ${target}${state}`).join(', ');
@@ -82,15 +83,15 @@ export function initializeCursor() {
       'html, body, body select { cursor: var(--vcc-cursor) !important; }',
       `${targets('')} { cursor: var(--vcc-pointer) !important; }`
     ];
-    if (effects && pack.cursor.pressed) rules.push(`html:active, html:active body { cursor: ${pressedValue(pack.cursor, 'auto')} !important; }`);
-    if (effects && pack.pointer.pressed) rules.push(`${targets(':active')} { cursor: ${pressedValue(pack.pointer, 'pointer')} !important; }`);
+    if (pack.cursor.pressed) rules.push(`html:active, html:active body { cursor: ${pressedValue(pack.cursor, 'auto')} !important; }`);
+    if (pack.pointer.pressed) rules.push(`${targets(':active')} { cursor: ${pressedValue(pack.pointer, 'pointer')} !important; }`);
 
     const style = document.createElement('style');
     style.id = STYLE_ID;
     style.textContent = rules.join(' ');
     (document.head || document.documentElement).append(style);
 
-    if (!effects || reducedMotion.matches) return;
+    if (reducedMotion.matches) return;
     const root = style.sheet?.cssRules[0]?.style;
     if (root) stopFrames = animateFrames(root, [['--vcc-cursor', pack.cursor, 'auto'], ['--vcc-pointer', pack.pointer, 'pointer']], pack.fps || DEFAULT_FPS);
   }
@@ -99,11 +100,14 @@ export function initializeCursor() {
     if (!settings.effects || reducedMotion.matches) return;
     const motion = findParticleMotion(settings.selectedMotion);
     const preset = findEffectPreset(presetId) ?? pack?.effect ?? (motion ? { trail: 'fade', click: 'ripple' } : null);
-    if (!preset) return;
+    const clickPreset = settings.clickBurst ? findClickEffect(settings.selectedClickEffect) : undefined;
+    const click = settings.clickBurst ? clickPreset?.burst ?? preset?.click : null;
+    if (!preset && !click) return;
     globalThis.CursorEffects.set({
       ...preset,
       motion,
-      click: settings.clickBurst ? preset.click : null,
+      click,
+      clickColors: clickPreset?.colors,
       opacity: settings.opacity,
       effectSize: settings.effectSize,
       size: pack?.size || 32
@@ -113,13 +117,15 @@ export function initializeCursor() {
   let refreshVersion = 0;
   async function refresh() {
     const version = ++refreshVersion;
-    const { selected, effects = true, effectOpacity = 100, effectSize = 50, clickBurst = false, selectedEffect, selectedMotion } = await chrome.storage.local.get(['selected', 'effects', 'effectOpacity', 'effectSize', 'clickBurst', 'selectedEffect', 'selectedMotion']);
+    const { enabled = true, selected, effects = true, effectOpacity = 100, effectSize = 50, clickBurst = false, selectedClickEffect, selectedEffect, selectedMotion } = await chrome.storage.local.get(['enabled', 'selected', 'effects', 'effectOpacity', 'effectSize', 'clickBurst', 'selectedClickEffect', 'selectedEffect', 'selectedMotion']);
     if (version !== refreshVersion) return;
     removeCursorStyle();
-    applyCursor(selected, effects);
+    if (!enabled) return;
+    applyCursor(selected);
     applyEffects(selected, selectedEffect, {
       effects,
       clickBurst,
+      selectedClickEffect,
       selectedMotion,
       opacity: Math.max(0, Math.min(100, effectOpacity)) / 100,
       effectSize: Math.max(25, Math.min(100, effectSize)) / 50
@@ -127,7 +133,7 @@ export function initializeCursor() {
   }
 
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area === 'local' && (changes.selected || changes.effects || changes.effectOpacity || changes.effectSize || changes.clickBurst || changes.selectedEffect || changes.selectedMotion)) refresh();
+    if (area === 'local' && (changes.enabled || changes.selected || changes.effects || changes.effectOpacity || changes.effectSize || changes.clickBurst || changes.selectedClickEffect || changes.selectedEffect || changes.selectedMotion)) refresh();
   });
   reducedMotion.addEventListener('change', refresh);
   addEventListener('pageshow', refresh);

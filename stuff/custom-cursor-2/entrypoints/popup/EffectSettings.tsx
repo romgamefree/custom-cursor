@@ -14,9 +14,8 @@ export default function EffectSettings({
   opacity, effectSize, clickBurst, disabled, opacitySlider, effectSizeSlider, onToggleClickBurst,
 }: EffectSettingsProps) {
   return (
-    <>
-      <details className="effect-panel" open>
-        <summary>Effect settings</summary>
+    <details className="effect-panel" open>
+        <summary>Adjust effect</summary>
         <div className="effect-fields">
           <div className="size-row">
             <label htmlFor="effect-opacity">Opacity</label>
@@ -30,18 +29,12 @@ export default function EffectSettings({
           </div>
           <input id="effect-size" type="range" min="25" max="100" value={effectSize} disabled={disabled}
             {...effectSizeSlider} />
-        </div>
-      </details>
-      <details className="effect-panel" open>
-        <summary>Click burst</summary>
-        <div className="effect-fields">
           <label className="burst-label">
             <span>Burst on click</span>
             <input type="checkbox" checked={clickBurst} disabled={disabled}
               onChange={event => onToggleClickBurst(event.target.checked)} />
           </label>
         </div>
-      </details>
-    </>
+    </details>
   );
 }

@@ -1,3 +1,5 @@
+import { CURSOR_PACK_EFFECTS } from './cursor-pack-effects.ts';
+import { generatedTrailCollections } from './generated-trails.ts';
 import seedPod from '../assets/effects/seed-pod.svg?raw';
 import coralBloom from '../assets/effects/coral-bloom.svg?raw';
 import orbitRing from '../assets/effects/orbit-ring.svg?raw';
@@ -9,7 +11,7 @@ type Burst = 'ripple' | 'glow' | 'pixels' | 'stars' | 'hearts' | 'sparks' | 'sla
 interface EffectPresetBase {
   id: string;
   name: string;
-  colors: [string, string];
+  colors: readonly string[];
   click: Burst;
 }
 
@@ -26,7 +28,7 @@ function spriteUrl(svg: string): string {
   return 'data:image/svg+xml,' + encodeURIComponent(svg);
 }
 
-export const ANIMATION_COLLECTIONS: EffectCollection[] = [
+export const EFFECT_COLLECTIONS: EffectCollection[] = [
   {
     name: 'Color animations',
     presets: [
@@ -43,9 +45,6 @@ export const ANIMATION_COLLECTIONS: EffectCollection[] = [
       { kind: 'animation', id: 'speed-lines', name: 'Speed lines', symbol: '\u2261', colors: ['#4279d5', '#64c6f5'], trail: 'dashes', click: 'slash' },
     ],
   },
-];
-
-export const SVG_COLLECTIONS: EffectCollection[] = [
   {
     name: 'Botanical SVG',
     presets: [
@@ -60,12 +59,30 @@ export const SVG_COLLECTIONS: EffectCollection[] = [
       { kind: 'svg', id: 'ice-shard', name: 'Ice shard', sprite: spriteUrl(iceShard), colors: ['#82d1ee', '#3a77ae'], trail: 'sprite', click: 'sparks' },
     ],
   },
+  {
+    name: 'Cursor pack trails',
+    presets: CURSOR_PACK_EFFECTS.flatMap(effect => 'trail' in effect ? [{
+      ...effect,
+      kind: 'animation' as const,
+      symbol: '\u2726',
+    }] : []),
+  },
+  ...generatedTrailCollections.map(({ name, presets }): EffectCollection => ({
+    name,
+    presets: presets.map(({ svg, colors, ...preset }) => ({
+      ...preset,
+      kind: 'svg',
+      trail: 'sprite',
+      colors: [...colors],
+      sprite: spriteUrl(svg),
+    })),
+  })),
 ];
 
 export const DEFAULT_EFFECT = 'follow-cursor';
 
 export function findEffectPreset(id: string) {
-  for (const collection of [...ANIMATION_COLLECTIONS, ...SVG_COLLECTIONS]) {
+  for (const collection of EFFECT_COLLECTIONS) {
     const preset = collection.presets.find(candidate => candidate.id === id);
     if (preset) return preset;
   }
