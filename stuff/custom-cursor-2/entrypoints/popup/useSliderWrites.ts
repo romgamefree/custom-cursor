@@ -14,7 +14,8 @@ export type SliderEvents = Pick<InputHTMLAttributes<HTMLInputElement>,
 
 
 const KEYBOARD_SAVE_DELAY = 160;
-const THUMB_RADIUS = 9;
+// Half the width of Chrome's own range thumb.
+const THUMB_RADIUS = 8;
 
 export function useSliderWrites(showError: (error: unknown) => void) {
   const sliderWrites = useRef(new Map<SliderKey, SliderWrite>());

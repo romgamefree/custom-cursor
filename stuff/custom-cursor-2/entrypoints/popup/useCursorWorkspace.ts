@@ -1,19 +1,19 @@
-import { NO_CLICK_EFFECT } from '../../lib/click-effects.ts';
+import { NO_CLICK_EFFECT, findClickEffect } from '../../lib/click-effects.ts';
 import type { ClickEffectChoice } from '../../lib/click-effects.ts';
 import { errorMessage } from '../../lib/cursor-types.ts';
 import type { CursorCollections, CursorPack, CursorStorage, CursorStorageChanges, StatusMessage } from '../../lib/cursor-types.ts';
 import { browser } from 'wxt/browser';
 import { useEffect, useRef, useState } from 'react';
 import { scalePack, syncSiteCollections } from '../../lib/library.js';
-import { NO_TRAIL } from '../../lib/effect-catalog.ts';
+import { NO_TRAIL, findEffectPreset } from '../../lib/effect-catalog.ts';
 import { useSliderWrites } from './useSliderWrites.ts';
 
 type StorageChanges = Parameters<Parameters<typeof storage.onChanged.addListener>[0]>[0];
 
 
 const storage = browser.storage.local;
-// The cursor, the trail and the click effect are chosen separately, and each
-// is reset on its own.
+// The cursor, the trail and the click effect are chosen separately. Turning
+// the extension off puts all three back to these defaults.
 const defaultTrailSettings = {
   selectedEffect: NO_TRAIL,
   selectedMotion: '',
@@ -95,7 +95,7 @@ export function useCursorWorkspace() {
   async function apply(pack: CursorPack, pixels: number) {
     const current = ++request.current;
     pendingPack.current = pack;
-    setStatus({ text: 'Applying ' + pack.name + '?' });
+    setStatus({ text: 'Applying ' + pack.name + '\u2026' });
     try {
       const source = Object.values(collections).flatMap(group => group.items ?? []).find(item => item.id === pack.id) ?? pack;
       const resized = await scalePack(source, pixels);
@@ -151,7 +151,7 @@ export function useCursorWorkspace() {
       setEffectSize(defaultTrailSettings.effectSize);
       setClickOpacity(defaultClickSettings.clickOpacity);
       setClickSize(defaultClickSettings.clickSize);
-      setStatus({ text: 'Off ? Defaults restored' });
+      setStatus({ text: 'Off \u2014 defaults restored' });
     } catch (error) {
       showError(error);
     } finally {
@@ -167,28 +167,23 @@ export function useCursorWorkspace() {
   // Choosing one of the three never changes the other two.
   function selectClickEffect(choice: ClickEffectChoice) {
     const values: Partial<CursorStorage> = choice === NO_CLICK_EFFECT ? { selectedClickEffect: choice } : { selectedClickEffect: choice, effects: true };
-    storage.set(values).then(() => setStatus({})).catch(showError);
+    const name = findClickEffect(choice)?.name;
+    storage.set(values).then(() => setStatus(name ? { text: 'Applied "' + name + '" click effect', type: 'success' } : { text: 'Click effect removed' })).catch(showError);
   }
 
   function selectEffect(id: string) {
     const values: Partial<CursorStorage> = id === NO_TRAIL ? { selectedEffect: id } : { selectedEffect: id, effects: true };
-    storage.set(values).then(() => setStatus({})).catch(showError);
+    const name = findEffectPreset(id)?.name;
+    storage.set(values).then(() => setStatus(name ? { text: 'Applied "' + name + '" trail', type: 'success' } : { text: 'Trail removed' })).catch(showError);
   }
 
   function selectMotion(id: string) {
     storage.set({ selectedMotion: id, effects: true }).catch(showError);
   }
 
-  function resetTrail() {
-    cancelSlider('effectOpacity');
-    cancelSlider('effectSize');
-    storage.set(defaultTrailSettings).catch(showError);
-  }
-
-  function resetClickEffect() {
-    cancelSlider('clickOpacity');
-    cancelSlider('clickSize');
-    storage.set(defaultClickSettings).catch(showError);
+  // Switches trails and click effects off together without forgetting which ones were chosen.
+  function toggleEffects(nextEffects: boolean) {
+    storage.set({ effects: nextEffects }).then(() => setStatus({ text: nextEffects ? 'Effects on' : 'Effects off' })).catch(showError);
   }
 
   return {
@@ -200,6 +195,6 @@ export function useCursorWorkspace() {
       clickOpacity: sliderEvents('clickOpacity', setClickOpacity, value => storage.set({ clickOpacity: value })),
       clickSize: sliderEvents('clickSize', setClickSize, value => storage.set({ clickSize: value })),
     },
-    selectCursor, selectClickEffect, selectEffect, selectMotion, resetTrail, resetClickEffect, resetCursor, toggleEnabled, showError,
+    selectCursor, selectClickEffect, selectEffect, selectMotion, resetCursor, toggleEnabled, toggleEffects, showError,
   };
 }
