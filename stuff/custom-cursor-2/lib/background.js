@@ -1,4 +1,5 @@
-import { USER_COLLECTION, MAX_USER_PACKS, validateUserPack, updateCursorCatalog, cursorPackKey, syncSiteCollections, scalePack } from './library.js';
+import { USER_COLLECTION, MAX_USER_PACKS, EFFECT_KINDS, validateUserPack, updateCursorCatalog, cursorPackKey, syncSiteCollections, updateEffectCatalogs, syncEffectCatalogs, scalePack } from './library.js';
+import { effectKey, findPreset } from './effect-catalog.ts';
 
 export function initializeBackground() {
   const ROTATION_ALARM = 'cursor-rotation';
@@ -44,6 +45,7 @@ export function initializeBackground() {
     });
     await initializeOpenTabs();
     await syncSiteCollections().catch(() => undefined);
+    await syncEffectCatalogs().catch(() => undefined);
     await configureRotation();
   });
 
@@ -109,12 +111,39 @@ export function initializeBackground() {
     });
   }
 
+  // The website's trail and click effect pages add and remove effects by id.
+  // An effect's definition always comes from the catalog, never from the page.
+  async function changeEffectMembership({ action, kind, id }) {
+    const settings = Object.hasOwn(EFFECT_KINDS, kind) ? EFFECT_KINDS[kind] : null;
+    if (!settings || typeof id !== 'string') throw new Error('Invalid effect');
+    return updateEffectCatalogs(async () => {
+      const saved = await chrome.storage.local.get(['removedEffects', settings.key, settings.selected]);
+      if (!findPreset(saved[settings.key], id)) throw new Error('That effect is not in the extension\u2019s catalog.');
+      const removed = new Set(saved.removedEffects);
+      const changes = {};
+      if (action === 'remove_effect') {
+        removed.add(effectKey(kind, id));
+        if (saved[settings.selected] === id) changes[settings.selected] = 'none';
+      } else {
+        removed.delete(effectKey(kind, id));
+      }
+      changes.removedEffects = [...removed];
+      await chrome.storage.local.set(changes);
+      return { removedEffects: changes.removedEffects };
+    });
+  }
+
   chrome.runtime.onMessageExternal.addListener((message, sender, sendResponse) => {
     if (message.action === 'get_config') {
-      syncSiteCollections().catch(() => undefined)
+      Promise.all([syncSiteCollections().catch(() => undefined), syncEffectCatalogs().catch(() => undefined)])
         .then(() => chrome.storage.local.get(null))
-        .then(config => sendResponse({ ...config, supportsPackManagement: true }))
+        .then(config => sendResponse({ ...config, supportsPackManagement: true, supportsEffectLibrary: true }))
         .catch(error => sendResponse({ error: error.message }));
+      return true;
+    }
+
+    if (message.action === 'install_effect' || message.action === 'remove_effect') {
+      changeEffectMembership(message).then(sendResponse).catch(error => sendResponse({ error: error.message }));
       return true;
     }
 

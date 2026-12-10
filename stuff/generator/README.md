@@ -53,6 +53,6 @@ The **Effects & animation** switch in the popup turns all four off. When the ope
 - `preview/effects.png` — effects captured mid-flight, written by `npm run test:extension`.
 - `preview/creator-*.png` — the create-your-cursor page in the extension and on the website, written by `npm run test:creator`.
 
-## Trail collections
+## Trails and click effects
 
-Run `npm run generate:trails` from this directory to regenerate the SVG sprites and catalog used by the **Trails** tab in `custom-cursor-2`. Edit `src/generate-trails.js` to add a design or collection. Keep trail IDs stable so saved selections continue to work.
+Run `npm run generate:effects` from this directory to write the two effect catalogs, `libs/trails.json` and `libs/click-effects.json`, to the website and to `custom-cursor-2/public/libs`. Edit `src/generate-effects.js` to add an effect or a collection; a hand-drawn trail picture goes in `src/trail-art`. Keep IDs stable so saved selections continue to work.

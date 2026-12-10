@@ -103,6 +103,66 @@ async function refreshSiteCollections() {
   return collection;
 }
 
+// Trails and click effects: two catalogs on the website, with a copy of each
+// bundled for when the site cannot be reached. `key` is where a catalog is
+// stored, `selected` where the user's choice is, and `type` the field of an
+// item that says how effects.js draws it.
+const EFFECT_KINDS = {
+  trail: { file: 'libs/trails.json', key: 'trails', selected: 'selectedEffect', type: 'trail', types: ['fade', 'neon', 'pixels', 'stars', 'flame', 'dashes', 'sprite'] },
+  click: { file: 'libs/click-effects.json', key: 'clickEffects', selected: 'selectedClickEffect', type: 'burst', types: ['ripple', 'glow', 'pixels', 'stars', 'hearts', 'sparks', 'slash'] }
+};
+const SLUG = /^[a-z0-9-]+$/;
+const COLOR = /^#[0-9a-f]{3,8}$/i;
+
+// Keeps the items this version can draw, so a newer catalog never breaks an older extension.
+function readEffectCatalog(groups, { type, types }) {
+  const valid = item => typeof item?.id === 'string' && SLUG.test(item.id) &&
+    typeof item.name === 'string' && item.name.length <= 80 && types.includes(item[type]) &&
+    (item.colors === undefined || (Array.isArray(item.colors) && item.colors.length <= 8 && item.colors.every(color => COLOR.test(color)))) &&
+    (item.symbol === undefined || (typeof item.symbol === 'string' && item.symbol.length <= 4)) &&
+    (item[type] !== 'sprite' || (typeof item.svg === 'string' && item.svg.startsWith('<svg') && item.svg.length <= 20000));
+  const catalog = {};
+  for (const [slug, group] of Object.entries(groups)) {
+    if (!SLUG.test(slug) || typeof group?.name !== 'string' || !Array.isArray(group.items)) continue;
+    const items = group.items.filter(valid).map(({ id, name, colors, symbol, svg, ...item }) =>
+      ({ id, name, [type]: item[type], ...(colors && { colors }), ...(symbol && { symbol }), ...(svg && { svg }) }));
+    if (items.length) catalog[slug] = { name: group.name, slug, order: Number(group.order) || 0, items };
+  }
+  if (!Object.keys(catalog).length) throw new Error('Empty effect catalog');
+  return catalog;
+}
+
+async function loadEffectCatalog(url, kind, options) {
+  const response = await fetch(url, options);
+  if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
+  return readEffectCatalog(await response.json(), kind);
+}
+
+function updateEffectCatalogs(update) {
+  return navigator.locks.request('effect-catalogs', update);
+}
+
+// The whole catalogs are stored; what the user removed is kept apart in
+// `removedEffects`, so adding an effect back needs no network.
+function syncEffectCatalogs() {
+  return updateEffectCatalogs(async () => {
+    const saved = await chrome.storage.local.get(Object.values(EFFECT_KINDS).map(kind => kind.key));
+    const changes = {};
+    await Promise.all(Object.values(EFFECT_KINDS).map(async kind => {
+      let catalog;
+      try {
+        catalog = await loadEffectCatalog(new URL(kind.file, CURSOR_SITE_URL).href, kind, { cache: 'no-cache', signal: AbortSignal.timeout(5000) });
+      } catch {
+        if (saved[kind.key]) return;
+        catalog = await loadEffectCatalog(chrome.runtime.getURL(kind.file), kind);
+      }
+      // Writing an unchanged catalog would wake every listener for nothing.
+      if (JSON.stringify(catalog) !== JSON.stringify(saved[kind.key])) changes[kind.key] = catalog;
+    }));
+    if (Object.keys(changes).length) await chrome.storage.local.set(changes);
+  });
+}
+
 // `press`, a point in the resized image, draws the pressed look instead: the
 // same picture shrunk towards that point, so the click point stays put.
 async function resizeImage(path, size, press) {
@@ -173,4 +233,4 @@ async function scalePack(pack, size) {
   return selected;
 }
 
-export { CURSOR_SITE_URL, USER_COLLECTION, MAX_USER_PACKS, validateUserPack, updateCursorCatalog, cursorPackKey, syncSiteCollections, scalePack };
+export { CURSOR_SITE_URL, USER_COLLECTION, MAX_USER_PACKS, EFFECT_KINDS, validateUserPack, updateCursorCatalog, cursorPackKey, syncSiteCollections, updateEffectCatalogs, syncEffectCatalogs, scalePack };

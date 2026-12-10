@@ -12,6 +12,18 @@ Load `stuff/new-extension` as an unpacked extension. It reads the catalog and im
 
 For **Add**, deploy the updated `app.js` to the website, reload the unpacked extension, then refresh the web page. The website reads the ID announced by the extension.
 
+## Trails and click effects
+
+`trail.html` and `click-effect.html` are the libraries for the two effects, laid out like the cursor library. They need the `stuff/custom-cursor-2` extension, where the cursor, the trail and the click effect are separate choices.
+
+| File | Role |
+| --- | --- |
+| `libs/trails.json`, `libs/click-effects.json` | The two catalogs: groups of effects, in the shape of `libs/collections.json` |
+| `trail.html`, `click-effect.html`, `effects.js` | The pages. One script serves both; `<body data-kind>` says which catalog |
+| `extension.js` | How every library page reaches the extension |
+
+The extension reads both catalogs from this site, so an effect published here appears in its **Trails** or **Click effects** tab without a new release. **Remove** hides an effect from the extension and **Add** brings it back; a page only ever sends the effect's ID, and the extension takes the definition from the catalog. The catalogs are written by `npm run generate:effects` in `stuff/generator`. An effect must use a kind of trail or click the extension already knows how to draw; a new kind needs a new release.
+
 ## Create your cursor
 
 `create.html` turns a picture into a cursor: upload, remove the background, fit it to the 128×128 canvas, set the click point, then **Add to extension**. The picture is processed in the browser and never uploaded. The same page ships inside the extension (the **+** button in the popup opens it), so it also works offline.

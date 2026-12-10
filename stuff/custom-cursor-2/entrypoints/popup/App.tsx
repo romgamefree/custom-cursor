@@ -6,8 +6,6 @@ import ClickLibrary from './ClickLibrary.tsx';
 import CursorLibrary from './CursorLibrary.tsx';
 import EffectLibrary from './EffectLibrary.tsx';
 import SettingsPanel, { CursorControls, EffectControls, MotionSelect } from './SettingsPanel.tsx';
-import { findClickEffect } from '../../lib/click-effects.ts';
-import { findEffectPreset } from '../../lib/effect-catalog.ts';
 import { useCursorWorkspace } from './useCursorWorkspace.ts';
 import './style.css';
 
@@ -20,7 +18,8 @@ export default function App({ expanded = false }) {
   // Each tab keeps its own search, so switching tabs never hides a list behind another tab's words.
   const [queries, setQueries] = useState<Record<WorkspaceTab, string>>({ cursors: '', trails: '', clicks: '' });
   const {
-    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickOpacity, clickSize, selectedClickEffect, selectedEffect, selectedMotion, ready, status, sliders,
+    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickOpacity, clickSize, selectedMotion, ready, status, sliders,
+    trail, click, trailGroups, clickGroups,
     selectCursor, selectClickEffect, selectEffect, selectMotion, resetCursor, toggleEnabled, toggleEffects, showError,
   } = useCursorWorkspace();
 
@@ -32,8 +31,6 @@ export default function App({ expanded = false }) {
   };
   const canCustomize = ready && enabled && !powerChanging;
   const query = queries[activeTab];
-  const trail = findEffectPreset(selectedEffect);
-  const click = findClickEffect(selectedClickEffect);
   // Opened while switched off, the popup would otherwise be greyed out without a word.
   const message = status.text ?? (ready && !enabled && !powerChanging ? 'Custom Cursor is off. Press the power button to turn it on.' : undefined);
   const panelLabel = { cursors: 'Cursor settings', trails: 'Trail settings', clicks: 'Click effect settings' }[activeTab];
@@ -64,9 +61,9 @@ export default function App({ expanded = false }) {
 
     {activeTab === 'cursors' && <CursorLibrary collections={collections} query={query} selected={selected} ready={ready}
       disabled={!canCustomize} onSelect={selectCursor} onReset={resetCursor} />}
-    {activeTab === 'trails' && <EffectLibrary selectedEffect={selectedEffect} query={query} ready={ready}
+    {activeTab === 'trails' && <EffectLibrary groups={trailGroups} selectedId={trail?.id} query={query} ready={ready}
       disabled={!canCustomize} onSelect={selectEffect} />}
-    {activeTab === 'clicks' && <ClickLibrary choice={selectedClickEffect} query={query} ready={ready}
+    {activeTab === 'clicks' && <ClickLibrary groups={clickGroups} selectedId={click?.id} query={query} ready={ready}
       disabled={!canCustomize} onSelect={selectClickEffect} />}
 
     <footer className="popup-footer">

@@ -1,4 +1,4 @@
-import type { ClickEffectChoice } from './click-effects.ts';
+import type { ClickPreset, EffectCatalog, TrailPreset } from './effect-catalog.ts';
 
 export type CursorId = string | number;
 export interface CursorAsset {
@@ -44,9 +44,14 @@ export interface CursorStorage {
   selectedMotion: string;        // how the trail's particles move
   effectOpacity: number;
   effectSize: number;
-  selectedClickEffect: ClickEffectChoice;
+  selectedClickEffect: string;   // click effect id, or NO_CLICK_EFFECT
   clickOpacity: number;
   clickSize: number;
+  // The two effect catalogs as read from the website, and the keys (see
+  // effectKey) of the effects the user removed from them.
+  trails: EffectCatalog<TrailPreset>;
+  clickEffects: EffectCatalog<ClickPreset>;
+  removedEffects: string[];
 }
 
 export type CursorStorageChanges = {

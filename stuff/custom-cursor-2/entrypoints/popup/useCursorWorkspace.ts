@@ -1,11 +1,10 @@
-import { NO_CLICK_EFFECT, findClickEffect } from '../../lib/click-effects.ts';
-import type { ClickEffectChoice } from '../../lib/click-effects.ts';
 import { errorMessage } from '../../lib/cursor-types.ts';
 import type { CursorCollections, CursorPack, CursorStorage, CursorStorageChanges, StatusMessage } from '../../lib/cursor-types.ts';
 import { browser } from 'wxt/browser';
 import { useEffect, useRef, useState } from 'react';
-import { scalePack, syncSiteCollections } from '../../lib/library.js';
-import { NO_TRAIL, findEffectPreset } from '../../lib/effect-catalog.ts';
+import { scalePack, syncEffectCatalogs, syncSiteCollections } from '../../lib/library.js';
+import { NO_CLICK_EFFECT, NO_TRAIL, availableGroups, findPreset } from '../../lib/effect-catalog.ts';
+import type { ClickPreset, EffectCatalog, TrailPreset } from '../../lib/effect-catalog.ts';
 import { useSliderWrites } from './useSliderWrites.ts';
 
 type StorageChanges = Parameters<Parameters<typeof storage.onChanged.addListener>[0]>[0];
@@ -29,6 +28,7 @@ const SAVED_KEYS: (keyof CursorStorage)[] = [
   'collection', 'selected', 'size', 'enabled', 'effects',
   'selectedEffect', 'selectedMotion', 'effectOpacity', 'effectSize',
   'selectedClickEffect', 'clickOpacity', 'clickSize',
+  'trails', 'clickEffects', 'removedEffects',
 ];
 
 export function useCursorWorkspace() {
@@ -42,7 +42,10 @@ export function useCursorWorkspace() {
   const [effectSize, setEffectSize] = useState(50);
   const [clickOpacity, setClickOpacity] = useState(100);
   const [clickSize, setClickSize] = useState(50);
-  const [selectedClickEffect, setSelectedClickEffect] = useState<ClickEffectChoice>(NO_CLICK_EFFECT);
+  const [selectedClickEffect, setSelectedClickEffect] = useState(NO_CLICK_EFFECT);
+  const [trails, setTrails] = useState<EffectCatalog<TrailPreset>>({});
+  const [clickEffects, setClickEffects] = useState<EffectCatalog<ClickPreset>>({});
+  const [removedEffects, setRemovedEffects] = useState<string[]>([]);
   const [selectedEffect, setSelectedEffect] = useState(NO_TRAIL);
   const [selectedMotion, setSelectedMotion] = useState('');
   const [status, setStatus] = useState<StatusMessage>({});
@@ -69,6 +72,9 @@ export function useCursorWorkspace() {
       if (changes.selectedClickEffect) setSelectedClickEffect(changes.selectedClickEffect.newValue ?? NO_CLICK_EFFECT);
       if (changes.clickOpacity && !hasPendingSlider('clickOpacity')) setClickOpacity(changes.clickOpacity.newValue ?? 100);
       if (changes.clickSize && !hasPendingSlider('clickSize')) setClickSize(changes.clickSize.newValue ?? 50);
+      if (changes.trails) setTrails(changes.trails.newValue ?? {});
+      if (changes.clickEffects) setClickEffects(changes.clickEffects.newValue ?? {});
+      if (changes.removedEffects) setRemovedEffects(changes.removedEffects.newValue ?? []);
     }
     storage.onChanged.addListener(onChange);
     storage.get(SAVED_KEYS).then(values => {
@@ -86,7 +92,10 @@ export function useCursorWorkspace() {
       if (!changed.has('selectedClickEffect')) setSelectedClickEffect(saved.selectedClickEffect ?? NO_CLICK_EFFECT);
       if (!changed.has('clickOpacity')) setClickOpacity(saved.clickOpacity ?? 100);
       if (!changed.has('clickSize')) setClickSize(saved.clickSize ?? 50);
-    }).then(syncSiteCollections).catch(error => {
+      if (!changed.has('trails')) setTrails(saved.trails ?? {});
+      if (!changed.has('clickEffects')) setClickEffects(saved.clickEffects ?? {});
+      if (!changed.has('removedEffects')) setRemovedEffects(saved.removedEffects ?? []);
+    }).then(() => Promise.all([syncSiteCollections(), syncEffectCatalogs()])).catch(error => {
       if (active) setStatus({ text: 'Could not load cursors: ' + errorMessage(error), type: 'error' });
     }).finally(() => { if (active) setReady(true); });
     return () => { active = false; storage.onChanged.removeListener(onChange); };
@@ -165,15 +174,15 @@ export function useCursorWorkspace() {
   }
 
   // Choosing one of the three never changes the other two.
-  function selectClickEffect(choice: ClickEffectChoice) {
+  function selectClickEffect(choice: string) {
     const values: Partial<CursorStorage> = choice === NO_CLICK_EFFECT ? { selectedClickEffect: choice } : { selectedClickEffect: choice, effects: true };
-    const name = findClickEffect(choice)?.name;
+    const name = findPreset(clickEffects, choice)?.name;
     storage.set(values).then(() => setStatus(name ? { text: 'Applied "' + name + '" click effect', type: 'success' } : { text: 'Click effect removed' })).catch(showError);
   }
 
   function selectEffect(id: string) {
     const values: Partial<CursorStorage> = id === NO_TRAIL ? { selectedEffect: id } : { selectedEffect: id, effects: true };
-    const name = findEffectPreset(id)?.name;
+    const name = findPreset(trails, id)?.name;
     storage.set(values).then(() => setStatus(name ? { text: 'Applied "' + name + '" trail', type: 'success' } : { text: 'Trail removed' })).catch(showError);
   }
 
@@ -187,7 +196,11 @@ export function useCursorWorkspace() {
   }
 
   return {
-    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickOpacity, clickSize, selectedClickEffect, selectedEffect, selectedMotion, ready, status,
+    trail: findPreset(trails, selectedEffect),
+    click: findPreset(clickEffects, selectedClickEffect),
+    trailGroups: availableGroups(trails, 'trail', removedEffects),
+    clickGroups: availableGroups(clickEffects, 'click', removedEffects),
+    collections, selected, size, enabled, powerChanging, effects, opacity, effectSize, clickOpacity, clickSize, selectedMotion, ready, status,
     sliders: {
       size: sliderEvents('size', setSize, saveCursorSize),
       opacity: sliderEvents('effectOpacity', setOpacity, value => storage.set({ effectOpacity: value })),

@@ -1,9 +1,6 @@
-﻿const EXTENSION_ID = 'jdmjkpkkhbepkcpeepojhpfbgncopflb'
+﻿import { isLocal, sendExtensionMessage } from './extension.js'
+
 const params = new URLSearchParams(location.search)
-const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname)
-const localExtensionId = isLocal ? params.get('extensionId') : null
-const defaultExtensionId = isLocal ? 'eeckgimlnpbnoekeafcgndpoobchhlai' : EXTENSION_ID
-const extensionIdAttribute = 'data-custom-cursor-extension-id'
 const state = { items: [], config: null, query: params.get('q') || '', category: 'all', readyOnly: false, pending: null }
 const rows = document.querySelector('#cursorRows')
 const searchInput = document.querySelector('#searchInput')
@@ -13,27 +10,11 @@ const resultCount = document.querySelector('#resultCount')
 const extensionState = document.querySelector('#extensionState')
 const toast = document.querySelector('#toast')
 
-const chromeRuntime = () => globalThis.chrome?.runtime
-
 function notify(message) {
   toast.textContent = message
   toast.classList.add('show')
   clearTimeout(notify.timer)
   notify.timer = setTimeout(() => toast.classList.remove('show'), 3200)
-}
-
-function sendExtensionMessage(message) {
-  return new Promise((resolve, reject) => {
-    const runtime = chromeRuntime()
-    const extensionId = localExtensionId || document.documentElement.getAttribute(extensionIdAttribute) || defaultExtensionId
-    if (!/^[a-p]{32}$/.test(extensionId)) return reject(new Error('Invalid Chrome extension ID. Copy it from chrome://extensions.'))
-    if (!runtime?.sendMessage) return reject(new Error('Open this page in Brave or Chrome with the extension installed.'))
-    runtime.sendMessage(extensionId, message, (response) => {
-      if (runtime.lastError) return reject(new Error(runtime.lastError.message || 'Extension did not respond.'))
-      if (response?.error) return reject(new Error(response.error))
-      resolve(response || {})
-    })
-  })
 }
 
 function isInstalled(item) {

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trails that follow your cursor, ready to add to the Custom Cursor extension.">
+  <title>Trail library</title>
+  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-kind="trail">
+  <header class="site-header">
+    <a class="site-brand" href="./index.html">Custom Cursor</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Cursors</a>
+      <a href="./trail.html" aria-current="page">Trails</a>
+      <a href="./click-effect.html">Click effects</a>
+      <a href="./create.html">Create cursor</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CUSTOM CURSOR LIBRARY</p>
+        <h1>Trail library</h1>
+        <p class="intro">Browse trails and add them directly to the Custom Cursor extension.</p>
+      </div>
+      <div class="topbar-actions">
+        <div class="extension-state" id="extensionState" data-state="checking">Checking extension…</div>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="Trail filters">
+      <label class="search-field"><span>Search</span><input id="searchInput" type="search" placeholder="Search trail name…"></label>
+      <label class="filter-field"><span>Category</span><select id="categorySelect"><option value="all">All categories</option></select></label>
+      <div class="result-count" id="resultCount"></div>
+    </section>
+
+    <section class="table-wrap effect-table" aria-label="Trails">
+      <table>
+        <thead><tr><th>Trail</th><th>Category</th><th>Style</th><th>Colors</th><th>Status</th><th></th></tr></thead>
+        <tbody id="effectRows"><tr><td colspan="6" class="loading">Loading trail data…</td></tr></tbody>
+      </table>
+    </section>
+
+    <p class="page-note" id="pageNote">Data is loaded from <code>libs/trails.json</code>. Choose the trail to use in the extension’s <strong>Trails</strong> tab.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Make your cursor feel like yours.</p>
+    <a href="./create.html">Create a cursor</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./effects.js"></script>
+</body>
+</html>

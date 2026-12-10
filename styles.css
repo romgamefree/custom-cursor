@@ -50,3 +50,11 @@ code { padding: 2px 5px; border-radius: 4px; background: #e8f0f2; }
 .toast { position: fixed; right: 22px; bottom: 22px; z-index: 4; max-width: min(420px, calc(100% - 44px)); padding: 12px 15px; border-radius: 9px; color: white; background: #1e2c31; box-shadow: 0 12px 30px #15252a38; opacity: 0; pointer-events: none; transform: translateY(8px); transition: .2s ease; }
 .toast.show { opacity: 1; transform: translateY(0); }
 @media (max-width: 800px) { .page-shell { width: min(100% - 24px, 1480px); padding-top: 22px; }.topbar, .toolbar { align-items: stretch; flex-direction: column; }.topbar-actions { flex-wrap: wrap; }.filter-field { width: 100%; }.result-count { margin-left: 0; padding-bottom: 0; }.table-wrap { overflow-x: auto; } table { min-width: 920px; } }
+
+/* Trail and click effect libraries */
+.effect-preview { display: grid; place-items: center; }
+.effect-preview img { width: 36px; height: 36px; }
+.effect-glyph { background-clip: text; -webkit-background-clip: text; color: transparent; font-size: 30px; line-height: 1.2; }
+.effect-table .pack-cell { min-width: 240px; }
+.swatches { display: inline-flex; gap: 4px; }
+.swatches span { width: 18px; height: 18px; border: 1px solid #0000001a; border-radius: 50%; }

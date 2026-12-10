@@ -1,0 +1,310 @@
+{
+  "color-animations": {
+    "name": "Color animations",
+    "slug": "color-animations",
+    "order": 0,
+    "items": [
+      {
+        "id": "soft-glow",
+        "name": "Soft glow",
+        "trail": "fade",
+        "colors": [
+          "#ad80e8",
+          "#edbaff"
+        ],
+        "symbol": "◎"
+      },
+      {
+        "id": "neon-flow",
+        "name": "Neon flow",
+        "trail": "neon",
+        "colors": [
+          "#6654ec",
+          "#37dfdb"
+        ],
+        "symbol": "≋"
+      }
+    ]
+  },
+  "glitter-and-motion": {
+    "name": "Glitter and motion",
+    "slug": "glitter-and-motion",
+    "order": 1,
+    "items": [
+      {
+        "id": "starlight",
+        "name": "Starlight",
+        "trail": "stars",
+        "colors": [
+          "#a082f5",
+          "#f4c95c"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pixel-pop",
+        "name": "Pixel pop",
+        "trail": "pixels",
+        "colors": [
+          "#a750d2",
+          "#ee83d3"
+        ],
+        "symbol": "▦"
+      },
+      {
+        "id": "ember",
+        "name": "Ember",
+        "trail": "flame",
+        "colors": [
+          "#e86128",
+          "#ffb355"
+        ],
+        "symbol": "♦"
+      },
+      {
+        "id": "speed-lines",
+        "name": "Speed lines",
+        "trail": "dashes",
+        "colors": [
+          "#4279d5",
+          "#64c6f5"
+        ],
+        "symbol": "≡"
+      }
+    ]
+  },
+  "botanical-svg": {
+    "name": "Botanical SVG",
+    "slug": "botanical-svg",
+    "order": 2,
+    "items": [
+      {
+        "id": "seed-pod",
+        "name": "Seed pod",
+        "trail": "sprite",
+        "colors": [
+          "#65cba1",
+          "#a5dc78"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M12 21c0-7 3-11 9-14\" fill=\"none\" stroke=\"#286755\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M13 14C8 10 12 4 21 4c0 7-3 11-8 10Z\" fill=\"#65cba1\"/><path d=\"M11 17C5 17 3 13 3 8c6 0 10 3 8 9Z\" fill=\"#a5dc78\"/></svg>"
+      },
+      {
+        "id": "coral-bloom",
+        "name": "Coral bloom",
+        "trail": "sprite",
+        "colors": [
+          "#f38e84",
+          "#853f72"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M12 5c2-4 7-3 7 1 4 0 5 5 2 7 2 4-2 7-6 5-2 5-7 5-9 1-4 0-6-4-3-7-3-3 0-8 4-7 1-2 4-2 5 0Z\" fill=\"#f38e84\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\" fill=\"#853f72\"/><circle cx=\"12\" cy=\"11\" r=\"1\" fill=\"#ffd8ae\"/></svg>"
+      }
+    ]
+  },
+  "orbit-svg": {
+    "name": "Orbit SVG",
+    "slug": "orbit-svg",
+    "order": 3,
+    "items": [
+      {
+        "id": "orbit-ring",
+        "name": "Orbit ring",
+        "trail": "sprite",
+        "colors": [
+          "#a8a2ff",
+          "#5c3ba3"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"7.5\" fill=\"#a8a2ff\"/><path d=\"M3 15c4-6 13-10 18-8 2 1-2 5-7 8s-11 5-12 3c-.3-.5 0-1.5 1-3Z\" fill=\"none\" stroke=\"#5c3ba3\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"5\" r=\"1.4\" fill=\"#fff2ac\"/></svg>"
+      },
+      {
+        "id": "ice-shard",
+        "name": "Ice shard",
+        "trail": "sprite",
+        "colors": [
+          "#82d1ee",
+          "#3a77ae"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"m12 2 6 6-2 10-4 4-5-5-1-9Z\" fill=\"#82d1ee\" stroke=\"#3a77ae\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><path d=\"m12 3 2 7-2 11-2-11Z\" fill=\"#d8f7ff\"/><path d=\"m7 8 5 2 5-2\" fill=\"none\" stroke=\"#528fbc\" stroke-width=\"1.2\"/></svg>"
+      }
+    ]
+  },
+  "cursor-pack-trails": {
+    "name": "Cursor pack trails",
+    "slug": "cursor-pack-trails",
+    "order": 4,
+    "items": [
+      {
+        "id": "pack-sunset",
+        "name": "Sunset",
+        "trail": "fade",
+        "colors": [
+          "#ffb347",
+          "#ff2d78"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-ocean",
+        "name": "Ocean",
+        "trail": "fade",
+        "colors": [
+          "#22d3ee",
+          "#1d4ed8"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-aurora",
+        "name": "Aurora",
+        "trail": "fade",
+        "colors": [
+          "#34f5c5",
+          "#7c3aed"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-neon-cyan",
+        "name": "Neon Cyan",
+        "trail": "neon",
+        "colors": [
+          "#22e6ff"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-pixel-gold",
+        "name": "Pixel Gold",
+        "trail": "pixels",
+        "colors": [
+          "#ffcf40"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-stargazer-wand",
+        "name": "Stargazer Wand",
+        "trail": "stars",
+        "colors": [
+          "#ffd23f",
+          "#ffb703",
+          "#fff3b0"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-liftoff",
+        "name": "Liftoff",
+        "trail": "flame",
+        "colors": [
+          "#ffe066",
+          "#ff9f1c",
+          "#ff4d5a"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-air-mail",
+        "name": "Air Mail",
+        "trail": "dashes",
+        "colors": [
+          "#94a3b8"
+        ],
+        "symbol": "✦"
+      }
+    ]
+  },
+  "celestial-gold": {
+    "name": "Celestial Gold",
+    "slug": "celestial-gold",
+    "order": 5,
+    "items": [
+      {
+        "id": "solar-charm",
+        "name": "Solar Charm",
+        "trail": "sprite",
+        "colors": [
+          "#ffd970",
+          "#af641e"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><defs><linearGradient id=\"shine\" x2=\"1\" y2=\"1\" gradientUnits=\"objectBoundingBox\"><stop stop-color=\"#fff3a7\"/><stop offset=\"1\" stop-color=\"#cd862b\"/></linearGradient></defs><polygon points=\"12.00,2.00 14.65,8.36 21.51,8.91 16.28,13.39 17.88,20.09 12.00,16.50 6.12,20.09 7.72,13.39 2.49,8.91 9.35,8.36\" fill=\"url(#shine)\"/><polygon points=\"13.00,4.60 13.84,8.16 17.40,9.00 13.84,9.84 13.00,13.40 12.16,9.84 8.60,9.00 12.16,8.16\" fill=\"#fff7d6\"/><circle cx=\"20\" cy=\"6\" r=\"1\" fill=\"#eeb345\"/></svg>"
+      },
+      {
+        "id": "honey-crescent",
+        "name": "Honey Crescent",
+        "trail": "sprite",
+        "colors": [
+          "#ffde7c",
+          "#d2872e"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M15 2A10 10 0 1 0 22 16 8 8 0 0 1 15 2Z\" fill=\"#d18a2c\"/><path d=\"M14 3A9 9 0 1 0 20 17C13 19 7 10 14 3Z\" fill=\"#ffe08b\"/><polygon points=\"19.50,3.50 20.07,5.93 22.50,6.50 20.07,7.07 19.50,9.50 18.93,7.07 16.50,6.50 18.93,5.93\" fill=\"#f6aa3f\"/></svg>"
+      },
+      {
+        "id": "gilded-dust",
+        "name": "Gilded Dust",
+        "trail": "sprite",
+        "colors": [
+          "#ffdf78",
+          "#e89634"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><polygon points=\"11.00,4.00 12.53,10.47 19.00,12.00 12.53,13.53 11.00,20.00 9.47,13.53 3.00,12.00 9.47,10.47\" fill=\"#e89929\"/><polygon points=\"11.00,6.50 12.05,10.95 16.50,12.00 12.05,13.05 11.00,17.50 9.95,13.05 5.50,12.00 9.95,10.95\" fill=\"#ffea94\"/><polygon points=\"19.00,2.80 19.61,5.39 22.20,6.00 19.61,6.61 19.00,9.20 18.39,6.61 15.80,6.00 18.39,5.39\" fill=\"#f7bc52\"/><polygon points=\"18.00,16.80 18.42,18.58 20.20,19.00 18.42,19.42 18.00,21.20 17.58,19.42 15.80,19.00 17.58,18.58\" fill=\"#ffdb78\"/><circle cx=\"5\" cy=\"5\" r=\"1.2\" fill=\"#ffc765\"/></svg>"
+      },
+      {
+        "id": "dawn-comet",
+        "name": "Dawn Comet",
+        "trail": "sprite",
+        "colors": [
+          "#ffdb83",
+          "#dc7858"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M4 20 17 8M3 14 13 7M10 21l9-10\" fill=\"none\" stroke=\"#e69752\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"17.00,1.00 18.53,4.90 22.71,5.15 19.47,7.80 20.53,11.85 17.00,9.60 13.47,11.85 14.53,7.80 11.29,5.15 15.47,4.90\" fill=\"#ffcc69\"/><circle cx=\"17\" cy=\"7\" r=\"1.5\" fill=\"#fff3c6\"/></svg>"
+      }
+    ]
+  },
+  "neon-constellations": {
+    "name": "Neon Constellations",
+    "slug": "neon-constellations",
+    "order": 6,
+    "items": [
+      {
+        "id": "rose-voltage",
+        "name": "Rose Voltage",
+        "trail": "sprite",
+        "colors": [
+          "#ff83cb",
+          "#ad40bd"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g stroke-linejoin=\"round\"><polygon points=\"12.00,3.00 14.53,8.52 20.56,9.22 16.09,13.33 17.29,19.28 12.00,16.30 6.71,19.28 7.91,13.33 3.44,9.22 9.47,8.52\" fill=\"#d72b91\" stroke=\"#ad288b\" stroke-width=\"2.5\"/><polygon points=\"12.00,3.00 14.53,8.52 20.56,9.22 16.09,13.33 17.29,19.28 12.00,16.30 6.71,19.28 7.91,13.33 3.44,9.22 9.47,8.52\" fill=\"none\" stroke=\"#ffade2\" stroke-width=\"1.4\"/></g><polygon points=\"12.00,8.40 12.69,11.31 15.60,12.00 12.69,12.69 12.00,15.60 11.31,12.69 8.40,12.00 11.31,11.31\" fill=\"#fff2fc\"/></svg>"
+      },
+      {
+        "id": "iris-spiral",
+        "name": "Iris Spiral",
+        "trail": "sprite",
+        "colors": [
+          "#b68cff",
+          "#ee78c1"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M4 14c0-7 11-10 15-5 4 5-2 10-7 8-4-1-3-6 0-6 2 0 2 2 1 3\" fill=\"none\" stroke=\"#a467e1\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"6.00,2.60 6.65,5.35 9.40,6.00 6.65,6.65 6.00,9.40 5.35,6.65 2.60,6.00 5.35,5.35\" fill=\"#f08ecf\"/><polygon points=\"18.00,14.20 18.73,17.27 21.80,18.00 18.73,18.73 18.00,21.80 17.27,18.73 14.20,18.00 17.27,17.27\" fill=\"#d588ec\"/></svg>"
+      },
+      {
+        "id": "mint-beacon",
+        "name": "Mint Beacon",
+        "trail": "sprite",
+        "colors": [
+          "#7df5d0",
+          "#278f91"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><polygon points=\"12.00,2.00 14.10,8.36 20.66,7.00 16.20,12.00 20.66,17.00 14.10,15.64 12.00,22.00 9.90,15.64 3.34,17.00 7.80,12.00 3.34,7.00 9.90,8.36\" fill=\"#278f91\"/><polygon points=\"12.00,4.00 13.65,9.14 18.93,8.00 15.30,12.00 18.93,16.00 13.65,14.86 12.00,20.00 10.35,14.86 5.07,16.00 8.70,12.00 5.07,8.00 10.35,9.14\" fill=\"#70eed1\"/><circle cx=\"12\" cy=\"12\" r=\"2\" fill=\"#dffff2\"/></svg>"
+      },
+      {
+        "id": "violet-prism",
+        "name": "Violet Prism",
+        "trail": "sprite",
+        "colors": [
+          "#d5a5ff",
+          "#7753df"
+        ],
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M12 2 21 9l-4 10-5 3-5-3L3 9Z\" fill=\"#7954d6\"/><path d=\"m12 2 4 8-4 12-4-12Z\" fill=\"#c99bfa\"/><path d=\"m3 9 5 1 4 12-5-3Z\" fill=\"#a06ff0\"/><polygon points=\"18.00,2.70 18.63,5.37 21.30,6.00 18.63,6.63 18.00,9.30 17.37,6.63 14.70,6.00 17.37,5.37\" fill=\"#f6d8ff\"/></svg>"
+      }
+    ]
+  }
+}

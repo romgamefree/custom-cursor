@@ -1,6 +1,5 @@
-import { findClickEffect } from './click-effects.ts';
 import { findParticleMotion } from './effect-motion.ts';
-import { findEffectPreset } from './effect-catalog.ts';
+import { findPreset, spriteUrl } from './effect-catalog.ts';
 
 export function initializeCursor() {
   if (globalThis.customCursorContentLoaded) return;
@@ -99,20 +98,22 @@ export function initializeCursor() {
   // The cursor, the trail and the click effect are three separate choices: a
   // trail or click effect shows with any cursor, including the browser's own.
   const WATCHED = ['enabled', 'selected', 'effects', 'selectedEffect', 'selectedMotion', 'effectOpacity', 'effectSize', 'selectedClickEffect', 'clickOpacity', 'clickSize'];
+  // The catalogs the two choices are looked up in. They are read with the rest but not watched.
+  const CATALOGS = ['trails', 'clickEffects'];
   const opacity = (percent = 100) => Math.max(0, Math.min(100, percent)) / 100;
   const scale = (value = 50) => Math.max(25, Math.min(100, value)) / 50;
 
   function applyEffects(saved) {
     if (saved.effects === false || reducedMotion.matches) return;
-    const trail = findEffectPreset(saved.selectedEffect);
-    const click = findClickEffect(saved.selectedClickEffect);
+    const trail = findPreset(saved.trails, saved.selectedEffect);
+    const click = findPreset(saved.clickEffects, saved.selectedClickEffect);
     if (!trail && !click) return;
     globalThis.CursorEffects.set({
       size: saved.selected?.size || 32,
       trail: trail && {
         type: trail.trail,
         colors: trail.colors,
-        sprite: trail.sprite,
+        sprite: trail.svg && spriteUrl(trail.svg),
         motion: findParticleMotion(saved.selectedMotion),
         // Where a trail leaves the picture belongs to the cursor, not to the trail.
         origin: saved.selected?.effect?.origin,
@@ -131,7 +132,7 @@ export function initializeCursor() {
   let refreshVersion = 0;
   async function refresh() {
     const version = ++refreshVersion;
-    const saved = await chrome.storage.local.get(WATCHED);
+    const saved = await chrome.storage.local.get([...WATCHED, ...CATALOGS]);
     if (version !== refreshVersion) return;
     removeCursorStyle();
     if (saved.enabled === false) return;

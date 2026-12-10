@@ -1,0 +1,157 @@
+{
+  "basics": {
+    "name": "Basics",
+    "slug": "basics",
+    "order": 0,
+    "items": [
+      {
+        "id": "ripple",
+        "name": "Ripple",
+        "burst": "ripple",
+        "symbol": "◎"
+      },
+      {
+        "id": "glow",
+        "name": "Glow",
+        "burst": "glow",
+        "symbol": "◉"
+      },
+      {
+        "id": "pixels",
+        "name": "Pixels",
+        "burst": "pixels",
+        "symbol": "▦"
+      },
+      {
+        "id": "stars",
+        "name": "Stars",
+        "burst": "stars",
+        "symbol": "✦"
+      },
+      {
+        "id": "hearts",
+        "name": "Hearts",
+        "burst": "hearts",
+        "symbol": "♥"
+      },
+      {
+        "id": "sparks",
+        "name": "Sparks",
+        "burst": "sparks",
+        "symbol": "✷"
+      },
+      {
+        "id": "slash",
+        "name": "Slash",
+        "burst": "slash",
+        "symbol": "╱"
+      }
+    ]
+  },
+  "cursor-pack-clicks": {
+    "name": "Cursor pack clicks",
+    "slug": "cursor-pack-clicks",
+    "order": 1,
+    "items": [
+      {
+        "id": "pack-sunset",
+        "name": "Sunset",
+        "burst": "ripple",
+        "colors": [
+          "#ffb347",
+          "#ff2d78"
+        ],
+        "symbol": "◎"
+      },
+      {
+        "id": "pack-ocean",
+        "name": "Ocean",
+        "burst": "ripple",
+        "colors": [
+          "#22d3ee",
+          "#1d4ed8"
+        ],
+        "symbol": "◎"
+      },
+      {
+        "id": "pack-aurora",
+        "name": "Aurora",
+        "burst": "ripple",
+        "colors": [
+          "#34f5c5",
+          "#7c3aed"
+        ],
+        "symbol": "◎"
+      },
+      {
+        "id": "pack-neon-cyan",
+        "name": "Neon Cyan",
+        "burst": "glow",
+        "colors": [
+          "#22e6ff"
+        ],
+        "symbol": "◉"
+      },
+      {
+        "id": "pack-pixel-gold",
+        "name": "Pixel Gold",
+        "burst": "pixels",
+        "colors": [
+          "#ffcf40"
+        ],
+        "symbol": "▦"
+      },
+      {
+        "id": "pack-stargazer-wand",
+        "name": "Stargazer Wand",
+        "burst": "stars",
+        "colors": [
+          "#ffd23f",
+          "#ffb703",
+          "#fff3b0"
+        ],
+        "symbol": "✦"
+      },
+      {
+        "id": "pack-liftoff",
+        "name": "Liftoff",
+        "burst": "sparks",
+        "colors": [
+          "#ffe066",
+          "#ff9f1c",
+          "#ff4d5a"
+        ],
+        "symbol": "✷"
+      },
+      {
+        "id": "pack-air-mail",
+        "name": "Air Mail",
+        "burst": "ripple",
+        "colors": [
+          "#94a3b8"
+        ],
+        "symbol": "◎"
+      },
+      {
+        "id": "pack-knight",
+        "name": "Knight",
+        "burst": "slash",
+        "colors": [
+          "#aab4c5",
+          "#ffc928"
+        ],
+        "symbol": "╱"
+      },
+      {
+        "id": "pack-cupid",
+        "name": "Cupid",
+        "burst": "hearts",
+        "colors": [
+          "#ff4d6d",
+          "#ff8fa3"
+        ],
+        "symbol": "♥"
+      }
+    ]
+  }
+}
