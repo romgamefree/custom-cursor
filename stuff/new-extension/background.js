@@ -51,6 +51,27 @@ chrome.alarms.onAlarm.addListener(alarm => {
   if (alarm.name === ROTATION_ALARM) rotateCursor().catch(() => undefined);
 });
 
+// Cursors are applied here, not in the popup: a popup closes as soon as the
+// user clicks on the page, and would take a half-made cursor with it. The
+// newest request wins; clearing the cursor overtakes anything still being made.
+let applySerial = 0;
+
+async function applyCursor({ pack, size }) {
+  const serial = ++applySerial;
+  const pixels = Math.max(16, Math.min(128, Math.round(Number(size)) || 32));
+  if (!pack?.cursor?.path || !pack?.pointer?.path) throw new Error('Invalid cursor pack');
+  const selected = await scalePack(pack, pixels);
+  if (serial !== applySerial) return { applied: false };
+  await chrome.storage.local.set({ selected, size: pixels });
+  return { applied: true };
+}
+
+async function clearCursor() {
+  applySerial++;
+  await chrome.storage.local.remove('selected');
+  return { applied: true };
+}
+
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message.action === 'startRotation' || message.action === 'stopRotation') {
     configureRotation().then(() => sendResponse({ ok: true }));
@@ -59,8 +80,14 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   // The extension's own create page adds and removes cursors the same way the
   // website does. Content scripts share this channel, so only the extension's
   // own pages are listened to.
-  if ((message.action === 'install_pack' || message.action === 'remove_pack') && sender.url?.startsWith(chrome.runtime.getURL(''))) {
+  const ownPage = sender.url?.startsWith(chrome.runtime.getURL(''));
+  if ((message.action === 'install_pack' || message.action === 'remove_pack') && ownPage) {
     changePackMembership(message).then(sendResponse).catch(error => sendResponse({ error: error.message }));
+    return true;
+  }
+  if ((message.action === 'apply_cursor' || message.action === 'clear_cursor') && ownPage) {
+    (message.action === 'apply_cursor' ? applyCursor(message) : clearCursor())
+      .then(sendResponse).catch(error => sendResponse({ error: error.message }));
     return true;
   }
   return false;

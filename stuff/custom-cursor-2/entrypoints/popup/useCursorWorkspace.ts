@@ -2,7 +2,7 @@ import { errorMessage } from '../../lib/cursor-types.ts';
 import type { CursorCollections, CursorPack, CursorStorage, CursorStorageChanges, StatusMessage } from '../../lib/cursor-types.ts';
 import { browser } from 'wxt/browser';
 import { useEffect, useRef, useState } from 'react';
-import { scalePack, syncEffectCatalogs, syncSiteCollections } from '../../lib/library.js';
+import { syncEffectCatalogs, syncSiteCollections } from '../../lib/library.js';
 import { NO_CLICK_EFFECT, NO_TRAIL, availableGroups, findPreset } from '../../lib/effect-catalog.ts';
 import type { ClickPreset, EffectCatalog, TrailPreset } from '../../lib/effect-catalog.ts';
 import { useSliderWrites } from './useSliderWrites.ts';
@@ -30,6 +30,12 @@ const SAVED_KEYS: (keyof CursorStorage)[] = [
   'selectedClickEffect', 'clickOpacity', 'clickSize',
   'trails', 'clickEffects', 'removedEffects',
 ];
+
+async function askBackground(message: { action: string; pack?: CursorPack; size?: number }): Promise<{ applied?: boolean }> {
+  const response = await browser.runtime.sendMessage(message);
+  if (response?.error) throw new Error(response.error);
+  return response ?? {};
+}
 
 export function useCursorWorkspace() {
   const [collections, setCollections] = useState<CursorCollections>({});
@@ -95,6 +101,9 @@ export function useCursorWorkspace() {
       if (!changed.has('trails')) setTrails(saved.trails ?? {});
       if (!changed.has('clickEffects')) setClickEffects(saved.clickEffects ?? {});
       if (!changed.has('removedEffects')) setRemovedEffects(saved.removedEffects ?? []);
+      // What was stored last time can be used at once; checking the website
+      // for changes goes on behind it and must not hold the popup up.
+      if (Object.keys(saved.collection ?? {}).length) setReady(true);
     }).then(() => Promise.all([syncSiteCollections(), syncEffectCatalogs()])).catch(error => {
       if (active) setStatus({ text: 'Could not load cursors: ' + errorMessage(error), type: 'error' });
     }).finally(() => { if (active) setReady(true); });
@@ -107,10 +116,9 @@ export function useCursorWorkspace() {
     setStatus({ text: 'Applying ' + pack.name + '\u2026' });
     try {
       const source = Object.values(collections).flatMap(group => group.items ?? []).find(item => item.id === pack.id) ?? pack;
-      const resized = await scalePack(source, pixels);
-      if (current !== request.current) return;
-      await storage.set({ selected: resized, size: pixels });
-      if (current === request.current) setStatus({ text: 'Applied "' + pack.name + '"', type: 'success' });
+      // The service worker makes and stores the cursor, so it is applied even if this popup closes first.
+      const { applied } = await askBackground({ action: 'apply_cursor', pack: source, size: pixels });
+      if (applied && current === request.current) setStatus({ text: 'Applied "' + pack.name + '"', type: 'success' });
     } catch (error) {
       if (current === request.current) showError(error);
     } finally {
@@ -126,7 +134,7 @@ export function useCursorWorkspace() {
     request.current++;
     pendingPack.current = null;
     cancelSlider('size');
-    storage.remove('selected').then(() => setStatus({ text: 'Default cursor restored' })).catch(showError);
+    askBackground({ action: 'clear_cursor' }).then(() => setStatus({ text: 'Default cursor restored' })).catch(showError);
   }
 
   function saveCursorSize(pixels: number) {
@@ -149,6 +157,7 @@ export function useCursorWorkspace() {
       cancelSlider('effectSize');
       cancelSlider('clickOpacity');
       cancelSlider('clickSize');
+      await askBackground({ action: 'clear_cursor' });
       await storage.set({
         enabled: false, selected: null, size: 32, effects: true,
         rotator: { status: false, type: 'time', value: 30 },

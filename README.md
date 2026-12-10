@@ -38,6 +38,6 @@ The website's files are the originals. The extension cannot load code from a web
 
 Cursors made here are stored in the extension as the `my-cursors` collection, with their images inlined as PNG data. The extension accepts at most 30 of them, 256 KB each, and derives the pressed image itself.
 
-When a cursor is switched on, the extension resizes its 128px art to the chosen size and also keeps a version with up to twice the pixels, which high-density (Retina) screens use. This applies to every pack, not only user-made ones.
+When a cursor is switched on, the extension resizes its 128px art to the chosen size and also keeps a version with up to twice the pixels, which high-density (Retina) screens use. This applies to every pack, not only user-made ones. The service worker does this work, so a cursor is applied even if the popup closes first. Each picture is downloaded once, all of them at the same time, and kept for later: choosing a cursor again or changing its size needs no network, and a cursor used before can be applied offline.
 
 AI background removal runs [U²-Netp](https://github.com/xuebinqin/U-2-Net) (Apache-2.0) on [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (MIT) in the browser. Both are downloaded on first use, about 20 MB, from the pinned jsDelivr and Hugging Face addresses at the top of `create-ai.js`. Chrome does not allow an extension to run downloaded code, so the extension's page links to the website for this step.

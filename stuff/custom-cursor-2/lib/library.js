@@ -163,13 +163,56 @@ function syncEffectCatalogs() {
   });
 }
 
+// A pack's source art is downloaded once and kept: decoded in memory for as
+// long as this context lives, and in the Cache API across sessions. So choosing
+// a cursor again, or changing its size, costs no network at all, and a cursor
+// used before can be applied without a connection. A kept copy is used at once
+// and refreshed in the background, so new art shows from the next time on.
+const ART_CACHE = 'cursor-art';
+const ART_TIMEOUT = 10000;
+const MAX_ART_IN_MEMORY = 80;
+const artInMemory = new Map();  // image URL -> promise of its ImageBitmap
+
+async function downloadArt(path) {
+  let response;
+  try {
+    response = await fetch(path, { signal: AbortSignal.timeout(ART_TIMEOUT) });
+  } catch {
+    throw new Error('Could not download the cursor. Check your connection and try again.');
+  }
+  if (!response.ok) throw new Error(`Image request failed (${response.status})`);
+  return response;
+}
+
+async function loadArtFile(path) {
+  // A cursor someone made is stored whole (data:), so there is nothing to keep.
+  if (!/^https?:/.test(path)) return (await downloadArt(path)).blob();
+  const cache = await caches.open(ART_CACHE);
+  const kept = await cache.match(path);
+  const fresh = downloadArt(path).then(async response => {
+    await cache.put(path, response.clone());
+    return response;
+  });
+  if (!kept) return (await fresh).blob();
+  fresh.catch(() => undefined);
+  return kept.blob();
+}
+
+function loadArt(path) {
+  let image = artInMemory.get(path);
+  if (!image) {
+    if (artInMemory.size >= MAX_ART_IN_MEMORY) artInMemory.clear();
+    image = loadArtFile(path).then(file => createImageBitmap(file));
+    artInMemory.set(path, image);
+    image.catch(() => artInMemory.delete(path));
+  }
+  return image;
+}
+
 // `press`, a point in the resized image, draws the pressed look instead: the
 // same picture shrunk towards that point, so the click point stays put.
 async function resizeImage(path, size, press) {
-  const response = await fetch(path);
-  if (!response.ok) throw new Error(`Image request failed (${response.status})`);
-  const source = await response.blob();
-  const image = await createImageBitmap(source);
+  const image = await loadArt(path);
   const canvas = new OffscreenCanvas(size, size);
   const context = canvas.getContext('2d');
   context.imageSmoothingEnabled = true;
@@ -180,7 +223,6 @@ async function resizeImage(path, size, press) {
     context.translate(-press.x, -press.y);
   }
   context.drawImage(image, 0, 0, size, size);
-  image.close();
   const blob = await canvas.convertToBlob({ type: 'image/png' });
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -202,14 +244,17 @@ async function resizeImage(path, size, press) {
 // `sharp.scale` says how many image pixels it has per cursor pixel. Art is
 // 128px, so a cursor larger than 64px has less than twice, and one at 128px
 // has no sharper version at all.
+//
+// Every image of both sizes is made at the same time: the time this takes is
+// the slowest download, not the sum of them.
 async function scalePack(pack, size) {
   const ratio = ART_SIZE / size;
   const sharpSize = Math.min(size * 2, ART_SIZE);
   const selected = structuredClone(pack);
   selected.size = size;
-  for (const part of ['cursor', 'pointer']) {
+  await Promise.all(['cursor', 'pointer'].map(async part => {
     const asset = selected[part];
-    if (!asset) continue;
+    if (!asset) return;
     asset.originalPath ||= asset.path;
     asset.offsetSizeX = Math.floor((asset.offsetX || 0) / ratio);
     asset.offsetSizeY = Math.floor((asset.offsetY || 0) / ratio);
@@ -219,17 +264,20 @@ async function scalePack(pack, size) {
 
     const render = async side => {
       const scale = side / size;
-      const images = { path: await resizeImage(asset.originalPath, side) };
-      if (asset.originalPressed) images.pressed = await resizeImage(asset.originalPressed, side);
-      else if (derivePressed) images.pressed = await resizeImage(asset.originalPath, side, { x: asset.offsetSizeX * scale, y: asset.offsetSizeY * scale });
-      if (asset.originalFrames) images.frames = await Promise.all(asset.originalFrames.map(frame => resizeImage(frame, side)));
-      return images;
+      const [path, pressed, frames] = await Promise.all([
+        resizeImage(asset.originalPath, side),
+        asset.originalPressed ? resizeImage(asset.originalPressed, side)
+          : derivePressed ? resizeImage(asset.originalPath, side, { x: asset.offsetSizeX * scale, y: asset.offsetSizeY * scale }) : undefined,
+        asset.originalFrames && Promise.all(asset.originalFrames.map(frame => resizeImage(frame, side)))
+      ]);
+      return { path, ...(pressed && { pressed }), ...(frames && { frames }) };
     };
-    Object.assign(asset, await render(size));
+    const [base, sharp] = await Promise.all([render(size), sharpSize > size ? render(sharpSize) : null]);
+    Object.assign(asset, base);
     if (derivePressed) asset.pressedDerived = true;
-    if (sharpSize > size) asset.sharp = { scale: sharpSize / size, ...await render(sharpSize) };
+    if (sharp) asset.sharp = { scale: sharpSize / size, ...sharp };
     else delete asset.sharp;
-  }
+  }));
   return selected;
 }
 

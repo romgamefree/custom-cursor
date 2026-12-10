@@ -19,13 +19,18 @@ function setStatus(message, state = 'info') {
 
 let selectionRequest = 0;
 
+async function askBackground(message) {
+  const response = await chrome.runtime.sendMessage(message);
+  if (response?.error) throw new Error(response.error);
+  return response || {};
+}
+
 async function applyPack(pack) {
   const request = ++selectionRequest;
   const source = allPacks().find(item => item.pack.id === pack.id)?.pack || pack;
-  const size = state.size;
-  const selected = await scalePack(source, size);
-  if (request !== selectionRequest) return;
-  await storage.set({ selected, size });
+  // The service worker makes and stores the cursor, so it is applied even if this popup closes first.
+  const { applied } = await askBackground({ action: 'apply_cursor', pack: source, size: state.size });
+  if (!applied || request !== selectionRequest) return;
   setStatus(`Applied “${pack.name}”`, 'success');
   render();
 }
@@ -33,7 +38,7 @@ async function applyPack(pack) {
 async function clearCursor() {
   selectionRequest++;
   state.selected = null;
-  await storage.remove('selected');
+  await askBackground({ action: 'clear_cursor' });
   setStatus('Cursor cleared');
   render();
 }
@@ -115,15 +120,20 @@ function render() {
 }
 
 async function init() {
-  const saved = await storage.get(['selected', 'size', 'effects']);
+  const saved = await storage.get(['selected', 'size', 'effects', 'collection']);
   elements.effects.checked = saved.effects ?? true;
   state.selected = saved.selected || null;
   state.size = Number(saved.size) || DEFAULT_SIZE;
   elements.size.value = state.size;
   elements.output.value = `${state.size}px`;
-  state.collections = await syncSiteCollections();
+  // What was stored last time is shown at once; checking the website for
+  // changes goes on behind it, and the storage listener below shows the result.
+  const stored = Object.keys(saved.collection || {}).length > 0;
+  const check = syncSiteCollections();
+  state.collections = stored ? saved.collection : await check;
   state.openCollections = new Set(Object.values(state.collections).map(collection => collection.name));
   render();
+  await check;
 }
 
 elements.search.addEventListener('input', render);
