@@ -2,11 +2,17 @@ import { defineConfig } from 'wxt';
 
 export default defineConfig({
   modules: ['@wxt-dev/module-react'],
+  hooks: {
+    'build:manifestGenerated': (_, manifest) => {
+      if (manifest.action) manifest.action.default_title = '__MSG_extensionName__';
+      if (manifest.browser_action) manifest.browser_action.default_title = '__MSG_extensionName__';
+    },
+  },
   manifest: {
-    name: 'Custom Cursor',
+    name: '__MSG_extensionName__',
+    default_locale: 'en',
     version: '1.0.1',
-    description: 'Choose a custom cursor or create one from your own pictures.',
-    action: { default_title: 'Custom Cursor' },
+    description: '__MSG_extensionDescription__',
     permissions: ['storage', 'alarms', 'scripting'],
     host_permissions: ['<all_urls>'],
     externally_connectable: {

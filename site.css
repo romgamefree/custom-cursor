@@ -73,3 +73,18 @@
   .site-nav a { padding-inline: 7px; }
   .site-footer { align-items: flex-start; flex-direction: column; }
 }
+
+.privacy-policy {
+  max-width: 760px;
+  padding-block: 32px 48px;
+  line-height: 1.65;
+}
+
+.privacy-policy h2 {
+  margin: 24px 0 8px;
+  font-size: 1.15rem;
+}
+
+.privacy-policy p {
+  margin: 0 0 12px;
+}
