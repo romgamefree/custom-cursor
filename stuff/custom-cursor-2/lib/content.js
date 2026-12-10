@@ -5,6 +5,18 @@ export function initializeCursor() {
   if (globalThis.customCursorContentLoaded) return;
   globalThis.customCursorContentLoaded = true;
 
+  // A page outlives the extension's code. When the extension is updated or
+  // reloaded, the copy of this script already running in an open tab is cut
+  // off from storage and keeps showing the cursor and trail it last heard of,
+  // while a new copy is injected beside it: two trails at once. So a copy
+  // announces itself with a DOM event, which older copies can still hear, and
+  // they retire. A copy also retires on its own once the extension is gone
+  // (switched off or removed), when no newer copy will arrive to tell it.
+  // The extension's ID is in the name so another cursor extension is left alone.
+  const RETIRE_EVENT = 'custom-cursor:retire:' + chrome.runtime.id;
+  let retired = false;
+  dispatchEvent(new Event(RETIRE_EVENT));
+
   if (window === window.top && location.origin === 'https://custom-cursor-4tf.pages.dev') {
     const publishExtensionId = () => {
       document.documentElement.setAttribute('data-custom-cursor-extension-id', chrome.runtime.id);
@@ -129,11 +141,30 @@ export function initializeCursor() {
     });
   }
 
+  function retire() {
+    if (retired) return;
+    retired = true;
+    removeCursorStyle();
+    globalThis.CursorEffects.destroy();
+    removeEventListener(RETIRE_EVENT, retire);
+    removeEventListener('pageshow', refresh);
+    removeEventListener('focus', retireIfOrphaned);
+    document.removeEventListener('visibilitychange', retireIfOrphaned);
+    reducedMotion.removeEventListener('change', refresh);
+  }
+
+  // `chrome.runtime.id` disappears when this script's extension context is invalidated.
+  function retireIfOrphaned() {
+    if (!chrome.runtime?.id) retire();
+  }
+
   let refreshVersion = 0;
   async function refresh() {
+    retireIfOrphaned();
+    if (retired) return;
     const version = ++refreshVersion;
     const saved = await chrome.storage.local.get([...WATCHED, ...CATALOGS]);
-    if (version !== refreshVersion) return;
+    if (retired || version !== refreshVersion) return;
     removeCursorStyle();
     if (saved.enabled === false) return;
     applyCursor(saved.selected);
@@ -145,5 +176,8 @@ export function initializeCursor() {
   });
   reducedMotion.addEventListener('change', refresh);
   addEventListener('pageshow', refresh);
+  addEventListener(RETIRE_EVENT, retire);
+  addEventListener('focus', retireIfOrphaned);
+  document.addEventListener('visibilitychange', retireIfOrphaned);
   refresh();
 }

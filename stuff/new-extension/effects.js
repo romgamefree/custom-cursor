@@ -289,5 +289,13 @@ globalThis.CursorEffects ||= (() => {
     canvas = null;
   }
 
-  return { set };
+  // Stops for good: nothing is drawn or listened to afterwards. See `retire` in content.js.
+  function destroy() {
+    set(null);
+    removeEventListener('pointermove', onMove, { capture: true });
+    removeEventListener('pointerdown', onDown, { capture: true });
+    removeEventListener('resize', resize);
+  }
+
+  return { set, destroy };
 })();
