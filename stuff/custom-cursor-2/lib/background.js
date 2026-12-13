@@ -122,7 +122,55 @@ export function initializeBackground() {
       .map(([slug, group]) => [slug, { items: (group.items || []).map(({ id }) => ({ id })) }]));
   }
 
+  async function installWebsiteCursor({ pack, select }) {
+    const id = `user-${crypto.randomUUID()}`;
+    const asset = (image, part) => ({
+      id: `${id}-${part}`,
+      name: `${pack.name} ${part}`,
+      path: image.path,
+      width: 128,
+      height: 128,
+      offsetX: image.offsetX,
+      offsetY: image.offsetY,
+    });
+    const validAsset = image => typeof image?.path === 'string' &&
+      [image.offsetX, image.offsetY].every(value => Number.isInteger(value) && value >= 0 && value < 128);
+    if (typeof pack?.image !== 'string' || !validAsset(pack.cursor) || !validAsset(pack.pointer)) {
+      throw new Error('Invalid cursor pack');
+    }
+
+    const color = pack.effect?.colors?.[0];
+    const cursor = {
+      id,
+      name: pack.name,
+      image: pack.image,
+      count_download: 0,
+      bundled: false,
+      source: 'user',
+      effect: {
+        click: 'ripple',
+        trail: 'fade',
+        colors: typeof color === 'string' && /^#[0-9a-f]{6}$/i.test(color) ? [color] : [],
+      },
+      cursor: asset(pack.cursor, 'cursor'),
+      pointer: asset(pack.pointer, 'pointer'),
+    };
+
+    await changePackMembership({
+      action: 'install_pack',
+      slug: USER_COLLECTION.slug,
+      category: USER_COLLECTION,
+      pack: cursor,
+      select: select === true,
+    });
+    return { status: true };
+  }
+
   chrome.runtime.onMessageExternal.addListener((message, _sender, sendResponse) => {
+    if (message.slug === USER_COLLECTION.slug && message.action === 'install_pack') {
+      installWebsiteCursor(message).then(sendResponse).catch(error => sendResponse({ error: error.message }));
+      return true;
+    }
     if (message.slug === USER_COLLECTION.slug) {
       sendResponse({ error: 'Manage personal cursors from the extension creator.' });
       return false;
