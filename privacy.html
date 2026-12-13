@@ -31,7 +31,7 @@
 
     <h2>Companion website and catalog requests</h2>
     <p>The extension downloads catalogs and artwork from the companion website. Its hosting provider receives standard request information, such as the IP address and requested file, to serve those requests.</p>
-    <p>The extension accepts messages from the companion website and local development pages on localhost and 127.0.0.1. When an allowed page requests the extension's configuration, the extension returns its locally stored settings and catalog data, which can include saved custom cursor pack names and images. This exchange takes place within the browser.</p>
+    <p>The extension shares catalog item identifiers and installation status with the companion website so its library can show which items are installed. The exchange takes place within the browser. Saved personal cursor packs and their images are excluded from this exchange.</p>
 
     <h2>Removing saved data</h2>
     <p>You can delete a saved custom cursor in the cursor creator. Uninstalling the extension removes its local extension storage from that browser profile.</p>

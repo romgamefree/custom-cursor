@@ -160,7 +160,6 @@ export function useCursorWorkspace() {
       await askBackground({ action: 'clear_cursor' });
       await storage.set({
         enabled: false, selected: null, size: 32, effects: true,
-        rotator: { status: false, type: 'time', value: 30 },
         ...defaultTrailSettings,
         ...defaultClickSettings,
       });

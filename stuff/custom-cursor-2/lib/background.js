@@ -2,56 +2,14 @@ import { USER_COLLECTION, MAX_USER_PACKS, EFFECT_KINDS, validateUserPack, update
 import { effectKey, findPreset } from './effect-catalog.ts';
 
 export function initializeBackground() {
-  const ROTATION_ALARM = 'cursor-rotation';
-
-  async function configureRotation() {
-    const { rotator } = await chrome.storage.local.get('rotator');
-    await chrome.alarms.clear(ROTATION_ALARM);
-    if (rotator?.status && rotator.type === 'time') {
-      await chrome.alarms.create(ROTATION_ALARM, { periodInMinutes: Math.max(1, Number(rotator.value) || 1) });
-    }
-  }
-
-  async function rotateCursor() {
-    const { favorites = [], selected, collection = {}, size = 32 } = await chrome.storage.local.get(['favorites', 'selected', 'collection', 'size']);
-    if (!favorites.length) return;
-    const packs = Object.values(collection).flatMap(group => group.items || []);
-    const currentIndex = favorites.indexOf(selected?.id);
-    const nextId = favorites[(currentIndex + 1) % favorites.length];
-    const nextPack = packs.find(pack => pack.id === nextId);
-    if (!nextPack) return;
-    const nextSelected = await scalePack(nextPack, size);
-    await updateCursorCatalog(async () => {
-      const latest = await chrome.storage.local.get(['enabled', 'selected', 'favorites']);
-      if (latest.enabled === false || latest.selected?.id !== selected?.id || !latest.favorites?.includes(nextId)) return;
-      await chrome.storage.local.set({ selected: nextSelected });
-    });
-  }
-
-  async function initializeOpenTabs() {
-    const tabs = await chrome.tabs.query({ url: ['http://*/*', 'https://*/*'] });
-    await Promise.allSettled(tabs.filter(tab => tab.id != null).map(tab => chrome.scripting.executeScript({
-      target: { tabId: tab.id, allFrames: true },
-      files: ['content-scripts/content.js']
-    })));
-  }
-
   chrome.runtime.onInstalled.addListener(async () => {
-    const saved = await chrome.storage.local.get(['size', 'rotator', 'favorites']);
+    const saved = await chrome.storage.local.get(['size', 'favorites']);
     await chrome.storage.local.set({
       size: Number(saved.size) || 32,
       favorites: saved.favorites || [],
-      rotator: saved.rotator || { status: false, type: 'time', value: 30 }
     });
-    await initializeOpenTabs();
     await syncSiteCollections().catch(() => undefined);
     await syncEffectCatalogs().catch(() => undefined);
-    await configureRotation();
-  });
-
-  chrome.runtime.onStartup.addListener(configureRotation);
-  chrome.alarms.onAlarm.addListener(alarm => {
-    if (alarm.name === ROTATION_ALARM) rotateCursor().catch(() => undefined);
   });
 
   // Cursors are applied here, not in the popup: a popup closes as soon as the
@@ -78,10 +36,6 @@ export function initializeBackground() {
   }
 
   chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
-    if (message.action === 'startRotation' || message.action === 'stopRotation') {
-      configureRotation().then(() => sendResponse({ ok: true }));
-      return true;
-    }
     // The extension's own create page adds and removes cursors the same way the
     // website does. Content scripts share this channel, so only the extension's
     // own pages are listened to.
@@ -162,11 +116,28 @@ export function initializeBackground() {
     });
   }
 
-  chrome.runtime.onMessageExternal.addListener((message, sender, sendResponse) => {
+  function catalogIds(catalog = {}) {
+    return Object.fromEntries(Object.entries(catalog)
+      .filter(([slug]) => slug !== USER_COLLECTION.slug)
+      .map(([slug, group]) => [slug, { items: (group.items || []).map(({ id }) => ({ id })) }]));
+  }
+
+  chrome.runtime.onMessageExternal.addListener((message, _sender, sendResponse) => {
+    if (message.slug === USER_COLLECTION.slug) {
+      sendResponse({ error: 'Manage personal cursors from the extension creator.' });
+      return false;
+    }
     if (message.action === 'get_config') {
       Promise.all([syncSiteCollections().catch(() => undefined), syncEffectCatalogs().catch(() => undefined)])
-        .then(() => chrome.storage.local.get(null))
-        .then(config => sendResponse({ ...config, supportsPackManagement: true, supportsEffectLibrary: true }))
+        .then(() => chrome.storage.local.get(['collection', 'trails', 'clickEffects', 'removedEffects']))
+        .then(({ collection, trails, clickEffects, removedEffects = [] }) => sendResponse({
+          collection: catalogIds(collection),
+          trails: catalogIds(trails),
+          clickEffects: catalogIds(clickEffects),
+          removedEffects,
+          supportsPackManagement: true,
+          supportsEffectLibrary: true,
+        }))
         .catch(error => sendResponse({ error: error.message }));
       return true;
     }
@@ -177,7 +148,7 @@ export function initializeBackground() {
     }
 
     if (message.action === 'install_pack' || message.action === 'remove_pack') {
-      changePackMembership(message).then(sendResponse).catch(error => sendResponse({ error: error.message }));
+      changePackMembership(message).then(({ collection }) => sendResponse({ collection: catalogIds(collection) })).catch(error => sendResponse({ error: error.message }));
       return true;
     }
 
