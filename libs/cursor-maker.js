@@ -10,6 +10,33 @@
 
 const CursorMaker = (() => {
   const SIZE = 128;
+  const CORNER_POINT = [8, 8];
+
+  const CORNER_TIPS = {
+    bracket: { shape: 'M0 0H35V9H9V35H0Z', fill: '#ffffff' },
+    triangle: { shape: 'M0 0H37L0 37Z', fill: '#ffffff' },
+    pixel: { shape: 'M0 0H36V9H27V18H18V27H9V36H0Z', fill: '#ffd166' },
+    neon: { shape: 'M0 0H34V6H6V34H0Z', fill: '#5ff8ef', border: '#203075' },
+    tab: { shape: 'M0 0H37V12L12 37H0Z', fill: '#bb99ff', fold: 'M12 37V12H37Z' },
+  };
+
+  function drawCorner(context, tip, scale) {
+    const path = new Path2D(tip.shape);
+    context.save();
+    context.scale(scale, scale);
+    context.translate(...CORNER_POINT);
+    context.lineJoin = 'round';
+    context.lineWidth = 4;
+    context.strokeStyle = tip.border || '#202436';
+    context.stroke(path);
+    context.fillStyle = tip.fill;
+    context.fill(path);
+    if (tip.fold) {
+      context.fillStyle = '#7447cc';
+      context.fill(new Path2D(tip.fold));
+    }
+    context.restore();
+  }
   const MAX_SIDE = 1024;       // uploads are shrunk to this before any work
   const SOLID = 128;           // alpha from which a pixel counts as part of the art
   const MAX_DISTANCE = Math.hypot(255, 255, 255);
@@ -155,16 +182,20 @@ const CursorMaker = (() => {
   // `scale` draws the same layout on a canvas that many times larger. The
   // editor uses it to show the cursor enlarged without blur; the cursor itself
   // is always made at scale 1.
-  function compose(image, { zoom = 1, dx = 0, dy = 0, outline = false } = {}, scale = 1) {
+  function compose(image, { zoom = 1, dx = 0, dy = 0, outline = false, corner = 'none' } = {}, scale = 1) {
     const size = SIZE * scale;
     const art = canvasOf(size, size);
     const box = bounds(image);
     if (!box) return art.canvas;
     const margin = (outline ? 10 : 5) * scale;
-    const fit = Math.min((size - margin * 2) / box.width, (size - margin * 2) / box.height) * zoom;
+    const tip = CORNER_TIPS[corner];
+    const inset = tip ? 22 * scale : 0;
+    const available = size - margin * 2 - inset;
+    const fit = Math.min(available / box.width, available / box.height) * zoom;
     const width = box.width * fit;
     const height = box.height * fit;
-    art.context.drawImage(toCanvas(image), box.x, box.y, box.width, box.height, (size - width) / 2 + dx * scale, (size - height) / 2 + dy * scale, width, height);
+    art.context.drawImage(toCanvas(image), box.x, box.y, box.width, box.height, (size + inset - width) / 2 + dx * scale, (size + inset - height) / 2 + dy * scale, width, height);
+    if (tip) drawCorner(art.context, tip, scale);
     if (!outline) return art.canvas;
 
     const result = canvasOf(size, size);
@@ -252,5 +283,5 @@ const CursorMaker = (() => {
     };
   }
 
-  return { SIZE, load, hasTransparency, removeBackground, bounds, compose, hotspot, accent, toDataUrl, toCanvas, pack };
+  return { SIZE, CORNER_POINT, load, hasTransparency, removeBackground, bounds, compose, hotspot, accent, toDataUrl, toCanvas, pack };
 })();

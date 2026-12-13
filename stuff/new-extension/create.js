@@ -36,6 +36,7 @@
     original: $('#original-button'),
     zoom: $('#zoom-input'),
     outline: $('#outline-input'),
+    corner: $('#corner-input'),
     center: $('#center-button'),
     replace: $('#replace-button'),
     discard: $('#discard-button'),
@@ -58,7 +59,7 @@
   // One slot per image. `cut` is the picture after background removal, `art`
   // the finished 128px canvas and `view` the same thing drawn larger for the
   // editor; all are rebuilt from the settings.
-  const emptySlot = () => ({ original: null, ai: null, plain: false, tolerance: 18, points: [], zoom: 1, dx: 0, dy: 0, outline: false, hotspot: null, cut: null, art: null, view: null });
+  const emptySlot = () => ({ original: null, ai: null, plain: false, tolerance: 18, points: [], zoom: 1, dx: 0, dy: 0, outline: false, corner: 'none', hotspot: null, cut: null, art: null, view: null });
   const slots = { cursor: emptySlot(), pointer: emptySlot() };
   let active = 'cursor';
   let connected = false;
@@ -153,12 +154,12 @@
   // picture until it gets one of its own.
   function figure(name) {
     const slot = slots[name].original ? slots[name] : slots.cursor;
-    return slot.art ? { art: slot.art, view: slot.view, hotspot: slot.hotspot || CursorMaker.hotspot(slot.art) } : null;
+    return slot.art ? { art: slot.art, view: slot.view, hotspot: slot.hotspot || (slot.corner === 'none' ? CursorMaker.hotspot(slot.art) : CursorMaker.CORNER_POINT) } : null;
   }
 
   // A click point the user placed follows the picture when it moves or zooms.
   function moveHotspot(slot, map) {
-    if (slot.hotspot) slot.hotspot = map(slot.hotspot).map(value => Math.min(SIZE - 1, Math.max(0, Math.round(value))));
+    if (slot.hotspot && slot.corner === 'none') slot.hotspot = map(slot.hotspot).map(value => Math.min(SIZE - 1, Math.max(0, Math.round(value))));
   }
 
   let frame = 0;
@@ -231,6 +232,7 @@
       elements.original.disabled = !slot.plain && !slot.ai;
       elements.zoom.value = Math.round(slot.zoom * 100);
       elements.outline.checked = slot.outline;
+      elements.corner.value = slot.corner;
       elements.discard.hidden = active === 'cursor';
     }
 
@@ -364,6 +366,12 @@
   });
   elements.outline.addEventListener('change', () => {
     slots[active].outline = elements.outline.checked;
+    update();
+  });
+  elements.corner.addEventListener('change', () => {
+    const slot = slots[active];
+    slot.corner = elements.corner.value;
+    slot.hotspot = null;
     update();
   });
   elements.center.addEventListener('click', () => {

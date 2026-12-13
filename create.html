@@ -62,6 +62,16 @@
             <legend>Fit</legend>
             <label class="slider">Zoom <input id="zoom-input" type="range" min="40" max="250" value="100"></label>
             <label class="check"><input id="outline-input" type="checkbox"> Sticker outline</label>
+            <label class="slider">Corner tip
+              <select id="corner-input">
+                <option value="none">None</option>
+                <option value="bracket">L bracket</option>
+                <option value="triangle">Triangle</option>
+                <option value="pixel">Pixel steps</option>
+                <option value="neon">Neon bracket</option>
+                <option value="tab">Folded corner</option>
+              </select>
+            </label>
             <div class="buttons">
               <button type="button" id="center-button">Re-centre</button>
               <button type="button" id="replace-button">Replace picture</button>

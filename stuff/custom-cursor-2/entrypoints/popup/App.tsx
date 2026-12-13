@@ -1,5 +1,6 @@
 import { browser } from 'wxt/browser';
 import { useState } from 'react';
+import { CURSOR_SITE_URL } from '../../lib/library.js';
 import WorkspaceHeader from './WorkspaceHeader.tsx';
 import type { WorkspaceTab } from './WorkspaceHeader.tsx';
 import ClickLibrary from './ClickLibrary.tsx';
@@ -40,7 +41,7 @@ export default function App({ expanded = false }) {
       <WorkspaceHeader activeTab={activeTab} onTabChange={setActiveTab} query={query}
         onQueryChange={value => setQueries(previous => ({ ...previous, [activeTab]: value }))}
         enabled={enabled} ready={ready && !powerChanging} onToggleEnabled={toggleEnabled}
-        onCreate={() => openTab(browser.runtime.getURL('/create.html'))} />
+        onCreate={() => openTab(new URL('create.html', CURSOR_SITE_URL).href)} />
       <p className="status" role="status" data-state={status.type}>{message}</p>
     </div>
 

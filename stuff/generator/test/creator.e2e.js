@@ -349,6 +349,8 @@ try {
   await web.waitForSelector('#editor:not([hidden])')
   await settled(web)
   assert.equal(await web.locator('#name-input').inputValue(), 'yellow star', 'pointer picture does not rename the cursor')
+  await web.locator('#corner-input').selectOption('neon')
+  await settled(web)
   const weight = await web.evaluate(async () => {
     const art = document.querySelector('#art-canvas')
     return JSON.stringify(await CursorMaker.pack({ name: 'x', cursor: { art, hotspot: [0, 0] }, pointer: { art, hotspot: [0, 0] } })).length
@@ -362,6 +364,8 @@ try {
   const star = (await mine()).find(item => item.name === 'yellow star')
   assert.ok(star, 'website added the cursor to the extension')
   assert.notEqual(star.cursor.path, star.pointer.path, 'pointer has its own picture')
+  assert.deepEqual([star.pointer.offsetX, star.pointer.offsetY], [8, 8], 'installed pointer uses the corner hotspot')
+  assert.ok(star.cursor.offsetX !== 8 || star.cursor.offsetY !== 8, 'pointer corner leaves cursor hotspot intact')
   assert.equal((await stored('selected')).selected.id, star.id)
   assert.deepEqual(await web.locator('#mine-list li span').allTextContents(), ['red arrow', 'yellow star'])
   await site.waitForFunction(pressed => document.querySelector('#vanilla-custom-cursor')?.textContent.includes(pressed), (await stored('selected')).selected.pointer.pressed)
@@ -420,6 +424,22 @@ try {
   await settled(alone)
   assert.equal(await alone.locator('#add-button').isDisabled(), true)
   assert.equal(await alone.locator('#download-button').isDisabled(), false)
+  const corner = alone.locator('#corner-input')
+  const stageImage = () => alone.locator('#art-canvas').evaluate(canvas => canvas.toDataURL())
+  const noCorner = await artBox(alone)
+  const samples = new Set()
+  for (const style of ['bracket', 'triangle', 'pixel', 'neon', 'tab']) {
+    await corner.selectOption(style)
+    await settled(alone)
+    assert.deepEqual(await markerAt(alone), [8, 8], `${style} uses the top-left tip`)
+    assert.equal(await alphaAt(alone, '#art-canvas', [16, 16]), 255)
+    samples.add(await stageImage())
+  }
+  assert.equal(samples.size, 5, 'each corner draws a distinct image')
+  await corner.selectOption('none')
+  await settled(alone)
+  assert.deepEqual(await artBox(alone), noCorner, 'removing the corner restores the original picture bounds')
+  assert.equal(await alphaAt(alone, '#art-canvas', [16, 16]), 0, 'removing the corner clears the tip')
   await alone.close()
   console.log('ok  without the extension: Add is disabled, Download works')
 
